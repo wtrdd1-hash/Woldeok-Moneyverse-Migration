@@ -1,0 +1,50 @@
+/* FRONTEND-REBUILD R0 prototype tokens — v2026.11.28.2027.1 design authority.
+   PROPOSAL for review, not shipped. Not derived from any earlier palette.
+   Contrast (WCAG 2.x ratio, computed): ink 17.8, ink-2 8.7, ink-3 5.8 on surface;
+   accent 6.95 on surface / white on accent 6.95; gain 6.6; loss 6.5; warn 7.1. */
+:root {
+  color-scheme: light;
+  --paper: #F4F5F7;      /* page canvas */
+  --surface: #FFFFFF;    /* raised content */
+  --sunk: #EBEDF0;       /* inset wells, table headers */
+  --ink: #14181F;
+  --ink-2: #444C5A;
+  --ink-3: #5D6674;
+  --line: rgba(20, 24, 31, 0.10);
+  --line-strong: rgba(20, 24, 31, 0.22);
+  --accent: #1F4FC9;     /* actions and selection only */
+  --accent-ink: #FFFFFF;
+  --gain: #0F6B3A;
+  --loss: #B3261E;
+  --warn: #7A4F00;
+  /* type */
+  --font-ui: "Noto Sans KR Variable", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-fig: var(--font-ui);
+  --fs-1: 0.75rem; --fs-2: 0.875rem; --fs-3: 1rem; --fs-4: 1.25rem; --fs-5: 1.75rem; --fs-6: 2.5rem; --fs-7: 3.5rem;
+  --lh-tight: 1.2; --lh-body: 1.55;
+  /* 4px spacing scale */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+  /* radius by size: controls 6, panels 8, none on tables */
+  --r-ctl: 6px; --r-panel: 8px;
+  --focus: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent);
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --nav-w: 232px; --topbar-h: 56px;
+}
+* { box-sizing: border-box; }
+html { font-family: var(--font-ui); font-size: 16px; line-height: var(--lh-body); color: var(--ink); background: var(--paper); -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-weight: 500; line-height: var(--lh-tight); }
+.fig { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1; }
+a { color: inherit; }
+:focus-visible { outline: none; box-shadow: var(--focus); border-radius: var(--r-ctl); }
+.skip { position: absolute; inset-inline-start: var(--s-3); top: -48px; background: var(--ink); color: var(--surface); padding: var(--s-2) var(--s-3); border-radius: var(--r-ctl); z-index: 10; }
+.skip:focus { top: var(--s-3); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--s-4); border-radius: var(--r-ctl); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font: inherit; font-size: var(--fs-2); font-weight: 500; text-decoration: none; cursor: pointer; transition: background-color 150ms var(--ease), transform 120ms var(--ease); }
+.btn:hover { background: var(--sunk); }
+.btn:active { transform: scale(0.98); }
+.btn[disabled], .btn[aria-disabled="true"] { color: var(--ink-3); background: var(--sunk); cursor: not-allowed; transform: none; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: #1A43AD; }
+.fixture-note { font-size: var(--fs-1); color: var(--ink-2); background: var(--sunk); border-bottom: 1px solid var(--line); padding: var(--s-2) var(--s-4); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

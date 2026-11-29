@@ -1,0 +1,33 @@
+/* Shared shell: left rail >=960px, bottom bar below. Navigation follows user goals. */
+.app { min-height: 100vh; display: grid; grid-template-columns: 1fr; }
+.rail { display: none; }
+.topbar { position: sticky; top: 0; z-index: 5; height: var(--topbar-h); display: flex; align-items: center; gap: var(--s-3); padding: 0 var(--s-4); background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: var(--s-2); font-weight: 500; text-decoration: none; }
+.brand img { width: 28px; height: 28px; border-radius: 6px; }
+.topbar .grow { flex: 1; }
+.main { padding: var(--s-5) var(--s-4) calc(var(--s-8) + 56px); max-width: 1120px; width: 100%; margin-inline: auto; scroll-margin-top: var(--topbar-h); }
+.tabbar { position: fixed; inset-inline: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+.tabbar a { min-height: 56px; display: grid; place-items: center; font-size: var(--fs-1); color: var(--ink-2); text-decoration: none; }
+.tabbar a[aria-current="page"] { color: var(--accent); font-weight: 500; box-shadow: inset 0 2px 0 var(--accent); }
+.nav-group { margin: 0 0 var(--s-5); }
+.nav-group h2 { font-size: var(--fs-1); font-weight: 500; color: var(--ink-3); padding: 0 var(--s-3); margin-bottom: var(--s-1); }
+.nav-group a { display: flex; align-items: center; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-ctl); font-size: var(--fs-2); color: var(--ink-2); text-decoration: none; }
+.nav-group a:hover { background: var(--sunk); }
+.nav-group a[aria-current="page"] { color: var(--ink); background: var(--sunk); font-weight: 500; box-shadow: inset 2px 0 0 var(--accent); }
+@media (min-width: 960px) {
+  .app { grid-template-columns: var(--nav-w) 1fr; }
+  .rail { display: block; position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: var(--s-4) var(--s-3); background: var(--surface); border-inline-end: 1px solid var(--line); }
+  .rail .brand { padding: 0 var(--s-3); margin-bottom: var(--s-5); min-height: 40px; }
+  .topbar .brand { display: none; }
+  .tabbar { display: none; }
+  .main { padding: var(--s-6) var(--s-6) var(--s-8); }
+}
+/* panels: one raised surface with a hairline; no shadow, no gradient */
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-panel); padding: var(--s-5); }
+.panel > h2 { font-size: var(--fs-3); margin-bottom: var(--s-3); }
+.label { font-size: var(--fs-1); color: var(--ink-3); }
+table.ledger { width: 100%; border-collapse: collapse; font-size: var(--fs-2); }
+table.ledger th { text-align: start; font-weight: 500; font-size: var(--fs-1); color: var(--ink-3); background: var(--sunk); padding: var(--s-2) var(--s-3); }
+table.ledger td { padding: var(--s-3); border-top: 1px solid var(--line); }
+table.ledger .num { text-align: end; }
+.gain { color: var(--gain); } .loss { color: var(--loss); }
