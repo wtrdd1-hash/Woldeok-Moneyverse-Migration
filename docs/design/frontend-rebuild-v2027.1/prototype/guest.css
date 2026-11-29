@@ -1,0 +1,22 @@
+.hero { display: grid; gap: var(--s-6); align-items: start; padding-block: var(--s-4) var(--s-7); }
+.hero h1 { font-size: var(--fs-5); max-width: 18ch; letter-spacing: 0; }
+.hero p.lede { margin-top: var(--s-4); color: var(--ink-2); max-width: 46ch; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+.disclosure { margin-top: var(--s-4); font-size: var(--fs-1); color: var(--ink-3); max-width: 52ch; }
+.receipt { padding: 0; overflow: hidden; }
+.receipt header { display: flex; justify-content: space-between; gap: var(--s-3); padding: var(--s-4) var(--s-5); border-bottom: 1px solid var(--line); font-size: var(--fs-2); }
+.receipt .rows { padding: var(--s-2) var(--s-5); }
+.receipt .row { display: flex; justify-content: space-between; gap: var(--s-4); padding: var(--s-3) 0; border-top: 1px solid var(--line); font-size: var(--fs-2); }
+.receipt .row:first-child { border-top: 0; }
+.receipt footer { display: flex; justify-content: space-between; padding: var(--s-4) var(--s-5); background: var(--sunk); font-size: var(--fs-2); }
+.paths { display: grid; gap: var(--s-5); border-top: 1px solid var(--line); padding-top: var(--s-6); }
+.paths h2 { font-size: var(--fs-4); }
+.paths dl { margin: 0; display: grid; gap: var(--s-4); }
+.paths dt { font-weight: 500; } .paths dd { margin: var(--s-1) 0 0; color: var(--ink-2); font-size: var(--fs-2); max-width: 52ch; }
+.paths a { color: var(--accent); }
+@media (min-width: 960px) {
+  .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: var(--s-8); padding-block: var(--s-7) var(--s-8); }
+  .hero h1 { font-size: var(--fs-6); }
+  .paths { grid-template-columns: 1fr 2fr; }
+  .paths dl { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,2667 @@
+[
+ {
+  "route": "/",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": true,
+  "error": true,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/announcements",
+   "/api/v1/stocks"
+  ],
+  "intentEn": "Understand the simulation and reach a real function; members land on their own balance and next steps",
+  "intentKo": "시뮬레이션을 이해하고 실제 기능으로 이동; 회원은 본인 잔액과 다음 할 일 확인",
+  "intentBasis": "name-prefix:/"
+ },
+ {
+  "route": "/[locale]/guide/glossary",
+  "group": "G0",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Look up a financial term (locale-prefixed SEO path)",
+  "intentKo": "금융 용어 찾기(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/guide/glossary"
+ },
+ {
+  "route": "/[locale]/guide/glossary/[term]",
+  "group": "G0",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Look up a financial term (locale-prefixed SEO path)",
+  "intentKo": "금융 용어 찾기(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/guide/glossary"
+ },
+ {
+  "route": "/design-preview",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Internal design preview surface (review whether it should ship)",
+  "intentKo": "내부 디자인 미리보기 화면(출시 여부 검토 필요)",
+  "intentBasis": "name-prefix:/design-preview"
+ },
+ {
+  "route": "/features",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "See what the platform actually offers",
+  "intentKo": "플랫폼이 실제로 제공하는 기능 확인",
+  "intentBasis": "name-prefix:/features"
+ },
+ {
+  "route": "/guide",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Learn how a feature works before using it",
+  "intentKo": "기능 사용 전 방법 학습",
+  "intentBasis": "name-prefix:/guide"
+ },
+ {
+  "route": "/guide/career-mastery",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Learn how a feature works before using it",
+  "intentKo": "기능 사용 전 방법 학습",
+  "intentBasis": "name-prefix:/guide"
+ },
+ {
+  "route": "/guide/dopamine-system",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Learn how a feature works before using it",
+  "intentKo": "기능 사용 전 방법 학습",
+  "intentBasis": "name-prefix:/guide"
+ },
+ {
+  "route": "/guide/glossary",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Look up a financial term",
+  "intentKo": "금융 용어 찾기",
+  "intentBasis": "name-prefix:/guide/glossary"
+ },
+ {
+  "route": "/guide/glossary/[term]",
+  "group": "G0",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Look up a financial term",
+  "intentKo": "금융 용어 찾기",
+  "intentBasis": "name-prefix:/guide/glossary"
+ },
+ {
+  "route": "/guide/stock-trading",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Learn how a feature works before using it",
+  "intentKo": "기능 사용 전 방법 학습",
+  "intentBasis": "name-prefix:/guide"
+ },
+ {
+  "route": "/guide/virtual-banking",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Learn how a feature works before using it",
+  "intentKo": "기능 사용 전 방법 학습",
+  "intentBasis": "name-prefix:/guide"
+ },
+ {
+  "route": "/help",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/help/categories"
+  ],
+  "intentEn": "Find help articles",
+  "intentKo": "도움말 문서 찾기",
+  "intentBasis": "name-prefix:/help"
+ },
+ {
+  "route": "/help/[slug]",
+  "group": "G0",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/help/articles/${locale}/${encodeURIComponent"
+  ],
+  "intentEn": "Find help articles",
+  "intentKo": "도움말 문서 찾기",
+  "intentBasis": "name-prefix:/help"
+ },
+ {
+  "route": "/privacy",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read the privacy notice (legally required)",
+  "intentKo": "개인정보 처리 안내 확인(법정 고지)",
+  "intentBasis": "name-prefix:/privacy"
+ },
+ {
+  "route": "/roadmap",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks"
+  ],
+  "intentEn": "Read what is planned and what is unavailable",
+  "intentKo": "계획된 기능과 미제공 기능 확인",
+  "intentBasis": "name-prefix:/roadmap"
+ },
+ {
+  "route": "/status",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/status"
+  ],
+  "intentEn": "Check service and game-clock status",
+  "intentKo": "서비스 및 게임 시계 상태 확인",
+  "intentBasis": "name-prefix:/status"
+ },
+ {
+  "route": "/support",
+  "group": "G0",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/support/threads${filters.size",
+   "/api/v1/support/threads/${encodeURIComponent",
+   "/api/v1/support/threads/summary"
+  ],
+  "intentEn": "Contact support",
+  "intentKo": "지원팀 문의",
+  "intentBasis": "name-prefix:/support"
+ },
+ {
+  "route": "/terms",
+  "group": "G0",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read the terms (legally required)",
+  "intentKo": "이용약관 확인(법정 고지)",
+  "intentBasis": "name-prefix:/terms"
+ },
+ {
+  "route": "/account",
+  "group": "G1",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/account/identities",
+   "/api/v1/account/security/sessions",
+   "/api/v1/auth/providers",
+   "/api/v1/profile"
+  ],
+  "intentEn": "See profile, job, title and account settings entry points",
+  "intentKo": "프로필·직업·칭호와 계정 설정 진입점 확인",
+  "intentBasis": "name-prefix:/account"
+ },
+ {
+  "route": "/account-deletion",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Request account closure",
+  "intentKo": "계정 해지 요청",
+  "intentBasis": "name-prefix:/account-deletion"
+ },
+ {
+  "route": "/account/notifications",
+  "group": "G1",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/engagement"
+  ],
+  "intentEn": "Read and manage notifications",
+  "intentKo": "알림 확인 및 관리",
+  "intentBasis": "name-prefix:/account/notifications"
+ },
+ {
+  "route": "/account/privacy",
+  "group": "G1",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/privacy/requests"
+  ],
+  "intentEn": "Submit and track privacy requests",
+  "intentKo": "개인정보 요청 제출 및 추적",
+  "intentBasis": "name-prefix:/account/privacy"
+ },
+ {
+  "route": "/account/security",
+  "group": "G1",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/account/identities",
+   "/api/v1/account/security/events",
+   "/api/v1/account/security/sessions"
+  ],
+  "intentEn": "Manage sessions, 2FA and linked identities",
+  "intentKo": "세션·2단계 인증·연동 계정 관리",
+  "intentBasis": "name-prefix:/account/security"
+ },
+ {
+  "route": "/data-deletion",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Request data deletion (public entry)",
+  "intentKo": "데이터 삭제 요청(공개 진입점)",
+  "intentBasis": "name-prefix:/data-deletion"
+ },
+ {
+  "route": "/forgot-password",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Start password recovery",
+  "intentKo": "비밀번호 복구 시작",
+  "intentBasis": "name-prefix:/forgot-password"
+ },
+ {
+  "route": "/invite/[code]",
+  "group": "G1",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Accept an invitation code",
+  "intentKo": "초대 코드 수락",
+  "intentBasis": "name-prefix:/invite"
+ },
+ {
+  "route": "/login",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/auth/policy"
+  ],
+  "intentEn": "Sign in (provider choice, consent)",
+  "intentKo": "로그인(제공자 선택, 동의)",
+  "intentBasis": "name-prefix:/login"
+ },
+ {
+  "route": "/login/providers",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Sign in (provider choice, consent)",
+  "intentKo": "로그인(제공자 선택, 동의)",
+  "intentBasis": "name-prefix:/login"
+ },
+ {
+  "route": "/profile",
+  "group": "G1",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/profile",
+   "/api/v1/profile/settings",
+   "/api/v1/profile/titles"
+  ],
+  "intentEn": "View a member profile",
+  "intentKo": "회원 프로필 보기",
+  "intentBasis": "name-prefix:/profile"
+ },
+ {
+  "route": "/profile/[userId]",
+  "group": "G1",
+  "access": "member",
+  "dynamic": true,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/profile/${encodeURIComponent"
+  ],
+  "intentEn": "View a member profile",
+  "intentKo": "회원 프로필 보기",
+  "intentBasis": "name-prefix:/profile"
+ },
+ {
+  "route": "/profile/settings",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Edit own profile and preferences",
+  "intentKo": "본인 프로필·환경설정 수정",
+  "intentBasis": "name-prefix:/profile/settings"
+ },
+ {
+  "route": "/register",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Create an account with consent",
+  "intentKo": "동의 후 계정 생성",
+  "intentBasis": "name-prefix:/register"
+ },
+ {
+  "route": "/reset-password",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Set a new password from a recovery link",
+  "intentKo": "복구 링크로 새 비밀번호 설정",
+  "intentBasis": "name-prefix:/reset-password"
+ },
+ {
+  "route": "/verify-email",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Confirm an email address",
+  "intentKo": "이메일 주소 확인",
+  "intentBasis": "name-prefix:/verify-email"
+ },
+ {
+  "route": "/verify-email-change",
+  "group": "G1",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Confirm an email change",
+  "intentKo": "이메일 변경 확인",
+  "intentBasis": "name-prefix:/verify-email-change"
+ },
+ {
+  "route": "/advisor",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Financial guidance",
+  "intentKo": "금융 안내",
+  "intentBasis": "name-prefix:/advisor"
+ },
+ {
+  "route": "/bank",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/banking/credit-rating",
+   "/api/v1/banking/pockets",
+   "/api/v1/banking/standing",
+   "/api/v1/wallet"
+  ],
+  "intentEn": "Deposit, withdraw, loans and repayments",
+  "intentKo": "입출금, 대출, 상환",
+  "intentBasis": "name-prefix:/bank"
+ },
+ {
+  "route": "/bank/savings-pot",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Manage a savings pot",
+  "intentKo": "저축 주머니 관리",
+  "intentBasis": "name-prefix:/bank/savings-pot"
+ },
+ {
+  "route": "/bonds",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/bonds/markets",
+   "/api/v1/bonds/my-holdings",
+   "/api/v1/bonds/my-repo-loans"
+  ],
+  "intentEn": "Bond market",
+  "intentKo": "채권 시장",
+  "intentBasis": "name-prefix:/bonds"
+ },
+ {
+  "route": "/central-bank",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/central-bank/base-rate",
+   "/api/v1/central-bank/commercial-rates",
+   "/api/v1/central-bank/monetary-aggregates",
+   "/api/v1/central-bank/reserve-requirement"
+  ],
+  "intentEn": "Central bank policy information",
+  "intentKo": "중앙은행 정책 정보",
+  "intentBasis": "name-prefix:/central-bank"
+ },
+ {
+  "route": "/fx",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/fx/forward/contract",
+   "/api/v1/fx/forward/my-contracts",
+   "/api/v1/fx/my-wallet",
+   "/api/v1/fx/portal",
+   "/api/v1/fx/swap/usd-to-wld",
+   "/api/v1/fx/swap/wld-to-usd"
+  ],
+  "intentEn": "Foreign exchange market",
+  "intentKo": "외환 시장",
+  "intentBasis": "name-prefix:/fx"
+ },
+ {
+  "route": "/kdic",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/kdic/portal"
+  ],
+  "intentEn": "Deposit-insurance information and status",
+  "intentKo": "예금보험 정보 및 상태",
+  "intentBasis": "name-prefix:/kdic"
+ },
+ {
+  "route": "/mint",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/mint/audit-certificates",
+   "/api/v1/mint/seigniorage"
+  ],
+  "intentEn": "Mint information/operations",
+  "intentKo": "조폐 정보/운영",
+  "intentBasis": "name-prefix:/mint"
+ },
+ {
+  "route": "/pension",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/pension/my-account",
+   "/api/v1/pension/my-contributions",
+   "/api/v1/pension/my-payouts",
+   "/api/v1/pension/overview",
+   "/api/v1/wallet"
+  ],
+  "intentEn": "Pension account",
+  "intentKo": "연금 계좌",
+  "intentBasis": "name-prefix:/pension"
+ },
+ {
+  "route": "/stocks",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks"
+  ],
+  "intentEn": "See market status and choose a stock",
+  "intentKo": "시장 상태 확인 및 종목 선택",
+  "intentBasis": "name-prefix:/stocks"
+ },
+ {
+  "route": "/stocks/[symbol]",
+  "group": "G3",
+  "access": "member",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/board/stock-posts",
+   "/api/v1/newspaper/pulse",
+   "/api/v1/stocks",
+   "/api/v1/stocks/alerts",
+   "/api/v1/stocks/halt-receipts",
+   "/api/v1/stocks/portfolio",
+   "/api/v1/stocks/watchlist"
+  ],
+  "intentEn": "Read one stock (price, chart) and place an order",
+  "intentKo": "종목 하나의 시세·차트 확인 및 주문",
+  "intentBasis": "name-prefix:/stocks/[symbol]"
+ },
+ {
+  "route": "/stocks/alerts",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks",
+   "/api/v1/stocks/alerts",
+   "/api/v1/stocks/alerts/events"
+  ],
+  "intentEn": "Manage price alerts",
+  "intentKo": "가격 알림 관리",
+  "intentBasis": "name-prefix:/stocks/alerts"
+ },
+ {
+  "route": "/stocks/community",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/board/stock-posts"
+  ],
+  "intentEn": "Stock discussion",
+  "intentKo": "종목 토론",
+  "intentBasis": "name-prefix:/stocks/community"
+ },
+ {
+  "route": "/stocks/compare",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks"
+  ],
+  "intentEn": "Compare stocks",
+  "intentKo": "종목 비교",
+  "intentBasis": "name-prefix:/stocks/compare"
+ },
+ {
+  "route": "/stocks/derivatives",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/stocks/derivatives/markets"
+  ],
+  "intentEn": "Derivatives view",
+  "intentKo": "파생상품 화면",
+  "intentBasis": "name-prefix:/stocks/derivatives"
+ },
+ {
+  "route": "/stocks/history",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Review own trade history",
+  "intentKo": "본인 체결 내역 검토",
+  "intentBasis": "name-prefix:/stocks/history"
+ },
+ {
+  "route": "/stocks/league",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Trading league standings",
+  "intentKo": "트레이딩 리그 순위",
+  "intentBasis": "name-prefix:/stocks/league"
+ },
+ {
+  "route": "/stocks/portfolio",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks/halt-receipts",
+   "/api/v1/stocks/portfolio"
+  ],
+  "intentEn": "Review own positions",
+  "intentKo": "본인 보유 종목 검토",
+  "intentBasis": "name-prefix:/stocks/portfolio"
+ },
+ {
+  "route": "/stocks/watchlist",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/stocks/watchlist"
+  ],
+  "intentEn": "Manage a watchlist",
+  "intentKo": "관심 종목 관리",
+  "intentBasis": "name-prefix:/stocks/watchlist"
+ },
+ {
+  "route": "/treasury",
+  "group": "G3",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Public treasury transparency",
+  "intentKo": "국고 투명성 공개",
+  "intentBasis": "name-prefix:/treasury"
+ },
+ {
+  "route": "/wallet",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/bank/loans",
+   "/api/v1/rewards/availability",
+   "/api/v1/stocks/portfolio",
+   "/api/v1/wallet"
+  ],
+  "intentEn": "See own balance, transfer, review receipt",
+  "intentKo": "본인 잔액 확인, 송금, 영수증 검토",
+  "intentBasis": "name-prefix:/wallet"
+ },
+ {
+  "route": "/wallet/activity",
+  "group": "G3",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/game-clock",
+   "/api/v1/wallet/activity"
+  ],
+  "intentEn": "Search and review own ledger activity",
+  "intentKo": "본인 원장 내역 검색 및 검토",
+  "intentBasis": "name-prefix:/wallet/activity"
+ },
+ {
+  "route": "/wallet/activity/transactions/[transactionId]",
+  "group": "G3",
+  "access": "member",
+  "dynamic": true,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/wallet/activity/transactions/${transactionId}"
+  ],
+  "intentEn": "Inspect one own transaction in exact amounts",
+  "intentKo": "본인 거래 한 건을 정확한 금액으로 확인",
+  "intentBasis": "name-prefix:/wallet/activity/transactions"
+ },
+ {
+  "route": "/businesses",
+  "group": "G4",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/business-equity",
+   "/api/v1/business-types",
+   "/api/v1/businesses/my-v2",
+   "/api/v1/progression/early-game",
+   "/api/v1/shop/inventory"
+  ],
+  "intentEn": "Run businesses and ventures",
+  "intentKo": "사업 및 벤처 운영",
+  "intentBasis": "name-prefix:/businesses"
+ },
+ {
+  "route": "/businesses/ventures",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run businesses and ventures",
+  "intentKo": "사업 및 벤처 운영",
+  "intentBasis": "name-prefix:/businesses"
+ },
+ {
+  "route": "/collections",
+  "group": "G4",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/auth/me"
+  ],
+  "intentEn": "Track collections",
+  "intentKo": "수집 현황 확인",
+  "intentBasis": "name-prefix:/collections"
+ },
+ {
+  "route": "/enterprises",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/enterprises/public"
+  ],
+  "intentEn": "Enterprise ownership",
+  "intentKo": "기업 소유 현황",
+  "intentBasis": "name-prefix:/enterprises"
+ },
+ {
+  "route": "/inventory",
+  "group": "G4",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/profile",
+   "/api/v1/shop/holdings"
+  ],
+  "intentEn": "Manage owned items",
+  "intentKo": "보유 아이템 관리",
+  "intentBasis": "name-prefix:/inventory"
+ },
+ {
+  "route": "/marketplace",
+  "group": "G4",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/marketplace/listings"
+  ],
+  "intentEn": "Trade items between members",
+  "intentKo": "회원 간 아이템 거래",
+  "intentBasis": "name-prefix:/marketplace"
+ },
+ {
+  "route": "/marketplace/auction",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/market/secret-auction"
+  ],
+  "intentEn": "Trade items between members",
+  "intentKo": "회원 간 아이템 거래",
+  "intentBasis": "name-prefix:/marketplace"
+ },
+ {
+  "route": "/shop",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/profile",
+   "/api/v1/shop/catalog",
+   "/api/v1/shop/catalog${querySuffix}",
+   "/api/v1/shop/public-catalog${querySuffix}",
+   "/api/v1/wallet"
+  ],
+  "intentEn": "Browse, review and buy items",
+  "intentKo": "상품 탐색·구매 검토·구매",
+  "intentBasis": "name-prefix:/shop"
+ },
+ {
+  "route": "/shop/catalog",
+  "group": "G4",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/early-game/today",
+   "/api/v1/shop/catalog",
+   "/api/v1/shop/holdings${mineStatus"
+  ],
+  "intentEn": "Browse the catalog",
+  "intentKo": "카탈로그 탐색",
+  "intentBasis": "name-prefix:/shop/catalog"
+ },
+ {
+  "route": "/spaces",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Spaces and real estate",
+  "intentKo": "공간 및 부동산",
+  "intentBasis": "name-prefix:/spaces"
+ },
+ {
+  "route": "/spaces/real-estate",
+  "group": "G4",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Spaces and real estate",
+  "intentKo": "공간 및 부동산",
+  "intentBasis": "name-prefix:/spaces"
+ },
+ {
+  "route": "/arcade",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": true,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/casino/clock",
+   "/api/v1/casino/coin/fairness",
+   "/api/v1/casino/coin/terms",
+   "/api/v1/casino/games/terms",
+   "/api/v1/casino/history",
+   "/api/v1/casino/self-limit"
+  ],
+  "intentEn": "Arcade games",
+  "intentKo": "아케이드 게임",
+  "intentBasis": "name-prefix:/arcade"
+ },
+ {
+  "route": "/calendar",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/early-game/today",
+   "/api/v1/engagement/early-game",
+   "/api/v1/seasons/events",
+   "/api/v1/shop/catalog"
+  ],
+  "intentEn": "Economic calendar",
+  "intentKo": "경제 일정",
+  "intentBasis": "name-prefix:/calendar"
+ },
+ {
+  "route": "/casino",
+  "group": "G5",
+  "access": "public",
+  "dynamic": false,
+  "loading": true,
+  "error": true,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Casino games (risk disclosures apply)",
+  "intentKo": "카지노 게임(위험 고지 적용)",
+  "intentBasis": "name-prefix:/casino"
+ },
+ {
+  "route": "/dashboard",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/stocks/alerts/events",
+   "/api/v1/stocks/history",
+   "/api/v1/stocks/portfolio",
+   "/api/v1/stocks/watchlist",
+   "/api/v1/wallet"
+  ],
+  "intentEn": "Personal overview",
+  "intentKo": "개인 현황 개요",
+  "intentBasis": "name-prefix:/dashboard"
+ },
+ {
+  "route": "/lobby",
+  "group": "G5",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Multiplayer lobby",
+  "intentKo": "멀티플레이어 로비",
+  "intentBasis": "name-prefix:/lobby"
+ },
+ {
+  "route": "/prediction",
+  "group": "G5",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Prediction market",
+  "intentKo": "예측 시장",
+  "intentBasis": "name-prefix:/prediction"
+ },
+ {
+  "route": "/progression",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/progression",
+   "/api/v1/progression/credit",
+   "/api/v1/progression/early-game"
+  ],
+  "intentEn": "See progression and prestige",
+  "intentKo": "성장 및 프레스티지 확인",
+  "intentBasis": "name-prefix:/progression"
+ },
+ {
+  "route": "/progression/prestige",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "See progression and prestige",
+  "intentKo": "성장 및 프레스티지 확인",
+  "intentBasis": "name-prefix:/progression"
+ },
+ {
+  "route": "/quests",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/early-game/first-day",
+   "/api/v1/early-game/today",
+   "/api/v1/engagement",
+   "/api/v1/engagement/dopamine/vip-chest/status",
+   "/api/v1/engagement/early-game"
+  ],
+  "intentEn": "Complete quests",
+  "intentKo": "퀘스트 수행",
+  "intentBasis": "name-prefix:/quests"
+ },
+ {
+  "route": "/seasons",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/seasons/current",
+   "/api/v1/seasons/events",
+   "/api/v1/seasons/events/${selected.event_id}/leaderboard"
+  ],
+  "intentEn": "Season status",
+  "intentKo": "시즌 현황",
+  "intentBasis": "name-prefix:/seasons"
+ },
+ {
+  "route": "/work",
+  "group": "G5",
+  "access": "member",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/work",
+   "/api/v1/work/assignments",
+   "/api/v1/work/profile",
+   "/api/v1/work/qualifications",
+   "/api/v1/work/tasks"
+  ],
+  "intentEn": "Do jobs and earn",
+  "intentKo": "직업 수행 및 수입",
+  "intentBasis": "name-prefix:/work"
+ },
+ {
+  "route": "/[locale]/blog",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read articles (locale-prefixed SEO path)",
+  "intentKo": "글 읽기(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/blog"
+ },
+ {
+  "route": "/[locale]/blog/[slug]",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read articles (locale-prefixed SEO path)",
+  "intentKo": "글 읽기(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/blog"
+ },
+ {
+  "route": "/announcements",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/announcements"
+  ],
+  "intentEn": "Read announcements",
+  "intentKo": "공지 읽기",
+  "intentBasis": "name-prefix:/announcements"
+ },
+ {
+  "route": "/announcements/[announcementId]",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/announcements"
+  ],
+  "intentEn": "Read announcements",
+  "intentKo": "공지 읽기",
+  "intentBasis": "name-prefix:/announcements"
+ },
+ {
+  "route": "/blog",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read articles",
+  "intentKo": "글 읽기",
+  "intentBasis": "name-prefix:/blog"
+ },
+ {
+  "route": "/blog/[slug]",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Read articles",
+  "intentKo": "글 읽기",
+  "intentBasis": "name-prefix:/blog"
+ },
+ {
+  "route": "/board",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/board/stock-posts${suffix}"
+  ],
+  "intentEn": "Read and write board posts",
+  "intentKo": "게시판 읽기·쓰기",
+  "intentBasis": "name-prefix:/board"
+ },
+ {
+  "route": "/board/[postId]",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/board/posts/${encodedPostId}",
+   "/api/v1/board/posts/${encodedPostId}/comments",
+   "/api/v1/board/public/posts/${encodeURIComponent",
+   "/api/v1/board/public/posts/${encodedPostId}",
+   "/api/v1/board/public/posts/${encodedPostId}/comments"
+  ],
+  "intentEn": "Read and write board posts",
+  "intentKo": "게시판 읽기·쓰기",
+  "intentBasis": "name-prefix:/board"
+ },
+ {
+  "route": "/chat",
+  "group": "G6",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/chat/conversations",
+   "/api/v1/chat/conversations/${encodeURIComponent"
+  ],
+  "intentEn": "Private and group messages",
+  "intentKo": "개인/그룹 메시지",
+  "intentBasis": "name-prefix:/chat"
+ },
+ {
+  "route": "/clubs",
+  "group": "G6",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/clubs${searchQuery"
+  ],
+  "intentEn": "Clubs and club management",
+  "intentKo": "클럽 및 클럽 관리",
+  "intentBasis": "name-prefix:/clubs"
+ },
+ {
+  "route": "/clubs/[clubId]",
+  "group": "G6",
+  "access": "member",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/clubs/${encodeURIComponent"
+  ],
+  "intentEn": "Clubs and club management",
+  "intentKo": "클럽 및 클럽 관리",
+  "intentBasis": "name-prefix:/clubs"
+ },
+ {
+  "route": "/clubs/[clubId]/members",
+  "group": "G6",
+  "access": "member",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/clubs/${encodeURIComponent"
+  ],
+  "intentEn": "Clubs and club management",
+  "intentKo": "클럽 및 클럽 관리",
+  "intentBasis": "name-prefix:/clubs"
+ },
+ {
+  "route": "/clubs/new",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/clubs"
+  ],
+  "intentEn": "Clubs and club management",
+  "intentKo": "클럽 및 클럽 관리",
+  "intentBasis": "name-prefix:/clubs"
+ },
+ {
+  "route": "/clubs/warfare",
+  "group": "G6",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [
+   "/api/v1/clubs"
+  ],
+  "intentEn": "Clubs and club management",
+  "intentKo": "클럽 및 클럽 관리",
+  "intentBasis": "name-prefix:/clubs"
+ },
+ {
+  "route": "/gallery",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/photos"
+  ],
+  "intentEn": "View and submit photos",
+  "intentKo": "사진 보기 및 제출",
+  "intentBasis": "name-prefix:/gallery"
+ },
+ {
+  "route": "/gallery/[photoId]",
+  "group": "G6",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/photos"
+  ],
+  "intentEn": "View and submit photos",
+  "intentKo": "사진 보기 및 제출",
+  "intentBasis": "name-prefix:/gallery"
+ },
+ {
+  "route": "/gallery/submit",
+  "group": "G6",
+  "access": "member",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/photos/mine"
+  ],
+  "intentEn": "View and submit photos",
+  "intentKo": "사진 보기 및 제출",
+  "intentBasis": "name-prefix:/gallery"
+ },
+ {
+  "route": "/newspaper",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/newspaper/weekly-brief",
+   "/api/v1/stocks",
+   "/api/v1/stocks/market-events"
+  ],
+  "intentEn": "Read the economy newspaper",
+  "intentKo": "경제 신문 읽기",
+  "intentBasis": "name-prefix:/newspaper"
+ },
+ {
+  "route": "/safety",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Safety and takedown requests",
+  "intentKo": "안전 및 게시중단 요청",
+  "intentBasis": "name-prefix:/safety"
+ },
+ {
+  "route": "/safety/takedown",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Safety and takedown requests",
+  "intentKo": "안전 및 게시중단 요청",
+  "intentBasis": "name-prefix:/safety"
+ },
+ {
+  "route": "/search",
+  "group": "G6",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Search the site",
+  "intentKo": "사이트 검색",
+  "intentBasis": "name-prefix:/search"
+ },
+ {
+  "route": "/[locale]/tools/compound-interest-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator (locale-prefixed SEO path)",
+  "intentKo": "계산기 사용(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/tools"
+ },
+ {
+  "route": "/[locale]/tools/compound-interest-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator (locale-prefixed SEO path)",
+  "intentKo": "계산기 사용(로케일 접두 SEO 경로)",
+  "intentBasis": "name-prefix:/[locale]/tools"
+ },
+ {
+  "route": "/calculators",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Choose a calculator",
+  "intentKo": "계산기 선택",
+  "intentBasis": "name-prefix:/calculators"
+ },
+ {
+  "route": "/tools",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/capital-gains-tax-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/capital-gains-tax-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/compound-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/compound-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/crypto-apy-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/dividend-tax-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/dividend-tax-calculator/[ticker]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/farming-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/farming-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/fire-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/gift-tax-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/gift-tax-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/goal-wealth-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/isa-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/isa-calculator/[slug]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/kimchi-premium-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/kimchi-premium-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/loan-interest-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/loan-interest-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/pension-tax-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/pension-tax-calculator/[slug]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/quant-studio",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/real-estate-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/real-estate-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/retirement-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/retirement-calculator/[slug]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/salary-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/salary-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/stock-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/stock-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/tax-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/youth-leap-calculator",
+  "group": "G7",
+  "access": "public",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": false,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/tools/youth-leap-calculator/[preset]",
+  "group": "G7",
+  "access": "public",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Run a calculator or planning tool",
+  "intentKo": "계산기/계획 도구 사용",
+  "intentBasis": "name-prefix:/tools"
+ },
+ {
+  "route": "/admin",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/business-types",
+   "/api/v1/admin/controls",
+   "/api/v1/admin/economy/reconciliations/latest",
+   "/api/v1/admin/season-events",
+   "/api/v1/admin/stocks",
+   "/api/v1/admin/users"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/analytics",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/api-health/status",
+   "/api/v1/admin/stocks",
+   "/api/v1/admin/users",
+   "/api/v1/seo/status/admin"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/api-health",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/api-health/status"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/bank",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/bank"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/blog",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/blog-verified"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/bonds",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/bonds/coupon-logs",
+   "/api/v1/admin/bonds/list",
+   "/api/v1/admin/bonds/overview"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/catalog",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/business-types",
+   "/api/v1/admin/season-events"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/central-bank",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/content",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/announcements",
+   "/api/v1/admin/photos",
+   "/api/v1/admin/photos/submissions"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/controls",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/controls"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/discord",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/discord"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/economy",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/controls/auto-policy",
+   "/api/v1/admin/economy",
+   "/api/v1/admin/economy/ai-status",
+   "/api/v1/admin/economy/alerts",
+   "/api/v1/admin/economy/bulk-payouts/${payoutId}/report",
+   "/api/v1/admin/economy/council-debate",
+   "/api/v1/admin/economy/macro-v2",
+   "/api/v1/admin/economy/monetary/auto-regulation/status",
+   "/api/v1/admin/economy/monetary/certificates/mints",
+   "/api/v1/admin/economy/monetary/certificates/retirements",
+   "/api/v1/admin/economy/monetary/orders",
+   "/api/v1/admin/economy/monetary/telemetry",
+   "/api/v1/admin/economy/reconciliations/latest",
+   "/api/v1/admin/economy/stats",
+   "/api/v1/admin/economy/velocity"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/economy/scenario-lab",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/economy/scenario-lab/preview"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/enterprises",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/enterprises/dividend-logs",
+   "/api/v1/admin/enterprises/overview",
+   "/api/v1/admin/enterprises/private",
+   "/api/v1/admin/enterprises/soes"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/fx",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/fx/status"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/help",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/help/articles"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/kdic",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/kdic/ledger-integrity",
+   "/api/v1/admin/kdic/overview"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/audit/events${searchQuery",
+   "/api/v1/admin/users"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs/activity",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/activity/logs",
+   "/api/v1/admin/activity/traffic",
+   "/api/v1/admin/users"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs/delivery",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/discord-outbox-events"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs/errors",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs/integrity",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/audit/dispositions",
+   "/api/v1/admin/audit/retention",
+   "/api/v1/admin/audit/verifications"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/logs/system",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/logs/system"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/market",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/stocks",
+   "/api/v1/admin/stocks/dynamics",
+   "/api/v1/admin/stocks/market-events"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/market/ai-news",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/ai-news/batches/latest",
+   "/api/v1/admin/ai-news/models",
+   "/api/v1/admin/ai-news/settings"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/mint",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/money-flow",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/treasury/user-money-flows"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/operations/storage",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/operations/storage"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/pension",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/pension/overview",
+   "/api/v1/admin/pension/recent-payouts"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/safety",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/safety/chat-reports",
+   "/api/v1/admin/safety/takedowns"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/security",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/security/ip-blocks"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/seo",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/seo/status/admin"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/seo-audit",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/shop",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/shop/items"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/support",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/support/threads${status",
+   "/api/v1/admin/support/threads/${encodeURIComponent"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/treasury",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/treasury/expenditure",
+   "/api/v1/admin/treasury/overview",
+   "/api/v1/admin/treasury/revenue",
+   "/api/v1/admin/treasury/swf",
+   "/api/v1/admin/treasury/transactions"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/treasury/grants",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/treasury/grants"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/users",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/users"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/users/[id]",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": true,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/audit/events",
+   "/api/v1/admin/users",
+   "/api/v1/admin/users/${encodeURIComponent"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/admin/work",
+  "group": "G9",
+  "access": "admin",
+  "dynamic": false,
+  "loading": true,
+  "error": false,
+  "metadata": true,
+  "pageApis": [
+   "/api/v1/admin/work",
+   "/api/v1/admin/work/stats"
+  ],
+  "intentEn": "Operate one admin area (verified admin only; audit applies)",
+  "intentKo": "관리 영역 운영(검증된 관리자 전용, 감사 적용)",
+  "intentBasis": "name-prefix:/admin"
+ },
+ {
+  "route": "/developer",
+  "group": "G8",
+  "access": "admin",
+  "dynamic": false,
+  "loading": false,
+  "error": false,
+  "metadata": true,
+  "pageApis": [],
+  "intentEn": "Developer information (admin-gated)",
+  "intentKo": "개발자 정보(관리자 전용)",
+  "intentBasis": "name-prefix:/developer"
+ }
+]
