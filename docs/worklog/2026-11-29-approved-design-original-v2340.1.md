@@ -1,0 +1,2 @@
+# Approved reference registration v2026.11.29.2340.1
+Start: 23:38 KST; main 1df1150e979106ec03d682a10f1f1348bff0a44c. Separate docs worktree. Previous repeated non-execution, image transfer delay and false equivalence between planning and production recorded. Midpoint: preserve exact owner-transferred bytes and 180 actual routes, bilingual Gemini production task. Finish: checksum verified; original registration only, zero validated new route pairs, additional images not transferred, Gemini dispatch not proven. No runtime changes.
