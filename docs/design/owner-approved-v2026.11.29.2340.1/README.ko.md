@@ -10,3 +10,5 @@
 [Claude 조건부 인계](CLAUDE_HANDOFF.ko.md): 전체 디자인 검증 전 개발 보류.
 
 [Gemini 실제 시안 미리보기](gemini-candidate-v2026.11.30.0124/README.ko.md) — 검수 후보, 구현 승인 아님.
+
+**현재 디자인 결정: 사용자 거부 / HOLD_DESIGN.** [강화된 재제작 지시](refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.ko.md).

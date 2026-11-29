@@ -10,3 +10,5 @@ Original owner-transferred bytes: SHA-256 `a18c8f7f389933da9ee0d47d6de331a238384
 Conditional frontend handoff: [EN](CLAUDE_HANDOFF.md) / [KO](CLAUDE_HANDOFF.ko.md). HOLD_DESIGN until independent route/asset verification.
 
 [Actual Gemini candidate preview](gemini-candidate-v2026.11.30.0124/README.md) — HOLD, not implementation acceptance.
+
+**Current design decision: OWNER_REJECTED / HOLD_DESIGN.** [Refinement](refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.md).
