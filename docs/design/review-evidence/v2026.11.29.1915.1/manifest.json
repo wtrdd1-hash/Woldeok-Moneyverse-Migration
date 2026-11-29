@@ -1,0 +1,572 @@
+[
+  {
+    "route": "/",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/01-guest-home-1280.png",
+    "sha256": "5291f96029231696dc843ddb763112099588d27d901a660e6999e7e3e0dba56e",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/01-guest-home-390.png",
+    "sha256": "0b634de629ecb7d8074a270a58db957e8f2dcf5224d7a95fb937e42d31e795a2",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/dashboard",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/02-member-home-1280.png",
+    "sha256": "03da735de171f1604969e252a194af587bcc913dd0aa08606e67cde49df18394",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/dashboard",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/02-member-home-390.png",
+    "sha256": "0b4f9e70180463ad1f4edacc0309191be0e58fd7c1a591b295b7870f653dd555",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/wallet",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/03-wallet-1280.png",
+    "sha256": "0ec295bc7193a7c137a6b8a1e087717ad95457d5d5f84526a7b19f784d132e24",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/wallet",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/03-wallet-390.png",
+    "sha256": "2bb204a4e8f070d445f3dd699ec851c0343659deef4cc12c35d6acb1b0d47cac",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/bank",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/04-bank-1280.png",
+    "sha256": "eb820d2c338f9d30c30ec9f6b6ef999ba9a6b0be7688acb35630d85d62af44d8",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/bank",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/04-bank-390.png",
+    "sha256": "a4499844c601c81eb414469874a07fa4e4ef42b0593aa53b5531b4be0d728146",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/05-stocks-1280.png",
+    "sha256": "c83c2fe988b0b9cca1dc2078d1a9b6771c1b50041c49d1d7b011faa27eaae848",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/05-stocks-390.png",
+    "sha256": "6fb01238eac6be0fcf4594047c3f777189b1b11d5c08c3189910024c1c777748",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/shop",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/06-shop-1280.png",
+    "sha256": "d62368e62a2ba3ab54b6de84e3882158df7d95cacdeab6b47d778c6aa63493e6",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/shop",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/06-shop-390.png",
+    "sha256": "6adea4b8f6be864724c355e8b6c740a80bf6b491679f115a67ce92c3c55c5fb7",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/quests",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/07-quests-1280.png",
+    "sha256": "054c2b58a0e7527da0142cdba1bab9b0b7397e354400166e29fd45b3b505c913",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/quests",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/07-quests-390.png",
+    "sha256": "ff055f67320be4d7f28792d247b969566e5a7a8665f43fa52256a2d8540f1e2d",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/work",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/08-work-1280.png",
+    "sha256": "17701c84dd3d8fed6d5981047590f27eac9405c00a76dfbec47bf05bec36245b",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/casino",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/09-casino-1280.png",
+    "sha256": "57dbd9bded4de5d4654716de8eaf01348e480b262a10b65089225f80c47cdb3c",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/seasons",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/10-seasons-1280.png",
+    "sha256": "213878649eb66bde95113a8d91d9f163dccd9875723112e611d218b99914def8",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/board",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/11-board-1280.png",
+    "sha256": "8e6a49024717a116a18c0c44646df7284893795f571f1fbb33e34a25370182dd",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/chat",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/12-chat-1280.png",
+    "sha256": "d8aa71faf6fcc0fbc95273ae9507cd1db1144cabf6b718648964b7a3f26e326d",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/admin",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/13-admin-1280.png",
+    "sha256": "e44996f0c0e8d407402772241df4b5bfb2d3edd32aa2ec726d07cc809afc1b6b",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/admin",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/13-admin-390.png",
+    "sha256": "0206adeb3209c5aa335e515c7b57bffc47d72a2cdcbfd79d41a9199b7f294206",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/[symbol]",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/14-stock-detail-1280.png",
+    "sha256": "64db5be9abcd63e7634dd7ae5fa7ea9c84560a71cbcd5e5b35745822784f1b98",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/history",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/15-stock-history-1280.png",
+    "sha256": "27c85832dc731095546575cc7d623d5a2bd3d062099928d923160f28da822e6f",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/bonds",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/16-bonds-1280.png",
+    "sha256": "f6f5da4a47bc4d99b7ffccfa3b3c1e96bf5aeeadf9b7a5dabecafa9d6fb3fd91",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/profile",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/17-profile-1280.png",
+    "sha256": "631718f8b41b1a42e7239201172dce0ad4c859c0c6cec866f7792f9347e885b1",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/account/security",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/18-account-security-1280.png",
+    "sha256": "0307304f8b20e2acd4d135c0fbefa744a7626db0b5cffc13bd449b5cee74326c",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/help",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/19-help-1280.png",
+    "sha256": "52a260559bb5758ca8a12ad00d2fc271f9811fc8d6a93bc08d24afb18b1b0435",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/help/[slug]",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/20-help-article-1280.png",
+    "sha256": "cdc9bb7dd4aa571a23ab9d7781c0d5f7c97ce45367c1ba38016d3ae14e592b5a",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/terms",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/21-terms-1280.png",
+    "sha256": "42ca4d107c25e8568261c28429351dfe78adacb4bc790540ba3203f6ea2351e7",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/register",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/22-register-1280.png",
+    "sha256": "27262df25550d872880c7ff0146961ba65a32a74ccd65b3e3c09b53bf21b1222",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/forgot-password",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/23-forgot-password-1280.png",
+    "sha256": "22c79e9a80b5c6e38ed6cd48ef9c5c4b1b154bc1a541bc8c16e4b64b994cbaf7",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/login",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/24-login-1280.png",
+    "sha256": "95976b02c60d8f89a53bc7e0099a597f50582d9c7d7c6a9cfd7533b12f95a7f8",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/watchlist",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/25-stock-watchlist-1280.png",
+    "sha256": "14fa79dfc6e2bfcce87c0380c44fd7ada26021a82c69c2fed5186fa7fcdc5366",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/alerts",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/26-stock-alerts-1280.png",
+    "sha256": "9eb9b0c5b6b66141bc706649299dd9ee5886451283a95d2db9de642ca06c1b0a",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/compare",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/27-stock-compare-1280.png",
+    "sha256": "7dc8566f892480b83af42cb3f75791abf44794a983d1b2d1b86af33135fdeac7",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/portfolio",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/28-stock-portfolio-1280.png",
+    "sha256": "5f372fa70e20145bfdcbf993ea295ed8bb3dffacc78450f8dcdaaff5b73a9031",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/league",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/29-stock-league-1280.png",
+    "sha256": "b876920582fd18adc17da1c28d8668d6af6eb0cc141a429291420466c05a110e",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/stocks/derivatives",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/30-stock-derivatives-1280.png",
+    "sha256": "6d8d8e498e7c9f95e02f7aee45fce9c4493255b747ed318b88ecfd192992ef1a",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/bank/savings-pot",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/31-savings-pot-1280.png",
+    "sha256": "fe48095d904cd3f71ccd534d3d7b6ad111f11410bc3de78410c3c8c498e45113",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/treasury",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/32-treasury-1280.png",
+    "sha256": "c7cd0e2538a2b11f5ee182423f8e6c345221cf6836d73ea9907ac2807f20215e",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/central-bank",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/33-central-bank-1280.png",
+    "sha256": "7f27234e54a83610d481fcf7731ce078cd5c09247ac98499f80534a4877bd749",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/mint",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/34-mint-1280.png",
+    "sha256": "a030c0aec7b1c41821bbab1ad0c6a2367469a8ed1ea5d35ac14d7daae58eff15",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/pension",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/35-pension-1280.png",
+    "sha256": "ce614c8d44adf6d7149ed945e402178242deee513935c5e745b06ef17fe97a1c",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/kdic",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/36-kdic-1280.png",
+    "sha256": "6532baa0b5900797a025d6128cde43a6c4b09c4613654f85c6b5c14c718c53f9",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/fx",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/37-fx-1280.png",
+    "sha256": "495a49b440e948d281b07d200081c28040e566ae447875739e7c0538cba613a7",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/38-tools-1280.png",
+    "sha256": "9c35d9277e67643c2b6f9e36b68eb1a7dbaaa917e66e1e6cabe40bf2b5b2b046",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/loan-interest-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/39-loan-calculator-1280.png",
+    "sha256": "ef003067564f0e2b2defb8036b499794faf797ffdaad65cabc6ab96a1b2b4b65",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/real-estate-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/40-real-estate-1280.png",
+    "sha256": "98fe905fe560a1b4abdd4271f35815183414132104f25acb82f296779bf28180",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/capital-gains-tax-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/41-capital-gains-1280.png",
+    "sha256": "0db5c3a87f429fee3f5717fd1ff41eddc798bf4de1181a2a4bf04469a3536cc0",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/kimchi-premium-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/42-kimchi-1280.png",
+    "sha256": "7b4f7ef36342c61df1f5fba50bbc76b73a9c6f0dd8a2ad9e693bdab24c0a423c",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/gift-tax-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/43-gift-tax-1280.png",
+    "sha256": "c0c968a44c41701ca0546c2016b6c53bd3465ca5d63893e8c72f25cda5a5340b",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/youth-leap-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/44-youth-leap-1280.png",
+    "sha256": "414a1e80c1e676679fded5de84847f4530ffcb1f748d434ed4137ea4d0da9af6",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/farming-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/45-farming-1280.png",
+    "sha256": "35cebf4060fafe1366ecbe99ede3bbd701aec01ad1a6fe68f6a16deb095e1bbe",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/tax-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/46-tax-calculator-1280.png",
+    "sha256": "f9e648d673a86a0398b41bd243186aadae0b6c435b29dc3dce79467e7fe72e86",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/retirement-calculator",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/47-retirement-calculator-1280.png",
+    "sha256": "e4305021271576280d92a0f17a1b2f08dbda7290766b0f8a92c02203da3cfca2",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/calculators",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/48-calculators-1280.png",
+    "sha256": "c52f80f976ce65e8c0e4eaaf90fce46aa0553f19104626a0c2404afdc38a52f0",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  },
+  {
+    "route": "/tools/quant-studio",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/49-quant-studio-1280.png",
+    "sha256": "e99945046e7f2d0d79ccc6e101ecba10560e9febcc864c2bf1005a4f96e30534",
+    "source": "6491c3e2a3224f20bfa4469bf3f275c0fa9348ef",
+    "status": "STATIC_PREVIEW_ONLY"
+  }
+]
