@@ -8,3 +8,5 @@ Original owner-transferred bytes: SHA-256 `a18c8f7f389933da9ee0d47d6de331a238384
 [180 route inventory](routes.txt) · [Gemini production assignment](GEMINI_TASK.md). Functional authority: ../../DOCUMENT_AUTHORITY.md and ../../planning/INTEGRATED_PLANNING_MASTER.md. Current owner instruction supersedes historical visual references, not business/security constraints. Design first; no runtime development or deployment until the design gate. Actual newly validated route pairs: 0/180. Independent art files registered in this PR: 0. Additional generated images have not yet reached MiniPC. Do not count this reference as a finished screen.
 
 Conditional frontend handoff: [EN](CLAUDE_HANDOFF.md) / [KO](CLAUDE_HANDOFF.ko.md). HOLD_DESIGN until independent route/asset verification.
+
+[Actual Gemini candidate preview](gemini-candidate-v2026.11.30.0124/README.md) — HOLD, not implementation acceptance.
