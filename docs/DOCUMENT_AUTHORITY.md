@@ -1,6 +1,8 @@
+> **Current role and visual authority v2026.11.30.1120.1:** [Single design authority](design/CURRENT_UI_DESIGN.md). Gemini/Antigravity authors designs and illustrations; Claude implements reviewed designs only; GPT independently verifies. Older visual selections and conflicting roles are historical. Design/Test/Production acceptance is separate. Adopted business, security and finance requirements remain.
+
 # Current Document Authority
 
-**Version:** v2026.11.24.DOCSYNC.1 · **Owner-confirmed rules; integration candidate, not runtime acceptance.** [한국어](DOCUMENT_AUTHORITY.ko.md).
+**Version:** v2026.11.30.1120.1 · **Owner-confirmed rules; integration candidate, not runtime acceptance.** [한국어](DOCUMENT_AUTHORITY.ko.md).
 
 ## Read order
 
@@ -20,7 +22,7 @@ A document in an unmerged branch is a candidate unless the owner has explicitly 
 | Backend | Spring Boot owns identity/session/roles, profiles, APIs and business contracts; PostgreSQL restricted functions retain ledger authority |
 | Existing presentation | Spring MVC/Thymeleaf and legacy Next/static screens are transitional implementations; preserve verified behavior until gated replacement |
 | Legacy Nest | Existing code/gateway dependencies require endpoint mapping before retirement; their presence does not select Nest as the new backend |
-| Design | Nov23 revised v10, immutable39888c7d26bdf688737a77b93a7da29e230b4168; preserve Nov18/v8/v10 assets and per-screen approval status |
+| Design | Gemini/Antigravity design-only authorship; Claude reviewed design implementation; GPT independent verification. Candidate PR #3501; acceptance HOLD. Prior visual assets preserved as history. |
 | Logo | Actual existing favicon bytes, never a replacement letter W or generated imitation |
 | Money and data | Canonical integer strings for balances, exact decimal arithmetic where required, real actor-bound APIs/receipts; no Number(balance), mock success or fake fallback prices |
 | Identity UX | Spring-verified identity/profile/roles, no-store user responses, honest loading/empty/error/session-expired states and no cross-user leakage |

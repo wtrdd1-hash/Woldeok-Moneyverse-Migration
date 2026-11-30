@@ -1,7 +1,3 @@
-# Design assets — one current visual baseline
+# Design assets — current workflow
 
-**ACTIVE: [Nov 23 v10 gallery (180 images)](game-ui-v2026.11.23.10/README.md)**
-
-[Single authority / selection rules](CURRENT_UI_DESIGN.md) · [180-route manifest with SHA-256](CURRENT_UI_DESIGN_MANIFEST.json) · [한국어](README.ko.md).
-
-**ARCHIVED (not for implementation):** [Nov 23 v8 gallery](game-ui-v2026.11.23.8/README.md) and [Nov 18 source concepts](all-pages-v2026.11.18.12/README.md). Other older screenshot directories are also historical/non-authoritative. Do not use any old image as a fallback. The v10 files passed integrity QA but individual visual acceptance and live E2E tests remain open.
+[Active design authority](CURRENT_UI_DESIGN.md) · [Pending route manifest](CURRENT_UI_DESIGN_MANIFEST.json) · [한국어](README.ko.md). Gemini authors; Claude implements reviewed designs; GPT verifies. No accepted new gallery yet. [Historical selection and hashes](historical-v2026.11.24-authority/CURRENT_UI_DESIGN_MANIFEST.json). Historical assets must not be used as new implementation fallbacks.

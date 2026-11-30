@@ -1,6 +1,8 @@
+> **현행 최우선 역할 및 디자인 기준 v2026.11.30.1120.1:** [단일 디자인 기준](docs/design/CURRENT_UI_DESIGN.ko.md). Gemini/Antigravity 디자인·일러스트 전담, Claude 검증 시안 구현 전담, GPT 독립 검증. 기존 시각 버전 및 역할 배정은 이력 전용. 실제 시안 및 Test/운영 승인은 별도. 채택 기능·보안·금융 규정 유지.
+
 # 코딩 에이전트 규칙 및 설정 가이드라인 (GEMINI.md)
 
-**현행 디자인 단일 기준 (v2026.11.24.1):** UI 작업 전 [현행 이미지 기준](docs/design/CURRENT_UI_DESIGN.ko.md), [180경로 매니페스트](docs/design/CURRENT_UI_DESIGN_MANIFEST.json), [11월23일 v10 갤러리](docs/design/game-ui-v2026.11.23.10/README.ko.md) 확인. **v8·11월18일 보관 이미지 사용 및 임의 대체 금지.** 실제 기능·API·승인·승격은 별도 검증한다.
+> **이력 전용 — 현행 시각·역할 기준 아님.** **현행 디자인 단일 기준 (v2026.11.24.1):** UI 작업 전 [현행 이미지 기준](docs/design/CURRENT_UI_DESIGN.ko.md), [180경로 매니페스트](docs/design/CURRENT_UI_DESIGN_MANIFEST.json), [11월23일 v10 갤러리](docs/design/game-ui-v2026.11.23.10/README.ko.md) 확인. **v8·11월18일 보관 이미지 사용 및 임의 대체 금지.** 실제 기능·API·승인·승격은 별도 검증한다.
 
 ## Optional Codex ↔ Gemini review handoff (v2026.11.22.1)
 
