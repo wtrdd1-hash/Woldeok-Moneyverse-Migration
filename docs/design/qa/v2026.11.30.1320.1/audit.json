@@ -1,0 +1,1421 @@
+{
+  "captures": 362,
+  "integrity_errors": [],
+  "exact_duplicate_groups": [],
+  "placeholder_titles": {
+    "ja": 176,
+    "zh": 176,
+    "vi": 176
+  },
+  "route_files": 176,
+  "rows": [
+    {
+      "file": "-locale--blog--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "-locale--blog.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "-locale--guide-glossary--term-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "-locale--guide-glossary.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "-locale--tools-compound-interest-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "-locale--tools-compound-interest-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "account-deletion.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "account-notifications.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "account-privacy.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "account-security.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "account.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-analytics.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-api-health.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-bank.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-blog.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-bonds.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-catalog.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-central-bank.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-content.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-controls.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-discord.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-economy-scenario-lab.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-economy.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-enterprises.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-fx.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-help.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-kdic.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs-activity.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs-delivery.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs-errors.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs-integrity.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs-system.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-logs.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-market-ai-news.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-market.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-mint.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-money-flow.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-operations-storage.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-pension.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-safety.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-security.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-seo-audit.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-seo.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-shop.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-support.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-treasury-grants.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-treasury.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-users--id-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-users.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin-work.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "admin.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "advisor.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "announcements--announcementId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "announcements.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "arcade.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "bank-savings-pot.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "blog--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "blog.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "board--postId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "board.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "bonds.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "businesses-ventures.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "businesses.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "calculators.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "calendar.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "casino.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "central-bank.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "chat.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "clubs--clubId--members.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "clubs--clubId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "clubs-new.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "clubs-warfare.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "clubs.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "collections.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "dashboard.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "data-deletion.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "design-preview.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "developer.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "enterprises.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "features.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "forgot-password.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "fx.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "gallery--photoId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "gallery-submit.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "gallery.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-career-mastery.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-dopamine-system.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-glossary--term-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-glossary.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-stock-trading.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide-virtual-banking.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "guide.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "help--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "help.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "inventory.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "invite--code-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "kdic.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "lobby.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "login-providers.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "login.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "marketplace-auction.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "marketplace.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "mint.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "newspaper.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "pension.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "prediction.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "privacy.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "profile--userId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "profile-settings.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "profile.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "progression-prestige.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "progression.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "quests.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "register.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "reset-password.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "roadmap.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "safety-takedown.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "safety.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "search.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "seasons.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "shop-catalog.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "shop.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "spaces-real-estate.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "spaces.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "status.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks--symbol-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-alerts.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-community.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-compare.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-derivatives.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-history.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-league.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-portfolio.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "stocks-watchlist.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "support.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "terms.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-capital-gains-tax-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-capital-gains-tax-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-compound-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-compound-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-crypto-apy-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-dividend-tax-calculator--ticker-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-dividend-tax-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-farming-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-farming-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-fire-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-gift-tax-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-gift-tax-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-goal-wealth-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-isa-calculator--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-isa-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-kimchi-premium-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-kimchi-premium-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-loan-interest-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-loan-interest-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-pension-tax-calculator--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-pension-tax-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-quant-studio.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-real-estate-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-real-estate-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-retirement-calculator--slug-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-retirement-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-salary-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-salary-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-stock-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-stock-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-tax-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-youth-leap-calculator--preset-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools-youth-leap-calculator.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "tools.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "treasury.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "verify-email-change.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "verify-email.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "wallet-activity-transactions--transactionId-.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "wallet-activity.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    },
+    {
+      "file": "work.html",
+      "placeholder_locales": [
+        "ja",
+        "zh",
+        "vi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Claude SEO public audit v2026.11.30.1406.1
+Installed official claude-seo v2.6.3 from reviewed upstream commit 5d7d85ef32ade08dd4265cb678af8357ca6e6098 in isolated audit project, local plugin scope; marketplace registration is user-level. Public HTTPS GET of home, robots, sitemap, blog, tools, guide, llms all 200. Captured responses for Sonnet read-only analysis; no live full crawl or browser metrics claimed. Separate runtime setup task and audit task launched. No design/runtime changes, no admin access, no schedules or production deployment.
