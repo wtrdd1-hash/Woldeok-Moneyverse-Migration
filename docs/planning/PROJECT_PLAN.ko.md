@@ -1,3 +1,7 @@
+[최신 사용자 정정 v2026.11.30.2346.1] 기획은 필수 검수 통과 후 자동 승인 가능. 개별 수동 승인 의무만 대체. 승인 근거·버전·일시·상태·PR 기록 필수. 디자인 최종 승인 및 개발/병합/Test/운영 게이트는 별도 유지.
+
+[최신 기획 승인 게이트 v2026.11.30.2337.1] [통합 정리](../updates/v2026.11.30.2337.1-RECONCILIATION.ko.md): 개별 기획 사용자 명시 승인 필수, 구현 증거 별도, 최신 한국어 웹/영어 문서 및 디자인 우선 규정 적용. 미승인 기획은 초안 이력이며 신규 실적 중복 금지.
+
 ## v2026.11.24.0818 — Stitch Skills 로컬 적용 시험
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.

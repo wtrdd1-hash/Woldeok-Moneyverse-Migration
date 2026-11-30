@@ -1,0 +1,1040 @@
+[
+  {
+    "feature_id": "F675-103",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1781,
+        "heading": "## v2026.10.23.1186 — F675-103 Verified Digest Dispatch Hardening (FEATURE IMPROVEMENT / DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1796,
+        "heading": "## v2026.10.23.1184 — F675-103 Opt-in Notification Digest & Quiet Delivery (FEATURE ADDITION / DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1745,
+        "heading": "## v2026.10.23.1186 — F675-103 검증형 알림 묶음 발송 안전성 강화 (기능 보완 / 초안 / 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1760,
+        "heading": "## v2026.10.23.1184 — F675-103 회원 선택형 알림 묶음 요약·조용한 전달 (기능 추가 / 초안 / 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 547,
+        "heading": "## v2026.10.23.1186 — F675-103 Verified Digest Dispatch Hardening (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 552,
+        "heading": "## v2026.10.23.1184 — F675-103 Opt-in Notification Digest (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 509,
+        "heading": "## v2026.10.23.1186 — F675-103 검증형 알림 묶음 발송 안전성 강화 (기획 초안 / 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 514,
+        "heading": "## v2026.10.23.1184 — F675-103 회원 선택형 알림 묶음 요약 (기획 초안 / 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-104",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1752,
+        "heading": "## v2026.10.23.1190 — F675-104 Support Case State/Replay Integrity Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1766,
+        "heading": "## v2026.10.23.1188 — F675-104 Support Case Timeline, Triage and Escalation Receipts (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1716,
+        "heading": "## v2026.10.23.1190 — F675-104 고객지원 사건 상태·재시도 정합성 강화 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1730,
+        "heading": "## v2026.10.23.1188 — F675-104 회원 문의 사건 진행 이력·분류·재검토 영수증 (기능 추가 / 기획 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 537,
+        "heading": "## v2026.10.23.1190 — F675-104 Support Case Concurrency and Replay Hardening (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 542,
+        "heading": "## v2026.10.23.1188 — F675-104 Support Case Progress and Escalation Receipts (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 499,
+        "heading": "## v2026.10.23.1190 — F675-104 고객지원 사건 동시성·재시도 정합성 보완 (기획 초안 / 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 504,
+        "heading": "## v2026.10.23.1188 — F675-104 문의 사건 진행·재검토 영수증 (기획 초안 / 배포 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-105",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1719,
+        "heading": "## v2026.10.24.1194 — F675-105 Private Support Evidence Vault: authorization, legacy containment and durable receipts (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1738,
+        "heading": "## v2026.10.24.1192 — F675-105 Private Support Evidence Vault (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1683,
+        "heading": "## v2026.10.24.1194 — F675-105 고객지원 비공개 증빙 보관함: 소유권 검증·기존 URL 격리·내구성 영수증 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1702,
+        "heading": "## v2026.10.24.1192 — F675-105 고객지원 비공개 증빙 보관함 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 525,
+        "heading": "## v2026.10.24.1194 — F675-105 Support Evidence Privacy and Durable Receipt Hardening (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 532,
+        "heading": "## v2026.10.24.1192 — F675-105 Private Support Evidence Vault (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 487,
+        "heading": "## v2026.10.24.1194 — F675-105 비공개 지원 증빙의 소유권·내구성·레거시 링크 보완 (기획 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 494,
+        "heading": "## v2026.10.24.1192 — F675-105 고객지원 비공개 증빙 보관함 (기획 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-106",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1651,
+        "heading": "## v2026.10.24.1198 — F675-106 Wallet Dispute Evidence and Review Integrity (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1685,
+        "heading": "## v2026.10.24.1196 — F675-106 Verified Wallet Transaction Disputes & Resolution Receipts (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1615,
+        "heading": "## v2026.10.24.1198 — F675-106 WLD 거래 이의제기 증거·심사 무결성 강화 (기능 보완 / 초안 / 운영승격 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1649,
+        "heading": "## v2026.10.24.1196 — F675-106 검증된 WLD 거래 이의제기·처리 영수증 (기능 추가 / 초안 / 운영승격 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 511,
+        "heading": "## v2026.10.24.1198 — F675-106 Wallet Dispute Evidence and Review Integrity (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 518,
+        "heading": "## v2026.10.24.1196 — F675-106 Verified Wallet Transaction Disputes & Resolution Receipts (PLANNING DRAFT / HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 473,
+        "heading": "## v2026.10.24.1198 — F675-106 WLD 거래 이의제기 증거·심사 무결성 강화 (기획 초안 / 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 480,
+        "heading": "## v2026.10.24.1196 — F675-106 검증된 WLD 거래 이의제기·처리 영수증 (기획 초안 / 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-107",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1573,
+        "heading": "## v2026.10.24.1202 — F675-107 Private Data Access Package: Receipt, Isolation and Disclosure Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1612,
+        "heading": "## v2026.10.24.1200 — F675-107 Verified Private Data Access Package (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1538,
+        "heading": "## v2026.10.24.1202 — F675-107 본인 확인형 개인정보 열람 패키지: 영수증·격리·공개 통제 강화 (기능 보완 / 초안 / 운영승격 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1577,
+        "heading": "## v2026.10.24.1200 — F675-107 본인 확인형 개인정보 열람 패키지 (기능 추가 / 기획 초안 / 운영승격 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 496,
+        "heading": "## v2026.10.24.1202 — F675-107 private data access receipt/isolation/disclosure hardening (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 502,
+        "heading": "## v2026.10.24.1200 — F675-107 Verified Private Data Access Package (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 458,
+        "heading": "## v2026.10.24.1202 — F675-107 개인정보 열람 패키지 영수증·환경격리·공개 통제 강화 (기획 초안 / 운영승격 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 464,
+        "heading": "## v2026.10.24.1200 — F675-107 본인 확인형 개인정보 열람 패키지 (기획 초안 / 운영승격 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-108",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1492,
+        "heading": "## v2026.10.24.1206 — F675-108 Accessibility Preference Hardening: Identity, Prepaint and Durable Sync (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1532,
+        "heading": "## v2026.10.24.1204 — F675-108 Member Accessibility Reading & Interaction Preferences (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1457,
+        "heading": "## v2026.10.24.1206 — F675-108 접근성 환경설정: 계정·첫 화면·동기화 무결성 강화 (기능 보완 / DRAFT / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1497,
+        "heading": "## v2026.10.24.1204 — F675-108 회원별 읽기·상호작용 접근성 환경설정 (기능 추가 / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 480,
+        "heading": "## v2026.10.24.1206 — F675-108 Accessibility Identity and Sync Hardening (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 487,
+        "heading": "## v2026.10.24.1204 — F675-108 Member Accessibility Reading & Interaction Preferences (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 442,
+        "heading": "## v2026.10.24.1206 — F675-108 접근성 계정·동기화 무결성 강화 (기획 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 449,
+        "heading": "## v2026.10.24.1204 — F675-108 회원 읽기·상호작용 접근성 환경설정 (기획 초안 / 운영승격 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-109",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1418,
+        "heading": "## v2026.10.24.1210 — F675-109 Board Reading List Hardening: Deletion, Idempotency, Cursor and Resume (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1451,
+        "heading": "## v2026.10.24.1208 — F675-109 Verified Member Board Reading List and Manual Resume Marker (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1383,
+        "heading": "## v2026.10.24.1210 — F675-109 게시판 읽기 목록 삭제·멱등성·커서·이어읽기 무결성 강화 (기능 보완 / DRAFT / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1416,
+        "heading": "## v2026.10.24.1208 — F675-109 검증형 회원 게시판 읽기 목록·수동 이어읽기 (기능 추가 / DRAFT / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 464,
+        "heading": "## v2026.10.24.1210 — F675-109 Reading List Deletion/Cursor/Resume Hardening (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 473,
+        "heading": "## v2026.10.24.1208 — F675-109 Verified Board Reading List (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 426,
+        "heading": "## v2026.10.24.1210 — F675-109 읽기 목록 삭제·커서·이어읽기 무결성 보완 (기획 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 435,
+        "heading": "## v2026.10.24.1208 — F675-109 회원 게시판 읽기 목록·수동 이어읽기 (기획 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-166",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1252,
+        "heading": "## v1442 / F675-166 — Canonical glossary identity, locale reading and replay hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1299,
+        "heading": "## v1440 / F675-166 — Verified private glossary study list (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1217,
+        "heading": "## v1442 / F675-166 — 금융 용어 학습 목록의 정규 식별자·다국어 읽음·재시도 무결성 강화 (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1264,
+        "heading": "## v1440 / F675-166 — 검증 가능한 회원 전용 금융 용어 학습 목록 (기능 추가 / DRAFT / RELEASE HOLD)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-167",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1158,
+        "heading": "## v1446 / F675-167 — Quiz/quest reward boundary and receipt integrity (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1201,
+        "heading": "## v1444 / F675-167 — Verified financial glossary self-check practice (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1123,
+        "heading": "## v1446 / F675-167 — 금융 용어 퀴즈·보상 퀘스트 격리 및 영수증 무결성 보완 (기능 보완 / 기획 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1166,
+        "heading": "## v1444 / F675-167 — 검증 가능한 금융 용어사전 자가점검 퀴즈 (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-173",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1000,
+        "heading": "## v1470 / F675-173 — Personal-data export snapshot, identity and download-proof hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 1043,
+        "heading": "## v1468 / F675-173 — Verified owner-private personal-data export (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 966,
+        "heading": "## v1470 / F675-173 — 개인정보 내보내기 스냅샷·본인확인·다운로드 증빙 강화 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 1009,
+        "heading": "## v1468 / F675-173 — 회원 본인 전용 검증형 개인정보 내보내기 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 439,
+        "heading": "## v2026.10.29.1470 — F675-173 personal-data export hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 448,
+        "heading": "## v2026.10.29.1468 — F675-173 owner-private verified personal-data export (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 401,
+        "heading": "## v2026.10.29.1470 — F675-173 개인정보 내보내기 검증 강화 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 410,
+        "heading": "## v2026.10.29.1468 — F675-173 회원 전용 검증형 개인정보 내보내기 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-174",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 939,
+        "heading": "## v1474 / F675-174 — Notification Search Snapshot, Unicode and Cursor Safety (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 964,
+        "heading": "## v1472 / F675-174 — Verified Member Notification Search & Stable History (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 826,
+        "heading": "## v1474 / F675-174 — 알림 검색 스냅샷·유니코드·커서 안전성 보완 (기능 보완 / 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 930,
+        "heading": "## v1472 / F675-174 — 회원 전용 검증형 알림 검색·안정적 내역 조회 (기능 추가 / 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 401,
+        "heading": "## v2026.10.29.1474 — F675-174 Notification Search Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 431,
+        "heading": "## v2026.10.29.1472 — F675-174 Verified Member Notification Search & Stable History (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 363,
+        "heading": "## v2026.10.29.1474 — F675-174 알림 검색 안전성 보완 (기능 보완 / 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 393,
+        "heading": "## v2026.10.29.1472 — F675-174 회원 전용 알림 검색·안정적 내역 조회 (기획 초안 / 운영 HOLD)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-175",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 877,
+        "heading": "## v1478 / F675-175 — Support Draft ACL, Deduplication and Verified Send Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 907,
+        "heading": "## v1476 / F675-175 — Owner-Private Support Message Drafts (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 522,
+        "heading": "## v1478 / F675-175 — 고객문의 초안 권한·중복기획·검증형 전송 보완 (기능 보완 / 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 552,
+        "heading": "## v1476 / F675-175 — 회원 전용 고객문의 임시저장 (기능 추가 / 기획 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 312,
+        "heading": "## v2026.10.29.1478 — F675-175 Support Draft ACL and Verified Send Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 319,
+        "heading": "## v2026.10.29.1476 — F675-175 Owner-Private Support Drafts (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 274,
+        "heading": "## v2026.10.29.1478 — F675-175 고객문의 초안 권한·검증형 전송 보완 (기능 보완 / 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 281,
+        "heading": "## v2026.10.29.1476 — F675-175 회원 전용 고객문의 임시저장 (기능 추가 / 기획 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-176",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 521,
+        "heading": "## v1482 / F675-176 — Wallet Saved Views: Verified History, Monotonic Generation and Replay Safety (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 551,
+        "heading": "## v1480 / F675-176 — Owner-private Wallet Activity Saved Views (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 587,
+        "heading": "## v1482 / F675-176 — 지갑 저장 필터: 검증된 거래내역·단조 증가 세대·안전한 재시도 (기능 보완 / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 617,
+        "heading": "## v1480 / F675-176 — 회원 전용 지갑 기록 저장 필터 (기능 추가 / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 329,
+        "heading": "## v2026.10.30.1482 — F675-176 Saved Wallet Views Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 336,
+        "heading": "## v2026.10.30.1480 — F675-176 Owner-private Wallet Activity Saved Views (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 291,
+        "heading": "## v2026.10.30.1482 — F675-176 지갑 저장 필터 안전성 강화 (기능 보완 / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 298,
+        "heading": "## v2026.10.30.1480 — F675-176 회원 전용 지갑 기록 저장 필터 (기능 추가 / DRAFT / RELEASE HOLD)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-177",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 588,
+        "heading": "## v1486 / F675-177 — Monthly Wallet Digest Snapshot and Historical-Account Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 609,
+        "heading": "## v1484 / F675-177 — Owner-Private Monthly Wallet Activity Digest (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 657,
+        "heading": "## v1486 / F675-177 — 지갑 월별 요약 스냅샷·과거 계정 조회 보완 (기능 보완 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 678,
+        "heading": "## v1484 / F675-177 — 회원 전용 지갑 월별 활동 요약 (기능 추가 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 347,
+        "heading": "## v2026.10.30.1486 — F675-177 Monthly Wallet Digest Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 354,
+        "heading": "## v2026.10.30.1484 — F675-177 Owner-Private Monthly Wallet Activity Digest (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 309,
+        "heading": "## v2026.10.30.1486 — F675-177 지갑 월별 요약 스냅샷·과거 계정 보완 (기능 보완 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 316,
+        "heading": "## v2026.10.30.1484 — F675-177 회원 전용 지갑 월별 활동 요약 (기능 추가 / 초안 / 배포 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-178",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 641,
+        "heading": "## v1490 / F675-178 — Wallet Bookmark Consistency, Replay and Mobile Privacy Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 677,
+        "heading": "## v1488 / F675-178 — Owner-Private Wallet Transaction Bookmarks (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 490,
+        "heading": "## v1490 / F675-178 — 지갑 거래 북마크 정합성·재시도·모바일 개인정보 보호 보완 (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 709,
+        "heading": "## v1488 / F675-178 — 회원 전용 지갑 거래 북마크 (기능 추가 / 기획 초안 / 운영 HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 304,
+        "heading": "## v2026.10.30.1490 — F675-178 Wallet Bookmark Consistency Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 367,
+        "heading": "## v2026.10.30.1488 — F675-178 Owner-Private Wallet Transaction Bookmarks (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 266,
+        "heading": "## v2026.10.30.1490 — F675-178 지갑 북마크 정합성 보완 (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 329,
+        "heading": "## v2026.10.30.1488 — F675-178 회원 전용 지갑 거래 북마크 (기능 추가 / 기획 초안 / 운영 HOLD)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-179",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 791,
+        "heading": "## v2026.10.30.1494 / F675-179 — Fail-closed Storage Evidence and Reserved-Block Truth (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 826,
+        "heading": "## v2026.10.30.1492 / F675-179 — Verified Admin Storage Headroom & Release-HOLD Evidence (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 853,
+        "heading": "## v2026.10.30.1494 / F675-179 — 저장공간 근거 검증·예약 블록·배포 보류 강화 (기능 보완 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 888,
+        "heading": "## v2026.10.30.1492 / F675-179 — 관리자 전용 검증형 저장공간 여유 및 배포 보류 근거 (기능 추가 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 410,
+        "heading": "## v2026.10.30.1494 — F675-179 Fail-closed Host Storage Evidence (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 421,
+        "heading": "## v2026.10.30.1492 — F675-179 Verified Admin Storage Headroom and Release-HOLD Evidence (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 372,
+        "heading": "## v2026.10.30.1494 — F675-179 저장공간 근거 검증·예약 블록·배포 보류 강화 (기능 보완 / 초안 / 배포 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 383,
+        "heading": "## v2026.10.30.1492 — F675-179 관리자 전용 검증형 저장공간 여유 및 배포 보류 근거 (기능 추가 / 초안 / 배포 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-180",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 718,
+        "heading": "## v2026.10.30.1498 — F675-180 Release-Readiness Evidence Matrix: Duplicate-Plan Reconciliation and Trust-Boundary Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 755,
+        "heading": "## v2026.10.30.1496 — F675-180 Verified Admin Release-Readiness Evidence Matrix (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 752,
+        "heading": "## v2026.10.30.1498 — F675-180 관리자 배포 준비 근거 매트릭스: 중복 기획 통합·신뢰 경계 강화 (기능 보완 / 초안 / 운영 승격 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 788,
+        "heading": "## v2026.10.30.1496 — F675-180 관리자 전용 검증된 배포 준비 근거 매트릭스 (기능 추가 / 기획 초안 / 운영 승격 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 379,
+        "heading": "## v2026.10.30.1498 — F675-180 Release-Readiness Matrix Hardening (DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 391,
+        "heading": "## v2026.10.30.1496 — F675-180 Verified Admin Release-Readiness Evidence Matrix (PLANNING DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 341,
+        "heading": "## v2026.10.30.1498 — F675-180 배포 준비 매트릭스 중복 통합·신뢰 경계 강화 (기획 초안 / 운영 승격 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 353,
+        "heading": "## v2026.10.30.1496 — F675-180 관리자 전용 배포 준비 근거 매트릭스 (기획 초안 / 운영 승격 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-181",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 424,
+        "heading": "## v2026.10.30.1502 — F675-181 Wallet Calendar-Range Evidence and Cursor Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 461,
+        "heading": "## v2026.10.30.1500 — F675-181 Owner-Private Wallet Calendar Range (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 406,
+        "heading": "## v2026.10.30.1502 — F675-181 지갑 날짜 범위 조회 근거·커서 정합성 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 443,
+        "heading": "## v2026.10.30.1500 — F675-181 회원 전용 지갑 거래내역 날짜 직접 지정 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 287,
+        "heading": "## v2026.10.30.1502 — F675-181 Wallet Calendar Range Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 297,
+        "heading": "## v2026.10.30.1500 — F675-181 Wallet Activity KST Calendar Range (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 249,
+        "heading": "## v2026.10.30.1502 — F675-181 지갑 날짜 범위 조회 정합성 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 259,
+        "heading": "## v2026.10.30.1500 — F675-181 지갑 거래내역 한국시간 날짜 직접 지정 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-182",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 357,
+        "heading": "## v2026.10.30.1506 — F675-182 Wallet Detail Evidence Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 386,
+        "heading": "## v2026.10.30.1504 — F675-182 Owner-Private Wallet Transaction Detail (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 338,
+        "heading": "## v2026.10.30.1506 — F675-182 회원 거래 상세 근거 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 367,
+        "heading": "## v2026.10.30.1504 — F675-182 회원 전용 지갑 거래 상세 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 248,
+        "heading": "## v2026.10.30.1506 — F675-182 Wallet Detail Evidence Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 277,
+        "heading": "## v2026.10.30.1504 — F675-182 Owner-Private Wallet Transaction Detail (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 210,
+        "heading": "## v2026.10.30.1506 — F675-182 회원 거래 상세 근거 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 239,
+        "heading": "## v2026.10.30.1504 — F675-182 회원 전용 지갑 거래 상세 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-183",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 283,
+        "heading": "## v2026.10.30.1510 — F675-183 Weekly Quest Evidence Canonical-Parity Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 316,
+        "heading": "## v2026.10.30.1508 — F675-183 Member Weekly Quest Evidence Breakdown (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 264,
+        "heading": "## v2026.10.30.1510 — F675-183 주간 퀘스트 원본 집계 동등성 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 297,
+        "heading": "## v2026.10.30.1508 — F675-183 회원 주간 퀘스트 달성 근거 상세 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 174,
+        "heading": "## v2026.10.30.1510 — F675-183 Weekly Quest Evidence Canonical-Parity Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 207,
+        "heading": "## v2026.10.30.1508 — F675-183 Member Weekly Quest Evidence Breakdown (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 136,
+        "heading": "## v2026.10.30.1510 — F675-183 주간 퀘스트 원본 집계 동등성 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 169,
+        "heading": "## v2026.10.30.1508 — F675-183 회원 주간 퀘스트 달성 근거 상세 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-184",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 213,
+        "heading": "## v2026.10.30.1514 — F675-184 Inventory Find/Sort Source-Equivalence and Safe Pagination (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 242,
+        "heading": "## v2026.10.30.1512 — F675-184 Member Inventory Find & Sort (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 194,
+        "heading": "## v2026.10.30.1514 — F675-184 인벤토리 검색·정렬 원본 동등성 및 안전한 페이지네이션 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 223,
+        "heading": "## v2026.10.30.1512 — F675-184 회원 보관함 검색·정렬 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 128,
+        "heading": "## v2026.10.30.1514 — F675-184 Inventory Source-Parity Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 133,
+        "heading": "## v2026.10.30.1512 — F675-184 Member Inventory Find & Sort (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 90,
+        "heading": "## v2026.10.30.1514 — F675-184 보관함 원본 동등성 보완 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 95,
+        "heading": "## v2026.10.30.1512 — F675-184 회원 보관함 검색·정렬 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  },
+  {
+    "feature_id": "F675-185",
+    "classification": "SAME_ID_HISTORY_REVIEW_GROUP",
+    "approval": "UNVERIFIED",
+    "implementation": "UNVERIFIED",
+    "count_as_new": false,
+    "entries": [
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 131,
+        "heading": "## v2026.10.30.1518 — F675-185 Inventory Lifecycle Source-Truth Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+        "line": 166,
+        "heading": "## v2026.10.30.1516 — F675-185 Member Inventory Lifecycle and Upkeep Transparency (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 112,
+        "heading": "## v2026.10.30.1518 — F675-185 회원 보관함 상태·유지비 근거 정확성 강화 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+        "line": 147,
+        "heading": "## v2026.10.30.1516 — F675-185 회원 전용 인벤토리 유효기간·유지비 상태 안내 (기능 추가 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 112,
+        "heading": "## v2026.10.30.1518 — F675-185 Inventory Lifecycle Truth Hardening (FEATURE IMPROVEMENT / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.md",
+        "line": 119,
+        "heading": "## v2026.10.30.1516 — F675-185 Inventory Lifecycle/Upkeep Transparency (FEATURE ADDITION / DRAFT / RELEASE HOLD)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 74,
+        "heading": "## v2026.10.30.1518 — F675-185 보관함 상태·유지비 근거 강화 (기능 보완 / 초안 / 운영 보류)"
+      },
+      {
+        "file": "docs/planning/PROJECT_PLAN.ko.md",
+        "line": 81,
+        "heading": "## v2026.10.30.1516 — F675-185 회원 보관함 유효기간·유지비 상태 안내 (기능 추가 / 초안 / 운영 보류)"
+      }
+    ]
+  }
+]
