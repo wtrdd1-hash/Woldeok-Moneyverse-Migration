@@ -1,18 +1,18 @@
 'use client';
 
 import { useActionState, useState } from 'react';
-import { ActionAlert, SubmitButton } from '@/components/action-form';
-import { Checkbox } from '@/components/ui/checkbox';
-import { Field, FieldDescription, FieldLabel } from '@/components/ui/field';
-import { Label } from '@/components/ui/label';
+import { ActionAlert, SubmitButton } from '../../components/action-form';
+import { Checkbox } from '../../components/ui/checkbox';
+import { Field, FieldDescription, FieldLabel } from '../../components/ui/field';
+import { Label } from '../../components/ui/label';
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '@/components/ui/select';
-import { Textarea } from '@/components/ui/textarea';
+} from '../../components/ui/select';
+import { Textarea } from '../../components/ui/textarea';
 import { IDLE } from '@/lib/action-state';
 import {
   createPrivacyRequest,

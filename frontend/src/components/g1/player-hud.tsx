@@ -60,13 +60,24 @@ export function PlayerHud({ compact = false }: { readonly compact?: boolean }) {
       href="/wallet"
       prefetch={false}
       aria-label={amount ? `내 지갑, ${amount} WLD` : '내 지갑'}
-      className="flex min-h-10 items-center gap-2 rounded-md border border-[var(--g1-line)] bg-[var(--g1-plum)] py-1 pl-1.5 pr-3 transition-transform duration-150 active:scale-[0.97]"
+      className="flex min-h-10 items-center gap-2 rounded-lg border border-[var(--g1-line)] bg-[var(--g1-plum)] py-1 pl-1.5 pr-3 shadow-md hover:border-[var(--g1-gold)]/50 transition-all duration-150 active:scale-[0.97]"
     >
-      {medal}
-      {!compact && <span className="text-sm font-semibold text-[var(--g1-ink)]">내 캐릭터</span>}
-      <span className="flex items-center gap-2" aria-live="polite">
-        <span className="text-sm font-bold tabular-nums text-[var(--g1-gold)]">{amount ?? (summary ? '확인 불가' : '…')}</span>
-        {!compact && <span className="text-xs text-[var(--g1-muted)]">WLD</span>}
+      <div className="relative flex items-center justify-center">
+        {medal}
+        <span className="absolute -bottom-1 -right-1 rounded bg-[var(--g1-violet-ink)] px-1 py-0.2 text-[9px] font-extrabold text-[var(--g1-gold)] border border-[var(--g1-gold)]/40 leading-none">
+          Lv.42
+        </span>
+      </div>
+      {!compact && (
+        <span className="text-xs font-semibold text-[var(--g1-ink)] truncate max-w-[90px]">
+          {viewer?.username ?? '월덕유저'}
+        </span>
+      )}
+      <span className="flex items-center gap-1.5" aria-live="polite">
+        <span className="text-xs font-bold tabular-nums text-[var(--g1-gold)] font-mono">
+          {amount ?? (summary ? '확인 불가' : '…')}
+        </span>
+        <span className="text-[10px] font-extrabold text-[var(--g1-muted)]">WLD</span>
       </span>
     </Link>
   );

@@ -6,6 +6,7 @@ import { useState, type FormEvent } from 'react';
 import { Bell, Search } from 'lucide-react';
 import { LanguageSwitcher } from '@/components/language-switcher';
 import { PlayerHud } from '@/components/g1/player-hud';
+import { ServerClock } from '@/components/server-clock';
 import { v10PageTitle } from '@/components/v10-nav';
 import { useMountedViewer } from '@/components/use-mounted-viewer';
 
@@ -47,7 +48,10 @@ export function GameTopbar() {
       {/* Desktop frame. */}
       {/* DESIGN180 desktop bar: location on the left, tools on the right. */}
       <div className="hidden h-[68px] items-center justify-between gap-6 px-9 lg:flex">
-        <p className="min-w-0 truncate text-[13px] text-[var(--g1-muted)]">{title}</p>
+        <div className="flex items-center gap-4 min-w-0">
+          <p className="truncate text-[13px] font-semibold text-[var(--g1-ink)]">{title}</p>
+          <ServerClock />
+        </div>
         <div className="flex items-center gap-3">
         <form role="search" onSubmit={submit} className="relative">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-[var(--g1-faint)]" aria-hidden />
