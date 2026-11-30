@@ -1,3 +1,5 @@
+[최신 사용자 정정 v2026.11.30.2229.1] 웹 UI 기본 한국어, 2순위 영어. GitHub 문서 영어 우선, 한국어 두 번째. 아래의 상충 언어 지시는 이 정정으로 대체되며, 기존 디자인 직접 제작 위반 기록은 유지합니다.
+
 ## v2026.11.24.0818 — Stitch Skills 공식 디자인 계약 시범 (배포 없음)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.

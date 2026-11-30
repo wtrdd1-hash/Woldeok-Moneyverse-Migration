@@ -1,3 +1,5 @@
+[Latest owner correction v2026.11.30.2229.1] Website UI defaults to Korean, English second. GitHub documentation remains English first, Korean second. Conflicting language ordering below is superseded; the direct design generation incident remains a violation.
+
 # Current Document Authority
 
 **Version:** v2026.11.24.DOCSYNC.1 · **Owner-confirmed rules; integration candidate, not runtime acceptance.** [한국어](DOCUMENT_AUTHORITY.ko.md).
