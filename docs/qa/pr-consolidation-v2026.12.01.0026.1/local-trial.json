@@ -1,0 +1,926 @@
+[
+  {
+    "branch": "docs/claude-design-frontend-owner-20261130-1110",
+    "sha": "80122749b85155593e673373d5ad89d4ec2e5e71",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/design-preview-round6-20261130-2215",
+    "sha": "7f8d53df88109136cb7405bae2cb65728902f3ae",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "fe/w03-design-180-20261127",
+    "sha": "f556bba576a4cd6c782ce4f5d870d78df0be6130",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "fe/w03-l10n-a-20261127",
+    "sha": "66cb693a475470bfe5dc2afebe536dc9ad9f1120",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "fe/w03-l10n-b-20261127",
+    "sha": "b6ed52a940b9edd237cd53c0a0a3f2cd4f495189",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "feat/server-game-year-20261126",
+    "sha": "60128420335cafd655bd0ec657bc0b867949921e",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "security/admin-totp-candidate-20261127",
+    "sha": "2f2223d4cd23546aeb5e58e9ec8583cf92117396",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "security/ar02-least-privilege-20261128",
+    "sha": "c95f27805e42ca5a043bcff5de8a837ef4ec3fc0",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "audit/spring-backend-architecture-20261125",
+    "sha": "0f588e40d09d2a3a0cf359e45cf80eb234ea6f03",
+    "prs": [
+      3446
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "feat/spring-ledger-wiring-20261125",
+    "sha": "8a48975a00a104308a1de5d366f8d200d336caf5",
+    "prs": [
+      3447
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "audit/all-planning-review-20261125",
+    "sha": "28cc906f0b8810d7a94895e7d8560488a5933343",
+    "prs": [
+      3448
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.ko.md",
+      "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "docs/planning/README.md",
+      "",
+      "Auto-merging docs/DOCS_INDEX.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.ko.md",
+      "Auto-merging docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md",
+      "CONFLICT (content): Merge conflict in docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md",
+      "Auto-merging docs/planning/README.md",
+      "CONFLICT (content): Merge conflict in docs/planning/README.md"
+    ]
+  },
+  {
+    "branch": "docs/design-skills-v2026.11.25.1639",
+    "sha": "38492f1624fe0ea6000ce49051fe9c8be7b2fa76",
+    "prs": [
+      3449
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/orca-headless-v2026.11.25.1805",
+    "sha": "dffeace971bbefbd579c44fdd280e80d5602c2c9",
+    "prs": [
+      3450
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/orca-model-smoke-v2026.11.25.1809",
+    "sha": "ae9a05de772fa6c1d2c20197689649f06438bad7",
+    "prs": [
+      3451
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/server-game-year-20261126",
+    "sha": "671febd6663dbb17fe72958dad83e0fa67d35d44",
+    "prs": [
+      3452
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/mobile-navigation-audit-20261126-0855",
+    "sha": "a5044a16c93058eb33f45cfc47363a8b40cc8ef6",
+    "prs": [
+      3453
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md"
+    ]
+  },
+  {
+    "branch": "audit/app-security-20261126-v0902-2",
+    "sha": "49c97862dce7c6ab66ad73a262801b6c03af8cce",
+    "prs": [
+      3454
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/all-agent-testgate-20261126",
+    "sha": "8a73cde2c69b146817bcbd04e959603996c192a1",
+    "prs": [
+      3455
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "security/app-hardening-20261126",
+    "sha": "743307328e38b420a1f044161161eee46a09acb0",
+    "prs": [
+      3456
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/cloudflare-audit-skill-v20261126-1",
+    "sha": "41d331b7e3a2c66afad696f8263b8e5d8d1d2717",
+    "prs": [
+      3457
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/multi-ai-security-repeat-v20261126-1",
+    "sha": "0f72c1e89a3229e5c3629437fe3f4ac6baa732d1",
+    "prs": [
+      3458
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/claude-resume-v2026.11.26.1152.1",
+    "sha": "235a3ffb7c654ee0390e68455d430ae138160963",
+    "prs": [
+      3459
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/native-app-hold-20261126",
+    "sha": "220bac35a7dbb94992166a9c4c3ce329cef16d7c",
+    "prs": [
+      3460
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md"
+    ]
+  },
+  {
+    "branch": "ops/capacity-cleanup-v20261126-1055",
+    "sha": "66653bd0ed5e44e888c09261fc499ae067d01dd1",
+    "prs": [
+      3461
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "perf/backend-capacity-20261126",
+    "sha": "c14ed4d8968971c6a4953e9f06cda02f234c8b8a",
+    "prs": [
+      3462
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/morning-directive-reconciliation-20261126-1401",
+    "sha": "ad8c5b9567276365eba9bd34d045bb1575ade501",
+    "prs": [
+      3463
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "fe/mobile-nav-i18n-20261126",
+    "sha": "2a13ab5d7896cb98ad04ec07b2f352e6327f36da",
+    "prs": [
+      3464
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/gemini-headless-recovery-20261126-2256",
+    "sha": "d739c6ac6fc6a837bcf126a84696cd49d77827ae",
+    "prs": [
+      3465
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "integration/combined-candidate-20261126",
+    "sha": "c95f27805e42ca5a043bcff5de8a837ef4ec3fc0",
+    "prs": [
+      3466
+    ],
+    "state": "EXPLICIT_DO_NOT_MERGE",
+    "detail": []
+  },
+  {
+    "branch": "security/hotfix-boundary-paths-20261127",
+    "sha": "594b6498ed0726e0de8b6020bd9342e9dd058fcb",
+    "prs": [
+      3467
+    ],
+    "state": "EXPLICIT_DO_NOT_MERGE",
+    "detail": []
+  },
+  {
+    "branch": "audit/planning-authority-20261127",
+    "sha": "289c117a865c001a1b8a1090f1503b9b083cbf1f",
+    "prs": [
+      3468
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/frontend-authority-20261127",
+    "sha": "fb913bcf4ef23c74617b4f2957199dfebcee2745",
+    "prs": [
+      3469
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "AGENTS.md",
+      "GEMINI.md",
+      "docs/DOCUMENT_AUTHORITY.ko.md",
+      "docs/DOCUMENT_AUTHORITY.md",
+      "docs/DOCUMENT_CATALOG.ko.md",
+      "docs/DOCUMENT_CATALOG.md",
+      "docs/RELEASING.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "",
+      "Auto-merging AGENTS.md",
+      "CONFLICT (content): Merge conflict in AGENTS.md",
+      "Auto-merging GEMINI.md",
+      "CONFLICT (content): Merge conflict in GEMINI.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.ko.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_AUTHORITY.ko.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_AUTHORITY.md",
+      "Auto-merging docs/DOCUMENT_CATALOG.ko.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_CATALOG.ko.md",
+      "Auto-merging docs/DOCUMENT_CATALOG.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_CATALOG.md",
+      "Auto-merging docs/RELEASING.md",
+      "CONFLICT (content): Merge conflict in docs/RELEASING.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md"
+    ]
+  },
+  {
+    "branch": "docs/design-skills-20261127-0925",
+    "sha": "4387bd9305d89a84444b8a2dd64a374b9a208ded",
+    "prs": [
+      3470
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/disk-maintenance-20261127-1243",
+    "sha": "6e0be817faf2a6335b15f8021d665283329dbd40",
+    "prs": [
+      3471
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/official-plugins-20261127-1503",
+    "sha": "c83937bf088c2b1b0cc3b1c2cf945ca98ce662ee",
+    "prs": [
+      3472
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/cvp-defense-audit-20261127-1754",
+    "sha": "38d17a773fcdd35499e28a5037e6cdf2500b4b57",
+    "prs": [
+      3473
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/security-first-order-20261127-1902",
+    "sha": "aabdd551a1cc53bf9ca30e71a08738a2f334dafb",
+    "prs": [
+      3474
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/devtools-quality-20261127-1907",
+    "sha": "d587d5e4e989c210fb94bcdd5ab25ac0c915a4ba",
+    "prs": [
+      3475
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/autonomous-security-20261127-2002",
+    "sha": "f7362f7091c084a83ee8c357a2200214ce559152",
+    "prs": [
+      3476
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/continuous-development-20261127-2006",
+    "sha": "9e6c9dc9459234f1ee3033864ee615b06f6b96a0",
+    "prs": [
+      3477
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/reboot-checkpoint-20261127-2154",
+    "sha": "425163a6acfc2a3a04362de8bfd9d94c77b1c7cb",
+    "prs": [
+      3478
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/postboot-recovery-20261127-2159",
+    "sha": "1d8c134c2bed9951ce2f1725bef99ad1aafbfb02",
+    "prs": [
+      3479
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/final-architecture-review-20261127-2310",
+    "sha": "bebc3668653dc214be707a6672c682d36e98bc84",
+    "prs": [
+      3480
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/idle-refresh-20261128-0823",
+    "sha": "bc65b09141288e7e8f60204c187276557a54d83c",
+    "prs": [
+      3481
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "security/honest-write-acks-20261128",
+    "sha": "d237e8adbab25121c55c99f474a66ce7eb891105",
+    "prs": [
+      3482
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/isolated-development-20261128-1633",
+    "sha": "1cb520919fcbad0a6070eb66b490904e28f5cfd7",
+    "prs": [
+      3483
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/efficient-development-20261128-1838",
+    "sha": "b71d932ff9b271f494ff66cc4100546e5fb99209",
+    "prs": [
+      3484
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/unslop-design-quality-20261128-1934",
+    "sha": "c436ee11734b54e96c243dc2ea25069f3c48a6f3",
+    "prs": [
+      3485
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/frontend-rebuild-20261128-2027",
+    "sha": "45e0c6456bc669206bece29e37ee85252310cbff",
+    "prs": [
+      3486
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "",
+      "Auto-merging AGENTS.md",
+      "Auto-merging GEMINI.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.ko.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.md",
+      "Auto-merging docs/DOCUMENT_CATALOG.ko.md",
+      "Auto-merging docs/DOCUMENT_CATALOG.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md"
+    ]
+  },
+  {
+    "branch": "docs/quota-recovery-r0-snapshot-20261129",
+    "sha": "3634520185d4221f932bf47b5ca24632816929ea",
+    "prs": [
+      3487
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/design-focus-20261129-1425",
+    "sha": "29566a08223dd606ef1c521a1b42808310fde7ab",
+    "prs": [
+      3488
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/design-council-20261129-1656",
+    "sha": "17de319a6973bfa684dbc41bc179db6cfcb61aff",
+    "prs": [
+      3489
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/review-discipline-20261129-1709",
+    "sha": "0d54f8b5f09dc0606e1d1f04764af9eabcae567d",
+    "prs": [
+      3490
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/design-gallery-20261129-1915",
+    "sha": "434b9989cd05a91fb8b7094ce78ca4eb2846f851",
+    "prs": [
+      3491
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/owner-design-rejection-20261129-2002",
+    "sha": "326194027dde55a7e93ab46297fd711ea03264b0",
+    "prs": [
+      3492
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/art-reset-preview-20261129-2053",
+    "sha": "ac5b5a2afd00a2cfe35028522c9b18c533731ade",
+    "prs": [
+      3493
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/art-research-rejection-20261129-2057",
+    "sha": "fd32f2c85602a5aee35888999d2454a8464f6821",
+    "prs": [
+      3494
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/web-design-council-20261129-2105",
+    "sha": "0454624c21396fd1d9ccf0e88df523547baccfeb",
+    "prs": [
+      3495
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/cd-design-preview-20261129-2130",
+    "sha": "a0927a43c4c83fecdc550fa44bc6602486b150fd",
+    "prs": [
+      3496
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/design-study-council-20261129-2135",
+    "sha": "785d0dcb01f7f3cce0c45e8b584921d751d55b7b",
+    "prs": [
+      3497
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/antigravity-verified-20261129-2156",
+    "sha": "42505d58232fffcc70235a3dcfeacfa7ab8f325b",
+    "prs": [
+      3498
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/approved-design-original-v20261129-2340",
+    "sha": "4d379f0c79a27e08069c6e0ff9dae5fad5482917",
+    "prs": [
+      3499
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/instruction-compliance-audit-20261130-0812",
+    "sha": "f6e3e770cd2cd7fbe46efda361b4af7dfef64cc2",
+    "prs": [
+      3500
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/master-design-spec-v20261130",
+    "sha": "b7e9fe68dd1ebfec31628b5aed08829b7fc723aa",
+    "prs": [
+      3501
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "frontend/src/app/g1-tokens.css",
+      "frontend/src/app/page.tsx",
+      "frontend/src/components/g1/player-hud.tsx",
+      "frontend/src/components/game-topbar.tsx",
+      "frontend/src/components/site-shell.tsx",
+      "",
+      "Auto-merging frontend/src/app/g1-tokens.css",
+      "CONFLICT (content): Merge conflict in frontend/src/app/g1-tokens.css",
+      "Auto-merging frontend/src/app/page.tsx",
+      "CONFLICT (content): Merge conflict in frontend/src/app/page.tsx",
+      "Auto-merging frontend/src/components/g1/player-hud.tsx",
+      "CONFLICT (content): Merge conflict in frontend/src/components/g1/player-hud.tsx",
+      "Auto-merging frontend/src/components/game-topbar.tsx",
+      "CONFLICT (content): Merge conflict in frontend/src/components/game-topbar.tsx",
+      "Auto-merging frontend/src/components/site-shell.tsx",
+      "CONFLICT (content): Merge conflict in frontend/src/components/site-shell.tsx"
+    ]
+  },
+  {
+    "branch": "docs/gemini-design-claude-frontend-20261130-1116",
+    "sha": "f12ebf1f891f53208d118d7b49e8a980a7945ced",
+    "prs": [
+      3503
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "GEMINI.md",
+      "docs/DOCUMENT_AUTHORITY.ko.md",
+      "docs/DOCUMENT_AUTHORITY.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "",
+      "Auto-merging AGENTS.md",
+      "Auto-merging GEMINI.md",
+      "CONFLICT (content): Merge conflict in GEMINI.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.ko.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_AUTHORITY.ko.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.md",
+      "CONFLICT (content): Merge conflict in docs/DOCUMENT_AUTHORITY.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md"
+    ]
+  },
+  {
+    "branch": "docs/gemini-preview-20261130-1128",
+    "sha": "240c90918aa27cc0441434e66187c2cdff503a65",
+    "prs": [
+      3504
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/owner-design-release-gate-20261130-1222",
+    "sha": "599c8555fdc35d09d69be7525894f9c114e9fe68",
+    "prs": [
+      3505
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/qa-design-rework-20261130-1320",
+    "sha": "b37f61f43c6d88dfaacecfb107dcd2f5d6ab902e",
+    "prs": [
+      3506
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/nestjs/core-12.6.3",
+    "sha": "f9387aa0b9c20842944b286acad3d4b90b2b2c37",
+    "prs": [
+      3507
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/nestjs/cli-12.0.15",
+    "sha": "0eab460ba71f181867caf41cd4756b33ae56aaf6",
+    "prs": [
+      3508
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/tailwind-merge-3.7.1",
+    "sha": "4d5de642e4688b2d9c6ff40fae36af5c46401a1a",
+    "prs": [
+      3509
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging frontend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/fontsource/orbitron-5.3.0",
+    "sha": "ab25c2dd9543eb9835e1d37d47e6a9c1bf3e3840",
+    "prs": [
+      3510
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging frontend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/nestjs/testing-12.6.3",
+    "sha": "a1314a5afebbb465cb715b0c6b38deb341ef221e",
+    "prs": [
+      3511
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/fontsource/black-han-sans-5.3.0",
+    "sha": "3b7b23ac5bd323c45300e84b6fc4c142d4cfda7b",
+    "prs": [
+      3512
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging frontend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/types/node-26.6.11",
+    "sha": "c90cc576bd9ce7cb49f67be9666bb67f7f58122d",
+    "prs": [
+      3513
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging frontend/package.json",
+      "Auto-merging packages/database/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/nestjs/platform-express-12.6.3",
+    "sha": "e4522544e1979815de52a479ebbf32bef3e87f0a",
+    "prs": [
+      3514
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/nestjs/common-12.6.3",
+    "sha": "00a9f1695d91a82ed51f775bd9ed55e463b9627b",
+    "prs": [
+      3515
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "dependabot/npm_and_yarn/multi-1e027e0d03",
+    "sha": "6a9b0592d74efb4aeb4e889e3fabfcbc26fbd768",
+    "prs": [
+      3516
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "pnpm-lock.yaml",
+      "",
+      "Auto-merging backend/package.json",
+      "Auto-merging pnpm-lock.yaml",
+      "CONFLICT (content): Merge conflict in pnpm-lock.yaml"
+    ]
+  },
+  {
+    "branch": "docs/owner-design-role-incident-20261130-2220",
+    "sha": "260ebdbd004fd8564282422f4da50f00ae03df76",
+    "prs": [
+      3517
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "docs/planning/PROJECT_PLAN.ko.md",
+      "docs/planning/PROJECT_PLAN.md",
+      "",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.ko.md",
+      "Auto-merging docs/DOCUMENT_AUTHORITY.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.ko.md",
+      "Auto-merging docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "CONFLICT (content): Merge conflict in docs/planning/INTEGRATED_PLANNING_MASTER.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.ko.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.ko.md",
+      "Auto-merging docs/planning/PROJECT_PLAN.md",
+      "CONFLICT (content): Merge conflict in docs/planning/PROJECT_PLAN.md"
+    ]
+  },
+  {
+    "branch": "docs/mobile-ai-management-20261130-2350",
+    "sha": "dad7ffd05574665f1733ddc451774aa15e70ec60",
+    "prs": [
+      3518
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  }
+]

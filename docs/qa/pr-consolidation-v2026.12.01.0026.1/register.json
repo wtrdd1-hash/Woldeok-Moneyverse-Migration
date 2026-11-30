@@ -11,26 +11,14 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 4,
-      "paths_integrated": [],
-      "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/updates/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.md"
-        }
+      "paths_integrated": [
+        "docs/updates/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.ko.md",
+        "docs/updates/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.md",
+        "docs/worklog/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.ko.md",
+        "docs/worklog/CLAUDE_DESIGN_FRONTEND_OWNER_v2026.11.30.1110.1.md"
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "paths_held": [],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/design-preview-round6-20261130-2215",
@@ -39,170 +27,23 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 40,
-      "paths_integrated": [],
-      "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/README.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop-preview.jpg"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop/bank.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop/home-guest.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop/home-member.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop/stocks.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/desktop/wallet.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile-preview.jpg"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile/bank.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile/home-guest.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile/home-member.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile/stocks.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/previews/v2026.11.30.2215.1/mobile/wallet.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/qa/v2026.11.30.1320.1/REWORK.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/qa/v2026.11.30.1320.1/REWORK.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/qa/v2026.11.30.1320.1/audit.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/qa/v2026.11.30.1320.1/desktop-01.jpg"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/qa/v2026.11.30.1320.1/mobile-01.jpg"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/CLAUDE_SEO_v2026.11.30.1406.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/CLAUDE_SEO_v2026.11.30.1406.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/CODEX_QA_v2026.11.30.1345.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/CODEX_QA_v2026.11.30.1345.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/FRONTEND_TEST_GATE_v2026.11.30.1325.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/FRONTEND_TEST_GATE_v2026.11.30.1325.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/OWNER_DEFERRED_P1_v2026.11.30.1353.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/OWNER_DEFERRED_P1_v2026.11.30.1353.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1415.1-OWNER_PRIORITY.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1415.1-OWNER_PRIORITY.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1448.1-AUTOMATION.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1448.1-AUTOMATION.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1456.1-REMEDIATION.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1456.1-REMEDIATION.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1534.1-REMEDIATION.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1534.1-REMEDIATION.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1556.1-AUTOMATION.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1556.1-AUTOMATION.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1657.1-EXTENSION.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.1657.1-EXTENSION.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.2120.1-RECOVERY.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.30.2120.1-RECOVERY.md"
-        }
+      "paths_integrated": [
+        "docs/design/previews/v2026.11.30.2215.1/README.md",
+        "docs/design/previews/v2026.11.30.2215.1/desktop-preview.jpg",
+        "docs/design/previews/v2026.11.30.2215.1/desktop/bank.png",
+        "docs/design/previews/v2026.11.30.2215.1/desktop/home-guest.png",
+        "docs/design/previews/v2026.11.30.2215.1/desktop/home-member.png",
+        "docs/design/previews/v2026.11.30.2215.1/desktop/stocks.png",
+        "docs/design/previews/v2026.11.30.2215.1/desktop/wallet.png",
+        "docs/design/previews/v2026.11.30.2215.1/mobile-preview.jpg",
+        "docs/design/previews/v2026.11.30.2215.1/mobile/bank.png",
+        "docs/design/previews/v2026.11.30.2215.1/mobile/home-guest.png",
+        "docs/design/previews/v2026.11.30.2215.1/mobile/home-member.png",
+        "docs/design/previews/v2026.11.30.2215.1/mobile/stocks.png",
+        "docs/design/previews/v2026.11.30.2215.1/mobile/wallet.png"
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "paths_held": [],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "fe/w03-design-180-20261127",
@@ -211,52 +52,20 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 349,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md",
+        "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md",
+        "docs/worklog/2026-11-26-backend-capacity-v1250.1.md",
+        "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md",
+        "docs/worklog/2026-11-26-blog-vi-locale-candidate.md",
+        "docs/worklog/2026-11-26-gameyear-implementation.ko.md",
+        "docs/worklog/2026-11-26-gameyear-implementation.md",
+        "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md",
+        "docs/worklog/2026-11-26-mobile-nav-i18n.md",
+        "docs/worklog/2026-11-27-w03-design-180.ko.md",
+        "docs/worklog/2026-11-27-w03-design-180.md"
+      ],
       "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.md"
-        },
         {
           "status": "A",
           "path": "frontend/.impeccable/surfaces/src-app-page-tsx.md"
@@ -1610,7 +1419,7 @@
           "path": "spring-backend/src/test/resources/schema-test.sql"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "fe/w03-l10n-a-20261127",
@@ -1621,42 +1430,6 @@
       "change_count": 265,
       "paths_integrated": [],
       "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
         {
           "status": "A",
           "path": "docs/worklog/2026-11-27-w03-design-180.ko.md"
@@ -2695,42 +2468,6 @@
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
-        {
-          "status": "A",
           "path": "docs/worklog/2026-11-27-w03-design-180.ko.md"
         },
         {
@@ -3727,18 +3464,6 @@
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
           "path": "frontend/.impeccable/surfaces/src-app-page-tsx.md"
         },
         {
@@ -4363,7 +4088,17 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 473,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/SECURITY_AND_MEDIA_AUDIT_REPORT_20261119.md",
+        "docs/superpowers/plans/2026-11-27-admin-totp-candidate.md",
+        "docs/superpowers/specs/2026-11-27-admin-totp-candidate-design.md",
+        "docs/worklog/2026-11-26-combined-integration-candidate.ko.md",
+        "docs/worklog/2026-11-26-combined-integration-candidate.md",
+        "docs/worklog/2026-11-26-security-hardening.ko.md",
+        "docs/worklog/2026-11-26-security-hardening.md",
+        "docs/worklog/2026-11-27-admin-totp-candidate.ko.md",
+        "docs/worklog/2026-11-27-admin-totp-candidate.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -4374,84 +4109,12 @@
           "path": "backend/package.json"
         },
         {
-          "status": "M",
-          "path": "docs/SECURITY_AND_MEDIA_AUDIT_REPORT_20261119.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/superpowers/plans/2026-11-27-admin-totp-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/superpowers/specs/2026-11-27-admin-totp-candidate-design.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
           "status": "A",
           "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
         },
         {
           "status": "A",
           "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-combined-integration-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-combined-integration-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-admin-totp-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-admin-totp-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.md"
         },
         {
           "status": "M",
@@ -6258,7 +5921,7 @@
           "path": "spring-backend/src/test/resources/security/ungranted-relations.txt"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "security/ar02-least-privilege-20261128",
@@ -6267,7 +5930,12 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 511,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/worklog/2026-11-28-honest-write-acks.ko.md",
+        "docs/worklog/2026-11-28-honest-write-acks.md",
+        "docs/worklog/2026-11-28-p8-ar-final-review.ko.md",
+        "docs/worklog/2026-11-28-p8-ar-final-review.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -6276,22 +5944,6 @@
         {
           "status": "M",
           "path": "backend/package.json"
-        },
-        {
-          "status": "M",
-          "path": "docs/SECURITY_AND_MEDIA_AUDIT_REPORT_20261119.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/superpowers/plans/2026-11-27-admin-totp-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/superpowers/specs/2026-11-27-admin-totp-candidate-design.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
         },
         {
           "status": "A",
@@ -6303,75 +5955,11 @@
         },
         {
           "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
           "path": "docs/worklog/2026-11-26-combined-integration-candidate.ko.md"
         },
         {
           "status": "A",
           "path": "docs/worklog/2026-11-26-combined-integration-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-admin-totp-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-admin-totp-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-w03-design-180.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-honest-write-acks.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-honest-write-acks.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-p8-ar-final-review.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-p8-ar-final-review.md"
         },
         {
           "status": "M",
@@ -8314,7 +7902,7 @@
           "path": "spring-backend/src/test/resources/security/ungranted-relations.txt"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "audit/spring-backend-architecture-20261125",
@@ -8342,10 +7930,6 @@
       "change_count": 150,
       "paths_integrated": [],
       "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
         {
           "status": "A",
           "path": "frontend/.impeccable/surfaces/src-app-page-tsx.md"
@@ -9188,7 +8772,16 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 13,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/DOCUMENT_CATALOG.ko.md",
+        "docs/DOCUMENT_CATALOG.md",
+        "docs/RELEASING.md",
+        "docs/changelog/2026-11-26-all-agent-testgate.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.ko.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.md",
+        "docs/updates/v2026.11.26.TESTGATE.1-github.md",
+        "docs/worklog/2026-11-26-all-agent-testgate.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -9209,41 +8802,9 @@
         {
           "status": "M",
           "path": "docs/DOCUMENT_AUTHORITY.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DOCUMENT_CATALOG.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DOCUMENT_CATALOG.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/RELEASING.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/changelog/2026-11-26-all-agent-testgate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.26.TESTGATE.1-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-all-agent-testgate.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "security/app-hardening-20261126",
@@ -9263,22 +8824,6 @@
         {
           "status": "M",
           "path": "backend/package.json"
-        },
-        {
-          "status": "M",
-          "path": "docs/SECURITY_AND_MEDIA_AUDIT_REPORT_20261119.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.md"
         },
         {
           "status": "M",
@@ -10229,31 +9774,11 @@
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
           "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
         },
         {
           "status": "A",
           "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
         },
         {
           "status": "A",
@@ -11271,42 +10796,6 @@
       "change_count": 229,
       "paths_integrated": [],
       "paths_held": [
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-backend-capacity-v1250.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-blog-vi-locale-candidate.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-gameyear-implementation.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-mobile-nav-i18n.md"
-        },
         {
           "status": "A",
           "path": "frontend/.impeccable/surfaces/src-app-page-tsx.md"
@@ -14931,7 +14420,43 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 67,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/CURRENT_DOCUMENTATION_STATUS.ko.md",
+        "docs/CURRENT_DOCUMENTATION_STATUS.md",
+        "docs/DOCS_INDEX.md",
+        "docs/FRONTEND_AND_UI_MASTER_GUIDELINES_20261119.md",
+        "docs/INDEX.ko.md",
+        "docs/INDEX.md",
+        "docs/INFRASTRUCTURE.md",
+        "docs/RELEASING.ko.md",
+        "docs/SPRING_BOOT_SINGLE_RUNTIME_ARCHITECTURE.md",
+        "docs/changelog/v2026.11.27.PLAN-AUDIT.2.ko.md",
+        "docs/changelog/v2026.11.27.PLAN-AUDIT.2.md",
+        "docs/design/CURRENT_UI_DESIGN_MANIFEST.json",
+        "docs/design/game-ui-v2026.11.23.10/README.ko.md",
+        "docs/design/game-ui-v2026.11.23.10/README.md",
+        "docs/design/game-ui-v2026.11.24.11/README.ko.md",
+        "docs/design/game-ui-v2026.11.24.11/README.md",
+        "docs/design/game-ui-v2026.11.24.G1/README.ko.md",
+        "docs/design/game-ui-v2026.11.24.G1/README.md",
+        "docs/design/game-ui-v2026.11.24.G2/README.ko.md",
+        "docs/design/game-ui-v2026.11.24.G2/README.md",
+        "docs/frontend-ui-anti-clash-master-spec.md",
+        "docs/operations/2026-11-23-auto-fe-test-promotion-vAUTO.FE.TEST.2026.11.23.3.md",
+        "docs/planning/FRONTEND_ARCHITECTURE_NOV23_NEXT_SPRING_v2026.11.24.FEARCH.1.ko.md",
+        "docs/planning/FRONTEND_ARCHITECTURE_NOV23_NEXT_SPRING_v2026.11.24.FEARCH.1.md",
+        "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.ko.md",
+        "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md",
+        "docs/planning/README.md",
+        "docs/planning/SPRING_ONLY_FRONTEND_OWNER_DIRECTIVE_v2026.11.18.28.ko.md",
+        "docs/planning/SPRING_ONLY_FRONTEND_OWNER_DIRECTIVE_v2026.11.18.28.md",
+        "docs/planning/deltas/2026-11-27-frontend-authority-v2.ko.md",
+        "docs/planning/deltas/2026-11-27-frontend-authority-v2.md",
+        "docs/updates/v2026.11.27.PLAN-AUDIT.2-github.ko.md",
+        "docs/updates/v2026.11.27.PLAN-AUDIT.2-github.md",
+        "docs/worklog/2026-11-27-frontend-authority-v2.ko.md",
+        "docs/worklog/2026-11-27-frontend-authority-v2.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -15003,18 +14528,6 @@
         },
         {
           "status": "M",
-          "path": "docs/CURRENT_DOCUMENTATION_STATUS.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/CURRENT_DOCUMENTATION_STATUS.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DOCS_INDEX.md"
-        },
-        {
-          "status": "M",
           "path": "docs/DOCUMENT_AUTHORITY.ko.md"
         },
         {
@@ -15031,31 +14544,7 @@
         },
         {
           "status": "M",
-          "path": "docs/FRONTEND_AND_UI_MASTER_GUIDELINES_20261119.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/INDEX.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/INDEX.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/INFRASTRUCTURE.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/RELEASING.ko.md"
-        },
-        {
-          "status": "M",
           "path": "docs/RELEASING.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/SPRING_BOOT_SINGLE_RUNTIME_ARCHITECTURE.md"
         },
         {
           "status": "M",
@@ -15064,14 +14553,6 @@
         {
           "status": "M",
           "path": "docs/UI_UX_SINGLE_REFERENCE.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/changelog/v2026.11.27.PLAN-AUDIT.2.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/changelog/v2026.11.27.PLAN-AUDIT.2.md"
         },
         {
           "status": "M",
@@ -15083,71 +14564,11 @@
         },
         {
           "status": "M",
-          "path": "docs/design/CURRENT_UI_DESIGN_MANIFEST.json"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.23.10/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.23.10/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.11/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.11/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.G1/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.G1/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.G2/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.G2/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/frontend-ui-anti-clash-master-spec.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/operations/2026-11-23-auto-fe-test-promotion-vAUTO.FE.TEST.2026.11.23.3.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/FRONTEND_ARCHITECTURE_NOV23_NEXT_SPRING_v2026.11.24.FEARCH.1.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/FRONTEND_ARCHITECTURE_NOV23_NEXT_SPRING_v2026.11.24.FEARCH.1.md"
-        },
-        {
-          "status": "M",
           "path": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md"
         },
         {
           "status": "M",
           "path": "docs/planning/INTEGRATED_PLANNING_MASTER.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md"
         },
         {
           "status": "M",
@@ -15159,42 +14580,6 @@
         },
         {
           "status": "M",
-          "path": "docs/planning/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/SPRING_ONLY_FRONTEND_OWNER_DIRECTIVE_v2026.11.18.28.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/SPRING_ONLY_FRONTEND_OWNER_DIRECTIVE_v2026.11.18.28.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/planning/deltas/2026-11-27-frontend-authority-v2.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/planning/deltas/2026-11-27-frontend-authority-v2.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.27.PLAN-AUDIT.2-github.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.27.PLAN-AUDIT.2-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-frontend-authority-v2.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-27-frontend-authority-v2.md"
-        },
-        {
-          "status": "M",
           "path": "implementation_plan.md"
         },
         {
@@ -15202,7 +14587,7 @@
           "path": "scripts/verify-current-ui-design.py"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/design-skills-20261127-0925",
@@ -15451,22 +14836,6 @@
         {
           "status": "M",
           "path": "backend/package.json"
-        },
-        {
-          "status": "M",
-          "path": "docs/SECURITY_AND_MEDIA_AUDIT_REPORT_20261119.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-25-branch-consolidation-and-spring-ledger-wiring.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-security-hardening.md"
         },
         {
           "status": "A",
@@ -16498,7 +15867,43 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 68,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/DESIGN_SYSTEM_GUIDELINES.ko.md",
+        "docs/DESIGN_SYSTEM_GUIDELINES.md",
+        "docs/DEVELOPMENT_STATUS_AND_MASTER_REFERENCE.ko.md",
+        "docs/RESPONSIVE_DESIGN_GUIDELINES.ko.md",
+        "docs/RESPONSIVE_DESIGN_GUIDELINES.md",
+        "docs/design/FRONTEND_REBUILD_DOCUMENT_INVENTORY_v2026.11.28.2027.1.md",
+        "docs/design/README.ko.md",
+        "docs/design/README.md",
+        "docs/design/admin-chat-v2026.11.18.13/README.md",
+        "docs/design/all-pages-v2026.11.18.12/README.md",
+        "docs/design/archive/v2026.11.28.2027.1/CURRENT_UI_DESIGN_MANIFEST.json",
+        "docs/design/archive/v2026.11.28.2027.1/docs__UI_UX_SINGLE_REFERENCE.ko.md",
+        "docs/design/archive/v2026.11.28.2027.1/docs__UI_UX_SINGLE_REFERENCE.md",
+        "docs/design/archive/v2026.11.28.2027.1/docs__design__CURRENT_UI_DESIGN.ko.md",
+        "docs/design/archive/v2026.11.28.2027.1/docs__design__CURRENT_UI_DESIGN.md",
+        "docs/design/archive/v2026.11.28.2027.1/verify-current-ui-design.py.txt",
+        "docs/design/game-ui-v2026.11.23.8/README.ko.md",
+        "docs/design/game-ui-v2026.11.23.8/README.md",
+        "docs/design/game-ui-v2026.11.24.G2/routes/README.md",
+        "docs/design/mv39/README.md",
+        "docs/design/mv40/README.md",
+        "docs/design/mv42.3.1/README.md",
+        "docs/design/nov18-violet-v2026.11.23.3/README.md",
+        "docs/design/nov18-violet-v2026.11.23.4/README.md",
+        "docs/design/ui-ux-180-v2026.11.24.DESIGN180.1/README.ko.md",
+        "docs/design/ui-ux-180-v2026.11.24.DESIGN180.1/README.md",
+        "docs/planning/FRONTEND_REBUILD_MASTER_v2026.11.28.2027.1.ko.md",
+        "docs/planning/FRONTEND_REBUILD_MASTER_v2026.11.28.2027.1.md",
+        "docs/planning/FRONTEND_REBUILD_RESEARCH_v2026.11.28.2027.1.md",
+        "docs/planning/FULL_ROUTE_UI_QA_SPEC.ko.md",
+        "docs/planning/FULL_ROUTE_UI_QA_SPEC.md",
+        "docs/updates/v2026.11.28.2027.1-frontend-rebuild-github.ko.md",
+        "docs/updates/v2026.11.28.2027.1-frontend-rebuild-github.md",
+        "docs/worklog/2026-11-28-frontend-rebuild-v2027.1.ko.md",
+        "docs/worklog/2026-11-28-frontend-rebuild-v2027.1.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -16511,18 +15916,6 @@
         {
           "status": "M",
           "path": "GEMINI.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DESIGN_SYSTEM_GUIDELINES.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DESIGN_SYSTEM_GUIDELINES.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/DEVELOPMENT_STATUS_AND_MASTER_REFERENCE.ko.md"
         },
         {
           "status": "M",
@@ -16550,14 +15943,6 @@
         },
         {
           "status": "M",
-          "path": "docs/RESPONSIVE_DESIGN_GUIDELINES.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/RESPONSIVE_DESIGN_GUIDELINES.md"
-        },
-        {
-          "status": "M",
           "path": "docs/UI_UX_SINGLE_REFERENCE.ko.md"
         },
         {
@@ -16577,64 +15962,12 @@
           "path": "docs/design/CURRENT_UI_DESIGN_MANIFEST.json"
         },
         {
-          "status": "A",
-          "path": "docs/design/FRONTEND_REBUILD_DOCUMENT_INVENTORY_v2026.11.28.2027.1.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/admin-chat-v2026.11.18.13/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/all-pages-v2026.11.18.12/README.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/CURRENT_UI_DESIGN_MANIFEST.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/docs__UI_UX_SINGLE_REFERENCE.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/docs__UI_UX_SINGLE_REFERENCE.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/docs__design__CURRENT_UI_DESIGN.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/docs__design__CURRENT_UI_DESIGN.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/archive/v2026.11.28.2027.1/verify-current-ui-design.py.txt"
-        },
-        {
           "status": "M",
           "path": "docs/design/game-ui-v2026.11.23.10/README.ko.md"
         },
         {
           "status": "M",
           "path": "docs/design/game-ui-v2026.11.23.10/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.23.8/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/game-ui-v2026.11.23.8/README.md"
         },
         {
           "status": "M",
@@ -16662,38 +15995,6 @@
         },
         {
           "status": "M",
-          "path": "docs/design/game-ui-v2026.11.24.G2/routes/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/mv39/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/mv40/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/mv42.3.1/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/nov18-violet-v2026.11.23.3/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/nov18-violet-v2026.11.23.4/README.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/ui-ux-180-v2026.11.24.DESIGN180.1/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/design/ui-ux-180-v2026.11.24.DESIGN180.1/README.md"
-        },
-        {
-          "status": "M",
           "path": "docs/frontend-ui-anti-clash-master-spec.md"
         },
         {
@@ -16703,26 +16004,6 @@
         {
           "status": "M",
           "path": "docs/planning/FRONTEND_ARCHITECTURE_NOV23_NEXT_SPRING_v2026.11.24.FEARCH.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/planning/FRONTEND_REBUILD_MASTER_v2026.11.28.2027.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/planning/FRONTEND_REBUILD_MASTER_v2026.11.28.2027.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/planning/FRONTEND_REBUILD_RESEARCH_v2026.11.28.2027.1.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/FULL_ROUTE_UI_QA_SPEC.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/planning/FULL_ROUTE_UI_QA_SPEC.md"
         },
         {
           "status": "M",
@@ -16741,22 +16022,6 @@
           "path": "docs/planning/PROJECT_PLAN.md"
         },
         {
-          "status": "A",
-          "path": "docs/updates/v2026.11.28.2027.1-frontend-rebuild-github.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.28.2027.1-frontend-rebuild-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-frontend-rebuild-v2027.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-28-frontend-rebuild-v2027.1.md"
-        },
-        {
           "status": "M",
           "path": "implementation_plan.md"
         },
@@ -16773,7 +16038,7 @@
           "path": "scripts/verify-current-ui-design.py"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/quota-recovery-r0-snapshot-20261129",
@@ -16784,31 +16049,24 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 17,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/frontend-rebuild-v2027.1/README.ko.md",
+        "docs/design/frontend-rebuild-v2027.1/README.md",
+        "docs/design/frontend-rebuild-v2027.1/prototype/guest-landing.html",
+        "docs/design/frontend-rebuild-v2027.1/prototype/index.html",
+        "docs/design/frontend-rebuild-v2027.1/prototype/member-home.html",
+        "docs/design/frontend-rebuild-v2027.1/route-ledger.json",
+        "docs/design/frontend-rebuild-v2027.1/route-ledger.ko.md",
+        "docs/design/frontend-rebuild-v2027.1/route-ledger.md",
+        "docs/updates/v2026.11.29.1211.1-quota-recovery-github.ko.md",
+        "docs/updates/v2026.11.29.1211.1-quota-recovery-github.md",
+        "docs/worklog/2026-11-29-quota-recovery-v1211.1.ko.md",
+        "docs/worklog/2026-11-29-quota-recovery-v1211.1.md"
+      ],
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/README.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/prototype/guest-landing.html"
-        },
-        {
-          "status": "A",
           "path": "docs/design/frontend-rebuild-v2027.1/prototype/guest.css"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/prototype/index.html"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/prototype/member-home.html"
         },
         {
           "status": "A",
@@ -16824,38 +16082,10 @@
         },
         {
           "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/route-ledger.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/route-ledger.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/frontend-rebuild-v2027.1/route-ledger.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1211.1-quota-recovery-github.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1211.1-quota-recovery-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-quota-recovery-v1211.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-quota-recovery-v1211.1.md"
-        },
-        {
-          "status": "A",
           "path": "scripts/frontend-rebuild/route-ledger.py"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/design-focus-20261129-1425",
@@ -16906,58 +16136,26 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 12,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/review-evidence/v2026.11.29.1709.1/README.md",
+        "docs/design/review-evidence/v2026.11.29.1709.1/bank-1280-v1709.png",
+        "docs/design/review-evidence/v2026.11.29.1709.1/bank-390-v1709.png",
+        "docs/design/review-evidence/v2026.11.29.1709.1/member-home-1280-v1709.png",
+        "docs/design/review-evidence/v2026.11.29.1709.1/member-home-390-v1709.png",
+        "docs/development/AGENT_LESSONS_v2026.11.29.1709.1.md",
+        "docs/development/AGENT_REVIEW_DISCIPLINE_v2026.11.29.1709.1.md",
+        "docs/updates/v2026.11.29.1709.1-review-discipline-github.ko.md",
+        "docs/updates/v2026.11.29.1709.1-review-discipline-github.md",
+        "docs/worklog/2026-11-29-review-discipline-v1709.1.ko.md",
+        "docs/worklog/2026-11-29-review-discipline-v1709.1.md"
+      ],
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1709.1/README.md"
-        },
-        {
-          "status": "A",
           "path": "docs/design/review-evidence/v2026.11.29.1709.1/SHA256SUMS"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1709.1/bank-1280-v1709.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1709.1/bank-390-v1709.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1709.1/member-home-1280-v1709.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1709.1/member-home-390-v1709.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/development/AGENT_LESSONS_v2026.11.29.1709.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/development/AGENT_REVIEW_DISCIPLINE_v2026.11.29.1709.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1709.1-review-discipline-github.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1709.1-review-discipline-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-review-discipline-v1709.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-review-discipline-v1709.1.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/design-gallery-20261129-1915",
@@ -16968,270 +16166,79 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 65,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/review-evidence/v2026.11.29.1915.1/README.ko.md",
+        "docs/design/review-evidence/v2026.11.29.1915.1/README.md",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/01-guest-home-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/01-guest-home-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/02-member-home-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/02-member-home-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/03-wallet-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/03-wallet-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/04-bank-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/04-bank-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/05-stocks-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/05-stocks-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/06-shop-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/06-shop-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/07-quests-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/07-quests-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/08-work-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/09-casino-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/10-seasons-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/11-board-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/12-chat-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/13-admin-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/13-admin-390.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/14-stock-detail-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/15-stock-history-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/16-bonds-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/17-profile-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/18-account-security-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/19-help-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/20-help-article-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/21-terms-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/22-register-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/23-forgot-password-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/24-login-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/25-stock-watchlist-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/26-stock-alerts-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/27-stock-compare-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/28-stock-portfolio-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/29-stock-league-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/30-stock-derivatives-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/31-savings-pot-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/32-treasury-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/33-central-bank-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/34-mint-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/35-pension-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/36-kdic-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/37-fx-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/38-tools-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/39-loan-calculator-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/40-real-estate-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/41-capital-gains-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/42-kimchi-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/43-gift-tax-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/44-youth-leap-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/45-farming-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/46-tax-calculator-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/47-retirement-calculator-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/48-calculators-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/images/49-quant-studio-1280.png",
+        "docs/design/review-evidence/v2026.11.29.1915.1/manifest.json",
+        "docs/updates/v2026.11.29.1915.1-token-gallery-github.ko.md",
+        "docs/updates/v2026.11.29.1915.1-token-gallery-github.md",
+        "docs/worklog/2026-11-29-token-gallery-v1915.1.ko.md",
+        "docs/worklog/2026-11-29-token-gallery-v1915.1.md"
+      ],
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/README.md"
-        },
-        {
-          "status": "A",
           "path": "docs/design/review-evidence/v2026.11.29.1915.1/SHA256SUMS"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/01-guest-home-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/01-guest-home-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/02-member-home-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/02-member-home-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/03-wallet-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/03-wallet-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/04-bank-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/04-bank-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/05-stocks-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/05-stocks-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/06-shop-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/06-shop-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/07-quests-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/07-quests-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/08-work-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/09-casino-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/10-seasons-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/11-board-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/12-chat-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/13-admin-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/13-admin-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/14-stock-detail-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/15-stock-history-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/16-bonds-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/17-profile-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/18-account-security-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/19-help-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/20-help-article-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/21-terms-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/22-register-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/23-forgot-password-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/24-login-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/25-stock-watchlist-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/26-stock-alerts-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/27-stock-compare-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/28-stock-portfolio-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/29-stock-league-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/30-stock-derivatives-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/31-savings-pot-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/32-treasury-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/33-central-bank-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/34-mint-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/35-pension-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/36-kdic-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/37-fx-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/38-tools-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/39-loan-calculator-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/40-real-estate-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/41-capital-gains-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/42-kimchi-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/43-gift-tax-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/44-youth-leap-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/45-farming-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/46-tax-calculator-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/47-retirement-calculator-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/48-calculators-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/images/49-quant-studio-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/v2026.11.29.1915.1/manifest.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1915.1-token-gallery-github.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.29.1915.1-token-gallery-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-token-gallery-v1915.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-token-gallery-v1915.1.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/owner-design-rejection-20261129-2002",
@@ -17338,58 +16345,26 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 12,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/review-evidence/research-art-v2130.1/README.ko.md",
+        "docs/design/review-evidence/research-art-v2130.1/README.md",
+        "docs/design/review-evidence/research-art-v2130.1/images/c-guest-ko-1280.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/c-guest-ko-390.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/c-member-ko-1280.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/c-member-ko-390.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/d-guest-ko-1280.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/d-guest-ko-390.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/d-member-ko-1280.png",
+        "docs/design/review-evidence/research-art-v2130.1/images/d-member-ko-390.png",
+        "docs/design/review-evidence/research-art-v2130.1/manifest.json"
+      ],
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/README.md"
-        },
-        {
-          "status": "A",
           "path": "docs/design/review-evidence/research-art-v2130.1/SHA256SUMS"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/c-guest-ko-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/c-guest-ko-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/c-member-ko-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/c-member-ko-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/d-guest-ko-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/d-guest-ko-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/d-member-ko-1280.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/images/d-member-ko-390.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/review-evidence/research-art-v2130.1/manifest.json"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/design-study-council-20261129-2135",
@@ -17443,146 +16418,48 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 34,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/owner-approved-v2026.11.29.2340.1/CLAUDE_HANDOFF.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/CLAUDE_HANDOFF.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/GEMINI_TASK.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/GEMINI_TASK.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/README.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/README.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/approved-reference.webp",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/README.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/README.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/illustrations/bg-metropolis-twilight.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/illustrations/char-guide-aria.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/preview.jpg",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/bank.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/dashboard.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/home.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/quests.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/stocks.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/wallet.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/bank.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/dashboard.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/home.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/quests.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/stocks.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/wallet.png",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/CLAUDE_MODEL_POLICY.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/CLAUDE_MODEL_POLICY.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/UPDATE.ko.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/UPDATE.md",
+        "docs/design/owner-approved-v2026.11.29.2340.1/routes.txt",
+        "docs/worklog/2026-11-29-approved-design-original-v2340.1.ko.md",
+        "docs/worklog/2026-11-29-approved-design-original-v2340.1.md"
+      ],
       "paths_held": [
         {
           "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/CLAUDE_HANDOFF.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/CLAUDE_HANDOFF.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/GEMINI_TASK.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/GEMINI_TASK.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/README.md"
-        },
-        {
-          "status": "A",
           "path": "docs/design/owner-approved-v2026.11.29.2340.1/SHA256SUMS"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/approved-reference.webp"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/README.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/illustrations/bg-metropolis-twilight.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/illustrations/char-guide-aria.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/preview.jpg"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/bank.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/dashboard.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/home.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/quests.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/stocks.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/desktop/wallet.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/bank.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/dashboard.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/home.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/quests.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/stocks.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/gemini-candidate-v2026.11.30.0124/ui/mobile/wallet.png"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/CLAUDE_MODEL_POLICY.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/CLAUDE_MODEL_POLICY.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/GEMINI_REFINEMENT.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/UPDATE.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/refinement-v2026.11.30.0807.1/UPDATE.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/owner-approved-v2026.11.29.2340.1/routes.txt"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-approved-design-original-v2340.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-29-approved-design-original-v2340.1.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/instruction-compliance-audit-20261130-0812",
@@ -17611,16 +16488,13 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 28,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/README.ko.md",
+        "docs/README.md",
+        "docs/design/MASTER_DESIGN_SPEC_v2026.11.30.ko.md",
+        "docs/design/MASTER_DESIGN_SPEC_v2026.11.30.md"
+      ],
       "paths_held": [
-        {
-          "status": "M",
-          "path": "docs/README.ko.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/README.md"
-        },
         {
           "status": "M",
           "path": "docs/design/CURRENT_UI_DESIGN.ko.md"
@@ -17632,14 +16506,6 @@
         {
           "status": "M",
           "path": "docs/design/CURRENT_UI_DESIGN_MANIFEST.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/MASTER_DESIGN_SPEC_v2026.11.30.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/MASTER_DESIGN_SPEC_v2026.11.30.md"
         },
         {
           "status": "M",
@@ -17726,7 +16592,7 @@
           "path": "frontend/tsconfig.json"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/gemini-design-claude-frontend-20261130-1116",
@@ -17737,7 +16603,22 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 29,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/design/historical-v2026.11.24-authority/ARCHIVE_NOTICE.md",
+        "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN.ko.md",
+        "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN.md",
+        "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN_MANIFEST.json",
+        "docs/design/historical-v2026.11.24-authority/README.ko.md",
+        "docs/design/historical-v2026.11.24-authority/README.md",
+        "docs/updates/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.ko.md",
+        "docs/updates/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.md",
+        "docs/updates/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.ko.md",
+        "docs/updates/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.md",
+        "docs/worklog/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.ko.md",
+        "docs/worklog/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.md",
+        "docs/worklog/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.ko.md",
+        "docs/worklog/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -17784,30 +16665,6 @@
           "path": "docs/design/README.md"
         },
         {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/ARCHIVE_NOTICE.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/CURRENT_UI_DESIGN_MANIFEST.json"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/README.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/design/historical-v2026.11.24-authority/README.md"
-        },
-        {
           "status": "M",
           "path": "docs/planning/INTEGRATED_PLANNING_MASTER.ko.md"
         },
@@ -17822,41 +16679,9 @@
         {
           "status": "M",
           "path": "docs/planning/PROJECT_PLAN.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/gemini-preview-20261130-1128",
@@ -18234,5 +17059,7 @@
       "state": "DOCUMENT_PATHS_INTEGRATED"
     }
   ],
-  "scope": "File-level doc evidence integration, not PR merges, runtime or release approval. All original heads preserved."
+  "scope": "File-level doc evidence integration, not PR merges, runtime or release approval. All original heads preserved.",
+  "local_trial_commit": "5f4be5cde5d26a9147dd2c31dcbe0d243ecbba06",
+  "local_trial_scope": "Isolated bare Git merge-tree trial only; no runtime tests, no remote code push. Explicit do-not-merge branches excluded from aggregate trial."
 }

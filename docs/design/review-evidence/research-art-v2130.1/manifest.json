@@ -1,0 +1,82 @@
+[
+  {
+    "concept": "c",
+    "role": "guest",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/c-guest-ko-1280.png",
+    "sha256": "b7f85a9b85daca97cc6e92750567088856dc953266323b0099b8330a00452123",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "c",
+    "role": "guest",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/c-guest-ko-390.png",
+    "sha256": "dd725dbdc9d2f9795e053e5d3ed1ed5641bf3dae0872cbb3d82cca1aab6c893b",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "c",
+    "role": "member",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/c-member-ko-1280.png",
+    "sha256": "2e666f03df39fca8af9de937931f412e8ecdafa91d9af5f9dfa0879733e24e0b",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "c",
+    "role": "member",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/c-member-ko-390.png",
+    "sha256": "78b38f21ca74bb09c207bdd94401756ffd23c4dc15071df0e418f2a47dbe754a",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "d",
+    "role": "guest",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/d-guest-ko-1280.png",
+    "sha256": "0355bde11107b185e3604eab2e4e34b5ab52db27560661b5b4657d8577bab011",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "d",
+    "role": "guest",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/d-guest-ko-390.png",
+    "sha256": "03240138a789e8795679c435ed71744188640fbc80ee1e73229878b31eac4354",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "d",
+    "role": "member",
+    "locale": "ko",
+    "width": 1280,
+    "height": 900,
+    "file": "images/d-member-ko-1280.png",
+    "sha256": "8e6c5ee47ad61251f4b90345478760c0cfb4da01686685e36be88926da2c390c",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  },
+  {
+    "concept": "d",
+    "role": "member",
+    "locale": "ko",
+    "width": 390,
+    "height": 844,
+    "file": "images/d-member-ko-390.png",
+    "sha256": "a40af3a7cb6e3aa5450359c5c4e4f69658010da27c5d850354c40dfedf038349",
+    "source": "13ffd52a1cb35a51fd685f8813d3383b71c8f6ba"
+  }
+]

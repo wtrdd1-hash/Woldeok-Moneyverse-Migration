@@ -1,3 +1,5 @@
+[Latest owner instruction v2026.12.01.0020.1] [Gemini return authority](updates/v2026.12.01.0020.1-GEMINI_RETURN-AUTHORITY.md): after clean Codex completion and verified latest snapshot, attempt return to Gemini after estimated reset, no earlier than 02:23 KST. Actual logs determine status; historical role rules do not grant approval. Whole-design owner approval, Test and production gates remain separate. Evidence-gated planning auto-approval; Korean-first UI, English-first docs.
+
 [Latest owner correction v2026.12.01.0013.1] Codex is the sole active design writer for this continuation of Gemini sources. Supersedes Gemini-only/Codex-review-only wording for this handoff. GPT supervises; Gemini waits; Claude HOLD until whole-design owner approval. Keep Korean-first UI, English-first docs and all quality/Test/production gates.
 
 [Latest owner correction v2026.11.30.2346.1] Evidence-gated planning may be auto-approved; supersedes per-proposal manual approval only. Record approval provenance, version, timestamp, state and PR. Design owner approval and implementation/merge/Test/production gates remain separate.

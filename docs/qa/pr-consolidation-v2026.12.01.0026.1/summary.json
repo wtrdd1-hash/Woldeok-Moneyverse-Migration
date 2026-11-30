@@ -1,0 +1,19 @@
+{
+  "version": "v2026.12.01.0026.1",
+  "main": "1df1150e979106ec03d682a10f1f1348bff0a44c",
+  "source_prs": 72,
+  "counts": {
+    "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED": 15,
+    "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH": 20,
+    "DOCUMENT_PATHS_INTEGRATED": 45
+  },
+  "additional_safe_document_entries": 268,
+  "integrated_path_entries": 603,
+  "held_path_entries": 3828,
+  "local_trial_counts": {
+    "LOCAL_TRIAL_MERGED": 60,
+    "LOCAL_TRIAL_CONFLICT_OR_ERROR": 18,
+    "EXPLICIT_DO_NOT_MERGE": 2
+  },
+  "local_trial_commit": "5f4be5cde5d26a9147dd2c31dcbe0d243ecbba06"
+}
