@@ -11,6 +11,7 @@
 
 ## 현재 권위
 
+- [마스터 통합 상세 기획서 (v2026.12.01)](MASTER_PLANNING_SPEC_v2026.12.01.ko.md) / [English](MASTER_PLANNING_SPEC_v2026.12.01.md) — **소유자 승인 완료; 2026-12-01 08:45 KST 기준 180페이지 전체 재분석 및 경제·타임라인·보안 상세 기획 통합 권위**
 - [마스터 디자인 사양서 (v2026.11.30)](design/MASTER_DESIGN_SPEC_v2026.11.30.ko.md) / [English](design/MASTER_DESIGN_SPEC_v2026.11.30.md) — **소유자 승인 완료; 벚꽃 야경 네온 다크 테마, 8대 3D 입체 타일, 180개 페이지 6대 아키타입 표준**
 - [현재 UI 디자인 기준](design/CURRENT_UI_DESIGN.ko.md) / [English](design/CURRENT_UI_DESIGN.md)
 - [구현 기준 프로젝트 기획](planning/PROJECT_PLAN.ko.md) / [English](planning/PROJECT_PLAN.md) — **historical v523 design reference; consult living plan**
