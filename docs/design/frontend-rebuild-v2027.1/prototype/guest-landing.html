@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guest landing — Moneyverse R0 prototype</title>
+<link rel="icon" href="../../../../frontend/public/favicon.png">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="shell.css"><link rel="stylesheet" href="guest.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="fixture-note" role="note">Design fixture: every number, name and date on this page is synthetic and labeled as such. Not product data.</div>
+<div class="app">
+<aside class="rail"><a class="brand" href="#"><img src="../../../../frontend/public/favicon.png" alt="" width="28" height="28">Moneyverse</a>
+<nav class="nav-group" aria-label="Money"><h2>Money</h2><a href="#">Wallet</a><a href="#">Bank</a><a href="#">Activity</a></nav>
+<nav class="nav-group" aria-label="Markets"><h2>Markets</h2><a href="#">Stocks</a><a href="#">Foreign exchange</a><a href="#">Bonds</a><a href="#">Pension</a></nav>
+<nav class="nav-group" aria-label="Earn and play"><h2>Earn and play</h2><a href="#">Work</a><a href="#">Quests</a><a href="#">Casino</a></nav>
+<nav class="nav-group" aria-label="Shop and assets"><h2>Shop and assets</h2><a href="#">Shop</a><a href="#">Inventory</a><a href="#">Marketplace</a></nav>
+<nav class="nav-group" aria-label="Community"><h2>Community</h2><a href="#">Board</a><a href="#">Chat</a><a href="#">Blog</a></nav>
+<nav class="nav-group" aria-label="Help"><h2>Tools and help</h2><a href="#">Calculators</a><a href="#">Guide</a><a href="#">Help</a></nav>
+</aside>
+<div>
+<header class="topbar"><a class="brand" href="#"><img src="../../../../frontend/public/favicon.png" alt="" width="28" height="28">Moneyverse</a><span class="grow"></span>
+<label class="label" for="loc" style="position:absolute;left:-9999px">Language</label>
+<select id="loc" class="btn" style="min-height:44px"><option>English</option><option>한국어</option><option>日本語</option><option>中文</option><option>Tiếng Việt</option></select>
+<a class="btn btn-primary" href="#">Sign in</a></header>
+<main id="main" class="main">
+<section class="hero" aria-labelledby="h">
+<div>
+<h1 id="h">A virtual economy where every balance has a ledger entry</h1>
+<p class="lede">Earn, save, trade stocks, shop and run a business with virtual money. Each move is recorded as balanced debits and credits that you can inspect.</p>
+<div class="actions"><a class="btn btn-primary" href="#">Sign in to start</a><a class="btn" href="#">How it works</a></div>
+<p class="disclosure">Balances are virtual and have no cash value. Sample receipt on the right is synthetic.</p>
+</div>
+<article class="panel receipt" aria-label="Synthetic example receipt">
+<header><strong>Transfer receipt</strong><span class="label">Synthetic example</span></header>
+<div class="rows">
+<div class="row"><span>Debit · Sender wallet</span><span class="fig">−12,500</span></div>
+<div class="row"><span>Credit · Recipient wallet</span><span class="fig">+12,500</span></div>
+<div class="row"><span>Fee</span><span class="fig">0</span></div>
+</div>
+<footer><span>Debits equal credits</span><span class="fig">0 difference</span></footer>
+</article>
+</section>
+<section class="paths" aria-labelledby="p"><h2 id="p">Where to begin</h2>
+<dl>
+<div><dt>Wallet and bank</dt><dd>Check your balance, send money and review each receipt. <a href="#">Open wallet</a></dd></div>
+<div><dt>Stocks</dt><dd>Follow market status and prices, then place an order after reviewing it. <a href="#">See stocks</a></dd></div>
+<div><dt>Work and quests</dt><dd>Earn through jobs and quests. <a href="#">See work</a></dd></div>
+<div><dt>Calculators and guides</dt><dd>Plan with calculators and learn the terms first. <a href="#">Open tools</a></dd></div>
+</dl></section>
+</main></div></div>
+<nav class="tabbar" aria-label="Primary"><a href="#" aria-current="page">Home</a><a href="#">Money</a><a href="#">Markets</a><a href="#">Earn</a><a href="#">More</a></nav>
+</body></html>

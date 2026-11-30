@@ -1,3 +1,13 @@
+[Latest owner instruction v2026.12.01.0020.1] [Gemini return authority](updates/v2026.12.01.0020.1-GEMINI_RETURN-AUTHORITY.md): after clean Codex completion and verified latest snapshot, attempt return to Gemini after estimated reset, no earlier than 02:23 KST. Actual logs determine status; historical role rules do not grant approval. Whole-design owner approval, Test and production gates remain separate. Evidence-gated planning auto-approval; Korean-first UI, English-first docs.
+
+[Latest owner correction v2026.12.01.0013.1] Codex is the sole active design writer for this continuation of Gemini sources. Supersedes Gemini-only/Codex-review-only wording for this handoff. GPT supervises; Gemini waits; Claude HOLD until whole-design owner approval. Keep Korean-first UI, English-first docs and all quality/Test/production gates.
+
+[Latest owner correction v2026.11.30.2346.1] Evidence-gated planning may be auto-approved; supersedes per-proposal manual approval only. Record approval provenance, version, timestamp, state and PR. Design owner approval and implementation/merge/Test/production gates remain separate.
+
+[Latest planning approval gate v2026.11.30.2337.1] [Reconciliation](updates/v2026.11.30.2337.1-RECONCILIATION.md): explicit per-proposal owner approval, separate implementation evidence, Korean-first website and English-first documentation, design-first HOLD. Unapproved plans remain drafts; do not count revisions twice.
+
+[Latest owner correction v2026.11.30.2229.1] Website UI defaults to Korean, English second. GitHub documentation remains English first, Korean second. Conflicting language ordering below is superseded; the direct design generation incident remains a violation.
+
 # Current Document Authority
 
 **Version:** v2026.11.24.DOCSYNC.1 · **Owner-confirmed rules; integration candidate, not runtime acceptance.** [한국어](DOCUMENT_AUTHORITY.ko.md).

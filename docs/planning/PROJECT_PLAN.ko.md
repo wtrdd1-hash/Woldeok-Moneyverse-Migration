@@ -1,3 +1,9 @@
+[최신 사용자 지시 v2026.12.01.0020.1] [Gemini 자동 복귀 규정](../updates/v2026.12.01.0020.1-GEMINI_RETURN-AUTHORITY.ko.md): Codex 종료 및 최신 검수본 확인 후 한도 초기화가 예상되는 02:23 KST 이후 Gemini에 인계. 작업 상태는 실제 로그로 확인하며, 이전 역할 지시를 현재 승인으로 해석하지 않는다. 디자인 전체 사용자 승인·Test·운영 승격은 별도. 기획 자동 승인 및 한국어 웹/영어 문서 기준 유지.
+
+[최신 사용자 정정 v2026.11.30.2346.1] 기획은 필수 검수 통과 후 자동 승인 가능. 개별 수동 승인 의무만 대체. 승인 근거·버전·일시·상태·PR 기록 필수. 디자인 최종 승인 및 개발/병합/Test/운영 게이트는 별도 유지.
+
+[최신 기획 승인 게이트 v2026.11.30.2337.1] [통합 정리](../updates/v2026.11.30.2337.1-RECONCILIATION.ko.md): 개별 기획 사용자 명시 승인 필수, 구현 증거 별도, 최신 한국어 웹/영어 문서 및 디자인 우선 규정 적용. 미승인 기획은 초안 이력이며 신규 실적 중복 금지.
+
 ## v2026.11.24.0818 — Stitch Skills 로컬 적용 시험
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
