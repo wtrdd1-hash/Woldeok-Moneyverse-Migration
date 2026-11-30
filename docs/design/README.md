@@ -1,7 +1,8 @@
-# Design assets — one current visual baseline
+# Design System & UI Specifications — Current Official Authority
 
-**ACTIVE: [Nov 23 v10 gallery (180 images)](game-ui-v2026.11.23.10/README.md)**
+**Active Master Specification: [v2026.11.30 Master Design Specification](MASTER_DESIGN_SPEC_v2026.11.30.md) / [한국어 정본](MASTER_DESIGN_SPEC_v2026.11.30.ko.md)**
+- Sakura Night Ambient theme, 8 official losslessly-preserved artwork assets (`frontend/public/images/art/`), 8-tile 3D isometric navigation, 3 mascot advisors (Elena, Kyle, Lucia), and 180-page 6-archetype architecture.
 
-[Single authority / selection rules](CURRENT_UI_DESIGN.md) · [180-route manifest with SHA-256](CURRENT_UI_DESIGN_MANIFEST.json) · [한국어](README.ko.md).
+[Current UI Design Authority](CURRENT_UI_DESIGN.md) · [180-Route Manifest](CURRENT_UI_DESIGN_MANIFEST.json) · [한국어](README.ko.md).
 
-**ARCHIVED (not for implementation):** [Nov 23 v8 gallery](game-ui-v2026.11.23.8/README.md) and [Nov 18 source concepts](all-pages-v2026.11.18.12/README.md). Other older screenshot directories are also historical/non-authoritative. Do not use any old image as a fallback. The v10 files passed integrity QA but individual visual acceptance and live E2E tests remain open.
+**Archived Baselines:** [G2 Guild Ledger Terminal](game-ui-v2026.11.24.G2/README.md), [Nov 24 v11 Gallery](game-ui-v2026.11.24.11/README.md), [Nov 23 v10 Gallery](game-ui-v2026.11.23.10/README.md).

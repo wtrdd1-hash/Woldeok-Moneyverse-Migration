@@ -11,6 +11,8 @@ Start here. Do not infer current product truth from the newest-looking filename,
 
 ## Current authority
 
+- [Master Design Specification (v2026.11.30)](design/MASTER_DESIGN_SPEC_v2026.11.30.md) / [한국어](design/MASTER_DESIGN_SPEC_v2026.11.30.ko.md) — **Owner approved; Sakura Night Ambient theme, 8 3D isometric tiles, 180-page 6-archetype architecture standard**
+- [Current UI Design Authority](design/CURRENT_UI_DESIGN.md) / [한국어](design/CURRENT_UI_DESIGN.ko.md)
 - [Implementation-facing project plan](planning/PROJECT_PLAN.md) / [한국어](planning/PROJECT_PLAN.ko.md) — **historical v523 design reference; consult living plan**
 - [Central Bank, Mint, Treasury & Economy Core specification](planning/CENTRAL_BANK_MINT_TREASURY_ECONOMY_CORE_SPEC.md) / [한국어](planning/CENTRAL_BANK_MINT_TREASURY_ECONOMY_CORE_SPEC.ko.md) — **historical v523 design reference; consult living plan**
 - [Integrated planning master](planning/INTEGRATED_PLANNING_MASTER.md) / [한국어](planning/INTEGRATED_PLANNING_MASTER.ko.md)
