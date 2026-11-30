@@ -1,3 +1,5 @@
+[Latest owner correction v2026.12.01.0013.1] Codex is the sole active design writer for this continuation of Gemini sources. Supersedes Gemini-only/Codex-review-only wording for this handoff. GPT supervises; Gemini waits; Claude HOLD until whole-design owner approval. Keep Korean-first UI, English-first docs and all quality/Test/production gates.
+
 [Latest owner correction v2026.11.30.2346.1] Evidence-gated planning may be auto-approved; supersedes per-proposal manual approval only. Record approval provenance, version, timestamp, state and PR. Design owner approval and implementation/merge/Test/production gates remain separate.
 
 [Latest planning approval gate v2026.11.30.2337.1] [Reconciliation](updates/v2026.11.30.2337.1-RECONCILIATION.md): explicit per-proposal owner approval, separate implementation evidence, Korean-first website and English-first documentation, design-first HOLD. Unapproved plans remain drafts; do not count revisions twice.
