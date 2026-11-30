@@ -1,6 +1,8 @@
+> **현행 최우선 역할 및 디자인 기준 v2026.11.30.1120.1:** [단일 디자인 기준](../design/CURRENT_UI_DESIGN.ko.md). Gemini/Antigravity 디자인·일러스트 전담, Claude 검증 시안 구현 전담, GPT 독립 검증. 기존 시각 버전 및 역할 배정은 이력 전용. 실제 시안 및 Test/운영 승인은 별도. 채택 기능·보안·금융 규정 유지.
+
 ## v2026.11.24.0818 — Stitch Skills 로컬 적용 시험
 
-> **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
+> **이력 전용 — 현행 시각·역할 기준 아님.** **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
 
 소스 전용 디자인 추출 스킬과 11월 18일 승인 디자인 규격·정적 검사를 추가. Stitch 클라우드 디자인은 별도 MCP 연결·승인 필요; Test/운영 무변경. [상세](../development/GOOGLE_STITCH_SKILLS_PILOT_v2026.11.24.0818.ko.md).
 

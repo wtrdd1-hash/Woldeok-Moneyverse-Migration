@@ -1,0 +1,4 @@
+# Current design authority consolidation — v2026.11.30.1120.1
+[한국어](DESIGN_AUTHORITY_CONSOLIDATION_v2026.11.30.1120.1.ko.md)
+
+Status: PLANNING / visual acceptance HOLD. Current owner order: Gemini/Antigravity designs and illustrates, GPT independently verifies, Claude implements reviewed designs. Current [authority](../design/CURRENT_UI_DESIGN.md) and [manifest](../design/CURRENT_UI_DESIGN_MANIFEST.json) replace competing G1/G2/v10/v11 visual assertions and superseded role allocations. Preserve historical files, functionality, security, exact money, role authorization and independent Test/Production gates. No accepted new render or runtime release. PR #3501 remains a candidate and must reconcile its overlapping design authority files before integration; PR #3502 is closed and superseded by #3503. The legacy v10 verifier is incompatible with the pending manifest and correctly fails closed; it is not a current approval checker.

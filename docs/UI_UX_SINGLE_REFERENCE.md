@@ -1,9 +1,11 @@
+> **Current role and visual authority v2026.11.30.1120.1:** [Single design authority](design/CURRENT_UI_DESIGN.md). Gemini/Antigravity authors designs and illustrations; Claude implements reviewed designs only; GPT independently verifies. Older visual selections and conflicting roles are historical. Design/Test/Production acceptance is separate. Adopted business, security and finance requirements remain.
+
 # UI/UX Single Reference — Current Favicon as the Sole Logo
 
-> **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](DOCUMENT_AUTHORITY.md) / [한국어](DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
+> **HISTORICAL — not active visual/role authority.** **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](DOCUMENT_AUTHORITY.md) / [한국어](DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
 
 
-> **Binding visual authority v2026.11.24.1:** **ONLY the [Nov23 v10 180 PNGs](design/game-ui-v2026.11.23.10/README.md)** may guide new UI implementation. The [strict manifest](design/CURRENT_UI_DESIGN_MANIFEST.json) and [authority policy](design/CURRENT_UI_DESIGN.md) define the selected route images. v8 and Nov18 PNGs are **ARCHIVED / NOT FOR IMPLEMENTATION**. The current selection does not imply final artistic approval or running E2E verification.
+> **HISTORICAL — not active visual/role authority.** **Binding visual authority v2026.11.24.1:** **ONLY the [Nov23 v10 180 PNGs](design/game-ui-v2026.11.23.10/README.md)** may guide new UI implementation. The [strict manifest](design/CURRENT_UI_DESIGN_MANIFEST.json) and [authority policy](design/CURRENT_UI_DESIGN.md) define the selected route images. v8 and Nov18 PNGs are **ARCHIVED / NOT FOR IMPLEMENTATION**. The current selection does not imply final artistic approval or running E2E verification.
 
 > **Latest v2026.11.23.10:** all 180 PNGs file-QA pass; route-specific blog detail, bank, admin and other layouts revised. [New gallery](design/game-ui-v2026.11.23.10/README.md) and [image/feature QA](qa/2026-11-23-game-ui-180-image-feature-audit.md). Live feature acceptance, Test and Production remain unverified. Earlier v8 files preserved.
 
@@ -18,7 +20,7 @@
 **Only users with verified administrator privileges may see any admin navigation.** Do not render it for guests or regular users in desktop/mobile nav, drawers, home cards, shortcuts or search results. Enforce both server-rendered authorization and API/route RBAC; CSS hiding alone is insufficient. During pending authentication, default to hiding admin entries.
 
 ## Authority
-The binding visual source is the [Nov23 v10 gallery](design/game-ui-v2026.11.23.10/README.md), **not** the archived Nov18 images. Historical functional requirements can still be consulted in the [adopted i18n/chat spec](planning/NOV18_DESIGN_GLOBAL_I18N_CHAT_AUTHORITY_v2026.11.20.1.md). Preserve spatial hierarchy, gameplay and banking flows, not just purple colors. Palette navy `#0C1020`, surface `#151D32`, violet `#9C83FF`; default EN with KO/JA/ZH/VI. Never expose `Translation unavailable`. Synthetic image values are not business data.
+The current visual source is governed by the [current authority](design/CURRENT_UI_DESIGN.md). Historical functional requirements remain applicable only in their adopted scope. Preserve exact favicon, role authorization, real data and five locales; do not invent live figures.
 
 ## Consolidated issue register
 | ID | Problem | Acceptance |
@@ -39,7 +41,7 @@ The binding visual source is the [Nov23 v10 gallery](design/game-ui-v2026.11.23.
 Earlier generated concepts **failed brand fidelity** because the original favicon pixels were not used. Do not implement fabricated account balances, game date, interest or arbitrary game year definitions. Previous assistant also conflated static bank-page edits with the actual deposit/withdraw screen. PR #3393 was **closed without merging**, so linking its deleted branch caused 404; this is a new permanent-document PR. [Home UI PR #3395](https://github.com/wtrdd1-hash/Woldeok-Moneyverse-Migration/pull/3395) now references the actual `favicon.ico` instead of `woldeok-official-icon.png` but awaits exact runtime QA.
 
 ## Controls and records
-Original plans, historic worklogs, QA and releases remain unchanged. Review main SHA, active Nov23 v10 image authority and actual favicon before future edits. Use independent branch, exact-SHA tests, role×locale×viewport QA, Test and controlled zero-downtime Production with rollback. This document is not proof of a deployment.
+Original plans, historic worklogs, QA and releases remain unchanged. Review main SHA, current visual authority and actual favicon before future edits. Use independent branch, exact-SHA tests, role×locale×viewport QA, Test and controlled zero-downtime Production with rollback. This document is not proof of a deployment.
 
 
 ## 11. Owner directive — replace all 180 example design images (v2026.11.23.7)

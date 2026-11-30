@@ -1,12 +1,14 @@
+> **Current role and visual authority v2026.11.30.1120.1:** [Single design authority](../design/CURRENT_UI_DESIGN.md). Gemini/Antigravity authors designs and illustrations; Claude implements reviewed designs only; GPT independently verifies. Older visual selections and conflicting roles are historical. Design/Test/Production acceptance is separate. Adopted business, security and finance requirements remain.
+
 ## v2026.11.24.0818 — Stitch Skills design-contract pilot (not deployed)
 
-> **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
+> **HISTORICAL — not active visual/role authority.** **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
 
 Google's source-only extraction skill is available project-locally and the November 18 approved web design has an EN/KO machine-readable `.stitch/DESIGN.md`; 11 CSS token checks PASS. Preserve Spring/Thymeleaf, real API data and independent Test requirements. No Stitch MCP, cloud screens or deployments. [Details](../development/GOOGLE_STITCH_SKILLS_PILOT_v2026.11.24.0818.md).
 
 # Woldeok Moneyverse — Integrated Planning Master
 
-> **v2026.11.24.1 UI VISUAL AUTHORITY (current):** Nov23 **v10 only** is the single active reference for all 180 routes: [authority](../design/CURRENT_UI_DESIGN.md), [manifest](../design/CURRENT_UI_DESIGN_MANIFEST.json), [active gallery](../design/game-ui-v2026.11.23.10/README.md). v8/Nov18 PNGs are archived and NOT implementation inputs. Image approval and Test/E2E remain open.
+> **HISTORICAL — not active visual/role authority.** **v2026.11.24.1 UI VISUAL AUTHORITY (current):** Nov23 **v10 only** is the single active reference for all 180 routes: [authority](../design/CURRENT_UI_DESIGN.md), [manifest](../design/CURRENT_UI_DESIGN_MANIFEST.json), [active gallery](../design/game-ui-v2026.11.23.10/README.md). v8/Nov18 PNGs are archived and NOT implementation inputs. Image approval and Test/E2E remain open.
 
 
 > **v2026.11.23.10 UI visual/feature audit** [180 revised PNGs](../design/game-ui-v2026.11.23.10/README.md) · [audit](../qa/2026-11-23-game-ui-180-image-feature-audit.md). Image file QA only; full runtime acceptance unverified.

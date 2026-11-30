@@ -1,6 +1,8 @@
+> **Current role and visual authority v2026.11.30.1120.1:** [Single design authority](../design/CURRENT_UI_DESIGN.md). Gemini/Antigravity authors designs and illustrations; Claude implements reviewed designs only; GPT independently verifies. Older visual selections and conflicting roles are historical. Design/Test/Production acceptance is separate. Adopted business, security and finance requirements remain.
+
 ## v2026.11.24.0818 — local Stitch Skills pilot
 
-> **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
+> **HISTORICAL — not active visual/role authority.** **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
 
 Source-only design system extraction is locally available; approved Nov 18 DESIGN.md and test script added. Actual Stitch cloud design requires separate MCP setup/authorization; no Test/Production action. [Details](../development/GOOGLE_STITCH_SKILLS_PILOT_v2026.11.24.0818.md).
 
