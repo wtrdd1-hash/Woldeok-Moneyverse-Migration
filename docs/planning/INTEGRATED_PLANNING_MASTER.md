@@ -1,3 +1,5 @@
+[Latest planning approval gate v2026.11.30.2337.1] [Reconciliation](../updates/v2026.11.30.2337.1-RECONCILIATION.md): explicit per-proposal owner approval, separate implementation evidence, Korean-first website and English-first documentation, design-first HOLD. Unapproved plans remain drafts; do not count revisions twice.
+
 [Latest owner correction v2026.11.30.2229.1] Website UI defaults to Korean, English second. GitHub documentation remains English first, Korean second. Conflicting language ordering below is superseded; the direct design generation incident remains a violation.
 
 ## v2026.11.24.0818 — Stitch Skills design-contract pilot (not deployed)
