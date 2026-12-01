@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Latest explicit owner ordering — v2026.12.01.1818.1 (planning candidate, no runtime approval):** Claude and Gemini independently re-review the entire identical corpus with continuous public research and relevant skill application; prioritize backend planning, DB, finance and security/privacy, add implementable source-bound requirements and positive/negative tests, then consolidate EN/KO and verify old/duplicate document dispositions. Approved bounded backend implementation and actual isolated Test DB/API/security/finance verification must precede frontend implementation. Design evidence may be prepared separately; approved design is required for frontend, not backend planning or development. All older frontend-first directives are historical conflicts. Separate Production approval remains mandatory. [Detailed latest directive](../updates/v2026.12.01.1818.1-BACKEND_FIRST_CONTINUOUS_RESEARCH.md).
+
 > **v2026.11.24.1 UI VISUAL AUTHORITY (current):** Nov23 **v10 only** is the single active reference for all 180 routes: [authority](../design/CURRENT_UI_DESIGN.md), [manifest](../design/CURRENT_UI_DESIGN_MANIFEST.json), [active gallery](../design/game-ui-v2026.11.23.10/README.md). v8/Nov18 PNGs are archived and NOT implementation inputs. Image approval and Test/E2E remain open.
 
 
