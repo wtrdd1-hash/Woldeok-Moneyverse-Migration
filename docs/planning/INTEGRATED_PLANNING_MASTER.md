@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Owner continuous automation v2026.12.01.2140.1:** Automatically iterate planning, backend, frontend, Test deployment, QA and remediation within already authorized Test-only scope, with exact evidence gates and no Production/main. New synthesis, source-task, retry, Test publisher and browser execution paths are installed but end-to-end acceptance and remaining evidence producers are still open under IV-20261201-2130-01. [Execution and open items](../updates/v2026.12.01.2140.1-CONTINUOUS_AUTOMATION_EXECUTION.md).
+
 > **Open instruction noncompliance IV-20261201-2130-01:** Full unattended planning-to-Test development setup is not complete. Per-segment multi-agent reconciliation and fixed backend dispatch are connected but need actual evidence; cross-document master acceptance, frontend handoff, Test publisher and final browser execution remain open. [Corrective register](../updates/v2026.12.01.2130.1-UNATTENDED_AUTOMATION_CORRECTION.md).
 
 > **Owner full multi-agent coverage v2026.12.01.2120.1:** All captured originals and subsequent changes must be accounted for. Claude/Antigravity independent review, reciprocal critique/rebuttal and Codex independent review are required; consolidate all findings and unresolved disputes before backend. Bounded batching is allowed without waiving source evidence or reducing security. [Multi-agent review](../updates/v2026.12.01.2120.1-MULTI_AGENT_REVIEW_THROUGHPUT.md).
