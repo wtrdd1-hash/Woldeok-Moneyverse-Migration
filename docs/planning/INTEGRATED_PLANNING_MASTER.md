@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Final QA v2026.12.01.1920.1:** After frontend completion and actual Test publication, mandatory independent real-browser acceptance: all actual/design routes reconciled, five full-route passes, Claude/Gemini/third independent reviewer, browser engines/locales/roles, real API/security/finance and regression evidence. No Production. [Final QA criteria](../updates/v2026.12.01.1920.1-FINAL_MULTI_AGENT_BROWSER_QA.md).
+
 > **Owner scope v2026.12.01.1910.1:** All previously requested Test-only development phases, including design and frontend with actual Test Spring API, are preauthorized. Continue slowly across actual provider quota resets; preserve security, evidence, backend-first and scoped Test publication gates. No Production or main integration. [Continuity record](../updates/v2026.12.01.1910.1-OVERNIGHT_TEST_CONTINUITY.md).
 
 > **Latest owner deployment scope — v2026.12.01.1903.1:** Approval procedures may proceed through design, backend-first implementation and frontend. Publish each independently verified completed runtime checkpoint to isolated Test only; preserve exact SHA, rollback and security evidence. Do not wait for the whole frontend to be complete. **Production preparation/promotion/deployment and main integration are prohibited in this automation until a new explicit owner directive.** [Test-only scope](../updates/v2026.12.01.1903.1-INCREMENTAL_TEST_ONLY.md).
