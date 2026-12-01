@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Repeated setup noncompliance IV-20261202-0727-01 (OPEN):** Owner again required complete automatic continuation. Actual canonical-path broker defect and interrupted-task reentry repaired; all 5,409 held originals locally structurally inspected, not semantically accepted. All four violations remain OPEN until independently verified end-to-end correction. [Correction record](../updates/v2026.12.02.0727.1-REPEATED_SETUP_NONCOMPLIANCE.md).
+
 > **Adaptive review recovery v2026.12.02.0654.1 / OPEN IV-20261202-0654-01:** Owner required actual repair, not documentation alone. Repeated content failures now trigger exact task deferral, bounded source/peer adaptation and provider-local waits. First previously stuck Antigravity rebuttal part actually verified at 07:01:33 KST (1/16); all earlier and current violations remain open until full corrective evidence. [Recovery record](../updates/v2026.12.02.0654.1-ADAPTIVE_REVIEW_RECOVERY.md).
 
 > **Open overnight instruction noncompliance IV-20261202-0648-01:** December 2 morning check found repeated incomplete reviews, 0/8,834 fully reconciled segments and no downstream development transition. The owner explicitly requested this additional violation record. Retain earlier IV-20261201-2130-01, preserve evidence and require actual recovery/end-to-end validation. [Overnight record](../updates/v2026.12.02.0648.1-OVERNIGHT_AUTOMATION_NONCOMPLIANCE.md).
