@@ -1,3 +1,5 @@
+> **v2026.12.01.PRIVACY.1 — 기획 / 배포 보류:** [개인정보·키·통신 보호 기준](PRIVACY_KEY_GOVERNANCE_v2026.12.01.PRIVACY.1.ko.md)을 향후 구현·정책·독립 QA에 적용. 운영 검증 완료 아님.
+
 # Woldeok Moneyverse — 전 저장소 보안 마스터 기획서
 
 > 버전: **v2026.09.21.324**

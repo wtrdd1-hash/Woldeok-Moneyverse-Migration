@@ -1,3 +1,5 @@
+> **v2026.12.01.PRIVACY.1 — 기획 / 배포 보류:** [개인정보·키·통신 보호 기준](PRIVACY_KEY_GOVERNANCE_v2026.12.01.PRIVACY.1.ko.md)을 향후 구현·정책·독립 QA에 적용. 운영 검증 완료 아님.
+
 ## v2026.11.24.0818 — Stitch Skills 공식 디자인 계약 시범 (배포 없음)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.

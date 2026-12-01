@@ -1,3 +1,5 @@
+> **v2026.12.01.PRIVACY.1 — 기획 / 배포 보류:** [개인정보·키·통신 보호 기준](PRIVACY_KEY_GOVERNANCE_v2026.12.01.PRIVACY.1.ko.md)을 향후 구현·정책·독립 QA에 적용. 운영 검증 완료 아님.
+
 # 보안 보증 마스터 기획서 (SECURITY ASSURANCE MASTER PLAN)
 
 [English](SECURITY_ASSURANCE_MASTER_PLAN.md) | **한국어** | [문서 색인](../INDEX.ko.md)
