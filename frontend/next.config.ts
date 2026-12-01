@@ -76,12 +76,6 @@ const config: NextConfig = {
     ...publicAdsEnv(),
   },
   reactStrictMode: true,
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   // The API is internal. Nothing here should ever construct a browser-facing
   // URL to it, so its address is read only in server code.
   poweredByHeader: false,
@@ -98,13 +92,6 @@ const config: NextConfig = {
   // Standalone puts the server and only the files it traced into .next, which
   // is what the container copies.
   output: 'standalone',
-  webpack: (config) => {
-    config.resolve.alias = {
-      ...config.resolve.alias,
-      '@': path.resolve(import.meta.dirname, 'src'),
-    };
-    return config;
-  },
   images: {
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 86400,

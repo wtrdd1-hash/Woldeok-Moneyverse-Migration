@@ -13,7 +13,7 @@ import { FieldLabelLinker } from '@/components/field-label-linker';
  */
 export function SiteShell({ children }: { readonly children: React.ReactNode }) {
   return (
-    <div className="mv-shell flex min-h-screen w-full mv-ambient-city-bg font-sans text-[var(--g1-text)] antialiased">
+    <div className="mv-shell flex min-h-screen w-full bg-[var(--g1-night)] font-sans text-[var(--g1-text)] antialiased">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-[var(--g1-gold)] focus:px-3 focus:py-2 focus:text-[var(--g1-gold-ink)]"
