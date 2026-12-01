@@ -1,3 +1,5 @@
+> **IV-20261202-0840-01 (OPEN) — 반복 자동화 시정:** 기존 및 신규 지시 미이행 총 6건 유지. 실제 로컬 두 모델 독립 검토, 격리 금융 SQL/백업 복원 및 게스트 HTTP 제한 재수정 연결 추가, 전체 무인 수용 미완료. [시정 기록](../updates/v2026.12.02.0840.1-REPEATED_AUTOMATION_CORRECTION.ko.md).
+
 ## v2026.11.24.0818 — Stitch Skills 공식 디자인 계약 시범 (배포 없음)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
