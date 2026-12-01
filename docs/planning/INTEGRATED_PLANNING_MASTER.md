@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Open overnight instruction noncompliance IV-20261202-0648-01:** December 2 morning check found repeated incomplete reviews, 0/8,834 fully reconciled segments and no downstream development transition. The owner explicitly requested this additional violation record. Retain earlier IV-20261201-2130-01, preserve evidence and require actual recovery/end-to-end validation. [Overnight record](../updates/v2026.12.02.0648.1-OVERNIGHT_AUTOMATION_NONCOMPLIANCE.md).
+
 > **Owner continuous automation v2026.12.01.2140.1:** Automatically iterate planning, backend, frontend, Test deployment, QA and remediation within already authorized Test-only scope, with exact evidence gates and no Production/main. New synthesis, source-task, retry, Test publisher and browser execution paths are installed but end-to-end acceptance and remaining evidence producers are still open under IV-20261201-2130-01. [Execution and open items](../updates/v2026.12.01.2140.1-CONTINUOUS_AUTOMATION_EXECUTION.md).
 
 > **Open instruction noncompliance IV-20261201-2130-01:** Full unattended planning-to-Test development setup is not complete. Per-segment multi-agent reconciliation and fixed backend dispatch are connected but need actual evidence; cross-document master acceptance, frontend handoff, Test publisher and final browser execution remain open. [Corrective register](../updates/v2026.12.01.2130.1-UNATTENDED_AUTOMATION_CORRECTION.md).
