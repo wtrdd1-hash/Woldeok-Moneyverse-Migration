@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Owner scope v2026.12.01.2101.1 — unified automatic development:** Planning is the first automated development stage, including independent Claude/Antigravity review, reciprocal challenges and rebuttals, research and EN/KO master reconciliation. Implementation follows revised master, backend Test verification, approved design, frontend, incremental Test and final independent QA. Normal cooldown or later-stage evidence wait is not a whole-pipeline failure. Legacy frontend-only dispatch is retired; current automation and real blockers are reported separately. Production/main prohibited. [Unified automatic development](../updates/v2026.12.01.2101.1-UNIFIED_AUTOMATIC_DEVELOPMENT.md).
+
 > **Latest owner sequencing v2026.12.01.1925.1:** Complete planning re-review, missing requirements, document reconciliation/cleanup and integrated master revision before backend implementation, fixes, rebuilds or Test runtime changes. Record observed backend failures now; defer remediation until the later backend phase. Read-only monitoring permitted. Production prohibited. [Deferred backend incident register](../updates/v2026.12.01.1925.1-DEFERRED_BACKEND_INCIDENTS.md).
 
 > **Final QA v2026.12.01.1920.1:** After frontend completion and actual Test publication, mandatory independent real-browser acceptance: all actual/design routes reconciled, five full-route passes, Claude/Gemini/third independent reviewer, browser engines/locales/roles, real API/security/finance and regression evidence. No Production. [Final QA criteria](../updates/v2026.12.01.1920.1-FINAL_MULTI_AGENT_BROWSER_QA.md).
