@@ -357,12 +357,8 @@
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | e68fad4447ae009d733f880d2b4ac40bf3bd3503 | e68fad4447ae009d733f880d2b4ac40bf3bd3503 | docs/updates/v2026.11.26.0902.2-github.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 8db981e9a583c09a3fda695f48f495c104c1f781 | 8db981e9a583c09a3fda695f48f495c104c1f781 | docs/updates/v2026.11.26.1055.1-capacity-cleanup-github.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | c0ae233ec1dba8c4ed9e33f9a5eebd0083b936e4 | c0ae233ec1dba8c4ed9e33f9a5eebd0083b936e4 | docs/updates/v2026.11.26.1055.1-capacity-cleanup-github.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 8db981e9a583c09a3fda695f48f495c104c1f781 | 8db981e9a583c09a3fda695f48f495c104c1f781 | docs/updates/v2026.11.26.1055.1-capacity-cleanup-internal.ko.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | c0ae233ec1dba8c4ed9e33f9a5eebd0083b936e4 | c0ae233ec1dba8c4ed9e33f9a5eebd0083b936e4 | docs/updates/v2026.11.26.1055.1-capacity-cleanup-internal.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | fd7e032dc7975ce19227a311796cd0b3e9cecb2b | fd7e032dc7975ce19227a311796cd0b3e9cecb2b | docs/updates/v2026.11.26.1100.1-cleanup-first-github.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 2b75736c8aaa62d454cc8879825d12e77a3e5c90 | 2b75736c8aaa62d454cc8879825d12e77a3e5c90 | docs/updates/v2026.11.26.1100.1-cleanup-first-github.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | fd7e032dc7975ce19227a311796cd0b3e9cecb2b | fd7e032dc7975ce19227a311796cd0b3e9cecb2b | docs/updates/v2026.11.26.1100.1-cleanup-first-internal.ko.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 2b75736c8aaa62d454cc8879825d12e77a3e5c90 | 2b75736c8aaa62d454cc8879825d12e77a3e5c90 | docs/updates/v2026.11.26.1100.1-cleanup-first-internal.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 560412e1719e0e4ec9a044688a1d153784f997ed | 560412e1719e0e4ec9a044688a1d153784f997ed | docs/updates/v2026.11.26.1152.1-claude-resume-github.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | e83cfe535cb4d4c0aec6d08f78b565f366ac6fdd | e83cfe535cb4d4c0aec6d08f78b565f366ac6fdd | docs/updates/v2026.11.26.1152.1-claude-resume-github.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | da74eb87b58124aa71e9aa95ee6aec81a0a68b71 | da74eb87b58124aa71e9aa95ee6aec81a0a68b71 | docs/updates/v2026.11.26.1401.1-morning-directive-reconciliation-github.ko.md |
@@ -371,8 +367,6 @@
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 216854945d63a8ec6dbc5bb49f0858ee841d9c4b | 216854945d63a8ec6dbc5bb49f0858ee841d9c4b | docs/updates/v2026.11.26.2256.1-gemini-recovery-github.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 3f2b6bce2df669b4e04fa60d518e3d33bd6e48f3 | 3f2b6bce2df669b4e04fa60d518e3d33bd6e48f3 | docs/updates/v2026.11.26.APPHOLD.1-github.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | f34a338c6286199d474114e6c90d6db3fb45bddc | f34a338c6286199d474114e6c90d6db3fb45bddc | docs/updates/v2026.11.26.APPHOLD.1-github.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 3f2b6bce2df669b4e04fa60d518e3d33bd6e48f3 | 3f2b6bce2df669b4e04fa60d518e3d33bd6e48f3 | docs/updates/v2026.11.26.APPHOLD.1-internal.ko.md |
-| 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | f34a338c6286199d474114e6c90d6db3fb45bddc | f34a338c6286199d474114e6c90d6db3fb45bddc | docs/updates/v2026.11.26.APPHOLD.1-internal.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | eff98efa623e7a58c1051ac5eb5b2c18e97b158a | eff98efa623e7a58c1051ac5eb5b2c18e97b158a | docs/updates/v2026.11.26.GAMEYEAR.1-server-game-year-github.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 82288000dfe88a3bbeaf7f271aed19bd70fb103c | 82288000dfe88a3bbeaf7f271aed19bd70fb103c | docs/updates/v2026.11.26.GAMEYEAR.1-server-game-year-github.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | 0550bdd0d97e8ca5980198243be987648e06c811 | 0550bdd0d97e8ca5980198243be987648e06c811 | docs/updates/v2026.11.26.TESTGATE.1-github.md |
@@ -664,3 +658,13 @@
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | REPLACED_BY_LATER_SOURCE | docs/updates/v2026.12.01.0013.1-CODEX_HANDOFF.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | REPLACED_BY_LATER_SOURCE | docs/updates/v2026.12.01.0020.1-GEMINI_RETURN-AUTHORITY.ko.md |
 | 3519 | 44c049c434901a88c0f7088b580c13b529fc885a | REPLACED_BY_LATER_SOURCE | docs/updates/v2026.12.01.0020.1-GEMINI_RETURN-AUTHORITY.md |
+
+## Privacy guard exclusions
+
+Six source paths excluded, original history preserved.
+- docs/updates/v2026.11.26.1055.1-capacity-cleanup-internal.ko.md
+- docs/updates/v2026.11.26.1055.1-capacity-cleanup-internal.md
+- docs/updates/v2026.11.26.1100.1-cleanup-first-internal.ko.md
+- docs/updates/v2026.11.26.1100.1-cleanup-first-internal.md
+- docs/updates/v2026.11.26.APPHOLD.1-internal.ko.md
+- docs/updates/v2026.11.26.APPHOLD.1-internal.md
