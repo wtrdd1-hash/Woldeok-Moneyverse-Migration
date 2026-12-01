@@ -1,0 +1,6 @@
+# Latest explicit owner correction v2026.11.30.1116.1
+The user explicitly corrected the mistaken v1110 Claude design assignment: Claude's designs were inadequate; Gemini/Antigravity is the sole design and illustration author. Claude must NOT author/re-design visual concepts or use its interrupted drafts as design authority. Claude is the frontend implementation owner, using independently reviewed Gemini designs, actual route contracts and integrated planning. GPT verifies design and function. Preserve previous Claude design drafts as unapproved historical evidence; never discard another worker's work. Preserve deferred stock task and every security/finance gate. Gemini session resumed with original eight art inputs, actual route inventory, planning, six existing sources. No rendered approval yet. Until reviewed design handoff, Claude may perform read-only implementation readiness checks and separately authorized functional work, not visual construction. No production or schedule changes, no quota bypass. EN/KO records, main recheck and dedicated branches. This supersedes v1110 and conflicting role statements, not product or release requirements.
+
+[한국어](GEMINI_DESIGN_CLAUDE_FRONTEND_v2026.11.30.1116.1.ko.md)
+
+Status: PLANNING. Supersedes incorrect PR #3502; no design acceptance or runtime evidence.

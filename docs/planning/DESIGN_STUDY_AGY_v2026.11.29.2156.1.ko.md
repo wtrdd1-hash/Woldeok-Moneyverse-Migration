@@ -1,0 +1,4 @@
+# Antigravity Gemini 실제 응답 및 참고 디자인 추가 — v2026.11.29.2156.1
+기존 Gemini CLI OAuth 지원 종료에 대응해 공식 Antigravity CLI 1.5.20을 검토 전용 계정에 설치했다. 공식 다운로드 SHA512 검증 통과, 사용자 직접 인증. 모델 목록 실제 반환 성공. 긴 설계 요청은 응답 없이 55초 제한 종료(exit 3), slash 비활성화와 plan 충돌 경고가 있었으나 OS 격리 유지. 동일 요청 반복하지 않고 별도 짧은 Gemini 3.8 Flash Low 검증에서 plan/sandbox 사용, exit 0, MV_GEMINI_READY 및 설계 제안 2종 실제 응답. 추가 유료 실행/계정 전환 없음. 무제한 사용 확인은 아님.
+실제 제안은 사이버펑크 암시장·중세 모험가 길드이며 원문을 보존한다. GPT 비평: 네온/길드/카드 반복과 신규 해킹/던전/채집 기능 제안은 사용자 및 기획 기준에 부적합. 그대로 채택 금지. 실제 지갑·거래소·직업·퀘스트의 행동 우선순위라는 원칙만 참고한다. 신규 독창적 시안을 위한 STUDY-ART-03은 기존 메모리 안전 기준 대기. 사용자 승인은 작업 진행이지 디자인 확정이나 운영 승격 아님.
+추가 공개 참고 자료: Sim Companies, Prosperous Universe, Planetoño(Tubik), MiAO World(Loonatiks), Yahoo Games(Clay 사례), Hyperhug(Uprising), Dragons Lake. 영문 정본에 URL 및 적용 방향, 확인 범위를 명시한다. 7개 참고 항목 중 일부는 기존 연구와 중복, 전체 시각검증 아님. 신규 시안 이미지 없음. 기존 C/D 미승인 갤러리는 PR3496. 다섯 스킬의 실제 적용 증거는 Claude 작업 후 검증한다.
