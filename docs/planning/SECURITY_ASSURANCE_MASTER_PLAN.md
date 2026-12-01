@@ -1,3 +1,5 @@
+> **v2026.12.01.PRIVACY.1 — PLANNING / RELEASE HOLD:** [Privacy, key and transport controls](PRIVACY_KEY_GOVERNANCE_v2026.12.01.PRIVACY.1.md) apply to future implementation, policies and independent QA. No runtime acceptance.
+
 # Security Assurance Master Plan
 
 > Version: **v2026.09.21.324**

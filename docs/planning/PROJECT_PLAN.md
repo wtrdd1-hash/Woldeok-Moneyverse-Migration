@@ -1,3 +1,5 @@
+> **v2026.12.01.PRIVACY.1 — PLANNING / RELEASE HOLD:** [Privacy, key and transport controls](PRIVACY_KEY_GOVERNANCE_v2026.12.01.PRIVACY.1.md) apply to future implementation, policies and independent QA. No runtime acceptance.
+
 ## v2026.11.24.0818 — local Stitch Skills pilot
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
