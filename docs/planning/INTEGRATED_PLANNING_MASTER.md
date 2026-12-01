@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Owner recovery order v2026.12.01.2115.1:** Production QA, Test QA and automatic blog publication remediation (QA-2108-01/02, BLOG-2108-01) are mandatory in the later backend repair phase alongside BE-1925-01..07, after revised master and before frontend implementation. Test-first evidence; preserve maintenance and blog access; no Production changes without separate approval. [Recovery order](../updates/v2026.12.01.2115.1-BACKEND_RECOVERY_ORDER.md).
+
 > **Runtime incident evidence v2026.12.01.2108.1:** Preserve QA-2108-01/02 and BLOG-2108-01 as unresolved runtime recovery requirements. Maintenance documents and current public blog reachability do not establish full QA or automatic publication. No backend repair before revised master; no Production change. [Incident record](../updates/v2026.12.01.2108.1-RUNTIME_INCIDENT_TRIAGE.md).
 
 > **Owner scope v2026.12.01.2101.1 — unified automatic development:** Planning is the first automated development stage, including independent Claude/Antigravity review, reciprocal challenges and rebuttals, research and EN/KO master reconciliation. Implementation follows revised master, backend Test verification, approved design, frontend, incremental Test and final independent QA. Normal cooldown or later-stage evidence wait is not a whole-pipeline failure. Legacy frontend-only dispatch is retired; current automation and real blockers are reported separately. Production/main prohibited. [Unified automatic development](../updates/v2026.12.01.2101.1-UNIFIED_AUTOMATIC_DEVELOPMENT.md).
