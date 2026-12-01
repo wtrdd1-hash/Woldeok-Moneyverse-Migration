@@ -70,7 +70,7 @@ export function PlayerHud({ compact = false }: { readonly compact?: boolean }) {
       </div>
       {!compact && (
         <span className="text-xs font-semibold text-[var(--g1-ink)] truncate max-w-[90px]">
-          {viewer?.username ?? '월덕유저'}
+          {viewer?.signedIn ? '월덕유저' : '게스트'}
         </span>
       )}
       <span className="flex items-center gap-1.5" aria-live="polite">
