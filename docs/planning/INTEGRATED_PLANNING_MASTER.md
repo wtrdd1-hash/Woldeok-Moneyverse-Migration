@@ -6,6 +6,8 @@ Google's source-only extraction skill is available project-locally and the Novem
 
 # Woldeok Moneyverse — Integrated Planning Master
 
+> **Latest owner sequencing v2026.12.01.1925.1:** Complete planning re-review, missing requirements, document reconciliation/cleanup and integrated master revision before backend implementation, fixes, rebuilds or Test runtime changes. Record observed backend failures now; defer remediation until the later backend phase. Read-only monitoring permitted. Production prohibited. [Deferred backend incident register](../updates/v2026.12.01.1925.1-DEFERRED_BACKEND_INCIDENTS.md).
+
 > **Final QA v2026.12.01.1920.1:** After frontend completion and actual Test publication, mandatory independent real-browser acceptance: all actual/design routes reconciled, five full-route passes, Claude/Gemini/third independent reviewer, browser engines/locales/roles, real API/security/finance and regression evidence. No Production. [Final QA criteria](../updates/v2026.12.01.1920.1-FINAL_MULTI_AGENT_BROWSER_QA.md).
 
 > **Owner scope v2026.12.01.1910.1:** All previously requested Test-only development phases, including design and frontend with actual Test Spring API, are preauthorized. Continue slowly across actual provider quota resets; preserve security, evidence, backend-first and scoped Test publication gates. No Production or main integration. [Continuity record](../updates/v2026.12.01.1910.1-OVERNIGHT_TEST_CONTINUITY.md).
