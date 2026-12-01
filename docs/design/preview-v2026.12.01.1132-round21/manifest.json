@@ -1,0 +1,2907 @@
+{
+  "version": "v2026.12.01.1132.1",
+  "round": 21,
+  "reviewed_at": "2026-12-01T11:26:03+09:00",
+  "status": "REWORK_REQUIRED",
+  "scope": "Offline synthetic design fixtures; not current production, approved design or implementation.",
+  "count": 362,
+  "surfaces": 181,
+  "captures": [
+    {
+      "source": "output/sources/home-guest.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e4f0603b2b4980bdbbdde23fe13d3b31ccaa8df2879f811d0969f58ab5211d4e",
+      "image": "desktop/home-guest.png"
+    },
+    {
+      "source": "output/sources/home-guest.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6909d0eced30a6b02bfbe7b8defb8f369f6ef980e8f3909eb1f04f7987b70996",
+      "image": "mobile/home-guest.png"
+    },
+    {
+      "source": "output/sources/home-member.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dc95c7b17092707f32d45ea41f30259e3983eb28183926f80dfaf3f713872401",
+      "image": "desktop/home-member.png"
+    },
+    {
+      "source": "output/sources/home-member.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7eb8e39f3be70d989ab3f2b4aa40a83474bc8db5fa04977726a834807155c680",
+      "image": "mobile/home-member.png"
+    },
+    {
+      "source": "output/sources/wallet.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cf6822f9407d0e31ddb9b3509711fce7ae7d2c79bdaf65624670c1d4064fe002",
+      "image": "desktop/wallet.png"
+    },
+    {
+      "source": "output/sources/wallet.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "25b6cf5a3f1619db3fed4b2305af0e65f3883712fc54aab4b2aeda140b9d4f2f",
+      "image": "mobile/wallet.png"
+    },
+    {
+      "source": "output/sources/bank.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ba0862a74322f39499b9829733a635fae11008e3c6c042fc90272d5ddc12eb5f",
+      "image": "desktop/bank.png"
+    },
+    {
+      "source": "output/sources/bank.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "99b602e9cc6d18bbc1e2be88b436968bad3a94e08b09fb484fbddcd437c8921c",
+      "image": "mobile/bank.png"
+    },
+    {
+      "source": "output/sources/stocks.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f32052be0f3b75c6d14a6e855c6b45c4bb48e7e62893920c0f2ae9bffe5567ab",
+      "image": "desktop/stocks.png"
+    },
+    {
+      "source": "output/sources/stocks.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "367d62eee07a4c5c5ae7d3217dacb8fe3075c274f8f5f5ccfb64dbe868c25291",
+      "image": "mobile/stocks.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--blog--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dd48cea6ec3972e8b05fa54f5509a4341081f84e9b0d4fd23af2b677c236cfc6",
+      "image": "desktop/-locale--blog--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--blog--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0213a70505f135e8d3485abf54e2c472c23bba962325b05ccd765e99da7a6e63",
+      "image": "mobile/-locale--blog--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--blog.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8e63e4904a30a7c6d07d932b64cceb5e0efde6d960240786a7c0048b2ea54068",
+      "image": "desktop/-locale--blog.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--blog.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c5356b214c324267ff52af4736453e10845ef48605f03fa5e700be1e9414379d",
+      "image": "mobile/-locale--blog.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--guide-glossary--term-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f7f9bf28fe1f97a960f1cb05e4bf18552d3558b97ba81d5c210a2b7be1ecc973",
+      "image": "desktop/-locale--guide-glossary--term-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--guide-glossary--term-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "bd3c8d726ecd871d4f344a7efde8311ccedca65dfe6b226779e5f6720dce5fec",
+      "image": "mobile/-locale--guide-glossary--term-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--guide-glossary.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a58ac6f2a4e9224d2d6bd78fb6c7034d52baeeb1e28e2e5d9a71b7116bc9ec09",
+      "image": "desktop/-locale--guide-glossary.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--guide-glossary.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "fad2fbb747ebe72b12ed6005cac8f6ac4cec0580a3c4a3c7b3ae7ade16a519a8",
+      "image": "mobile/-locale--guide-glossary.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--tools-compound-interest-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "41abfb7fbdfcc2fc385c413a10cdda9c4fc0e0a4fc03aaf5f92a4396ae23387c",
+      "image": "desktop/-locale--tools-compound-interest-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--tools-compound-interest-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f17fd03d4ccc18fcc24b51cb5163b47e26c07af6b44862c9f384ca6ea3a5d756",
+      "image": "mobile/-locale--tools-compound-interest-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--tools-compound-interest-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "7551ca767b21ab4e0cfce2671560e956b6ca45ad2c1cfc28099ac120e018760f",
+      "image": "desktop/-locale--tools-compound-interest-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/-locale--tools-compound-interest-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "17b153e2357ecb61073effd92e26ff5829517517805540c6266e63b1d9badb76",
+      "image": "mobile/-locale--tools-compound-interest-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/account-deletion.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "145eb1e7d2317341efe496bb9ecf657cef62f6bf064559780d73e1c9554d202b",
+      "image": "desktop/account-deletion.png"
+    },
+    {
+      "source": "output/sources/routes/account-deletion.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cfc5313c49de021cdc92a935b0b7e90114606cef6d36013114e641a88c7d4588",
+      "image": "mobile/account-deletion.png"
+    },
+    {
+      "source": "output/sources/routes/account-notifications.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "576be92bad19cb9c13188bf990440c420b8c34afc5190306b1e57fde38bc46b5",
+      "image": "desktop/account-notifications.png"
+    },
+    {
+      "source": "output/sources/routes/account-notifications.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "d1b9768c29b5ff0c708163d0d42cd3f6834306c7b334d6dc5e1705edfaba267d",
+      "image": "mobile/account-notifications.png"
+    },
+    {
+      "source": "output/sources/routes/account-privacy.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "00d1255663cb43bf89403b253686e77df8fe77af6b1baf55ded1135cbbc398ba",
+      "image": "desktop/account-privacy.png"
+    },
+    {
+      "source": "output/sources/routes/account-privacy.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a1c0e05c933adadc0e06c0f0c1a82d286e12b27d477d358f754ebc1914f0802b",
+      "image": "mobile/account-privacy.png"
+    },
+    {
+      "source": "output/sources/routes/account-security.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d7ce8b893f8bd52e1db927e5721534021bcfdaf76e105d57d5022eeba34129e3",
+      "image": "desktop/account-security.png"
+    },
+    {
+      "source": "output/sources/routes/account-security.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ccd2a15aeb7246495a0baef0962b3ffffea6d82d601e746da57a916002c08039",
+      "image": "mobile/account-security.png"
+    },
+    {
+      "source": "output/sources/routes/account.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4c02689f69f31464ca10b362b89cabb03adc3cd63f9fa578c94e38d49541d596",
+      "image": "desktop/account.png"
+    },
+    {
+      "source": "output/sources/routes/account.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a7586906f6bfb889bafaac8d40c655fd9c944df9ee4f92cd069e09726a0fb0bf",
+      "image": "mobile/account.png"
+    },
+    {
+      "source": "output/sources/routes/admin-analytics.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1f6b53be616073adaf40494026b1d5cb5fec27bae07b48e10fa359fe9d8e2bd3",
+      "image": "desktop/admin-analytics.png"
+    },
+    {
+      "source": "output/sources/routes/admin-analytics.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0f1152298b664fc1922e0ac37c7a01ad7185ccaed2fa266ca5fef362ad15b0f6",
+      "image": "mobile/admin-analytics.png"
+    },
+    {
+      "source": "output/sources/routes/admin-api-health.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e2fbe6bea30d2d9d771d8e94e65f59c4f852718e5b6495fdead7c5a498e1af69",
+      "image": "desktop/admin-api-health.png"
+    },
+    {
+      "source": "output/sources/routes/admin-api-health.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5d4acf68b196632d1f752844bb67ca95a28b6a39ef27787355301a0ec55a4ff6",
+      "image": "mobile/admin-api-health.png"
+    },
+    {
+      "source": "output/sources/routes/admin-bank.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "454f8470a2a2c8d124511743b1bd8537746f191537bc0a8c2813bdaec0bc07f0",
+      "image": "desktop/admin-bank.png"
+    },
+    {
+      "source": "output/sources/routes/admin-bank.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "44394637a15a488331ef16824f37fa20c69217d2c3359fa4a80d4c1de3deb7b3",
+      "image": "mobile/admin-bank.png"
+    },
+    {
+      "source": "output/sources/routes/admin-blog.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6fa41034d02c5602e9f9f29afcb25a6508e9e8273d75326fb80b5bc523010143",
+      "image": "desktop/admin-blog.png"
+    },
+    {
+      "source": "output/sources/routes/admin-blog.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f92f3749f9940a3e8832594ec7c32328b94b32188e03e471f8e06b2608dbea2b",
+      "image": "mobile/admin-blog.png"
+    },
+    {
+      "source": "output/sources/routes/admin-bonds.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0e90869c102f507fb1c78fa331141dd5c7a146dee3e38e170cabe37a1a784cbf",
+      "image": "desktop/admin-bonds.png"
+    },
+    {
+      "source": "output/sources/routes/admin-bonds.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b481818e8ce175ebe05ded90188540f3188f0202e6d5a1f20cf189a2a9645e1d",
+      "image": "mobile/admin-bonds.png"
+    },
+    {
+      "source": "output/sources/routes/admin-catalog.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dd62b7b3829132c1a0273266cc8e05d9fe6fff6644f80629b37e42dbdf19c8e3",
+      "image": "desktop/admin-catalog.png"
+    },
+    {
+      "source": "output/sources/routes/admin-catalog.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f2bc80b444498ce48dfe813933dce6dce6d14e1994803a68d11f42bbae0ceb6a",
+      "image": "mobile/admin-catalog.png"
+    },
+    {
+      "source": "output/sources/routes/admin-central-bank.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5ce79378947d4701aadbb054892ded33e2f4077e092168791d33c505a72e5518",
+      "image": "desktop/admin-central-bank.png"
+    },
+    {
+      "source": "output/sources/routes/admin-central-bank.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "d6a4cec75af5e1d9b335664e1f3e853eebf8a0b4005dbe7ee855265a196f4d2d",
+      "image": "mobile/admin-central-bank.png"
+    },
+    {
+      "source": "output/sources/routes/admin-content.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f55935d2a25e2360f2635d80624c54dcdbd5b7a9e9f6e4f5a11fa082d54294e5",
+      "image": "desktop/admin-content.png"
+    },
+    {
+      "source": "output/sources/routes/admin-content.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b577e48e2f2c7d73275773ffe8ec652ead4c095485a35268df47d9c53ad68f2b",
+      "image": "mobile/admin-content.png"
+    },
+    {
+      "source": "output/sources/routes/admin-controls.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dd9b264b7ffea1f55401702d65837742344b438f16bb349302191faf3ed989f8",
+      "image": "desktop/admin-controls.png"
+    },
+    {
+      "source": "output/sources/routes/admin-controls.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "d210bbfdcd733045c8e8d0464aab6edb3935d4532ca7228de95f9855e991eb4d",
+      "image": "mobile/admin-controls.png"
+    },
+    {
+      "source": "output/sources/routes/admin-discord.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "096418f0e61909d7abc7721d58550d4417eb2c380660546619cd2a9221972e70",
+      "image": "desktop/admin-discord.png"
+    },
+    {
+      "source": "output/sources/routes/admin-discord.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "79c20daec03f0e45f98812b599728c8268d1da91980659ad03ce0dc5d558d54e",
+      "image": "mobile/admin-discord.png"
+    },
+    {
+      "source": "output/sources/routes/admin-economy-scenario-lab.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8b9f17aa11a74d93b65c43fb7c6c8daa6dde41f49e4f6671335612cb5f7d8e34",
+      "image": "desktop/admin-economy-scenario-lab.png"
+    },
+    {
+      "source": "output/sources/routes/admin-economy-scenario-lab.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "be33c352cc084175b65aaaa4dc313adaf09577508cd2f097461482a847417882",
+      "image": "mobile/admin-economy-scenario-lab.png"
+    },
+    {
+      "source": "output/sources/routes/admin-economy.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6fb47e8f3188979efac7a190fd8680591ff118d92220e23423efa055fa73a4a6",
+      "image": "desktop/admin-economy.png"
+    },
+    {
+      "source": "output/sources/routes/admin-economy.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a290f87e322691a7df06dff6b3d6c44b1ab28b16556e26ad27251e96b078dff6",
+      "image": "mobile/admin-economy.png"
+    },
+    {
+      "source": "output/sources/routes/admin-enterprises.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b779f193a06357ed5c2ef326550be9f48d25ddddbbc808bc957e0e7ad6754ce4",
+      "image": "desktop/admin-enterprises.png"
+    },
+    {
+      "source": "output/sources/routes/admin-enterprises.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0feae66b9d302779f277a362e5822f319374833fce52088e49411603c5e1cfff",
+      "image": "mobile/admin-enterprises.png"
+    },
+    {
+      "source": "output/sources/routes/admin-fx.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8efc93f7c870ec768a8cc23ecca052e1b12a2c476942ca826f46bfad378e1195",
+      "image": "desktop/admin-fx.png"
+    },
+    {
+      "source": "output/sources/routes/admin-fx.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f7fcf2c16f8433843c11bd573ce06b09e17173051663d94b8b40e728a201cd43",
+      "image": "mobile/admin-fx.png"
+    },
+    {
+      "source": "output/sources/routes/admin-help.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0c0419325d70531a56b5f63a19ab569bbbe0f4af5a75f487ff1e4022f3105eea",
+      "image": "desktop/admin-help.png"
+    },
+    {
+      "source": "output/sources/routes/admin-help.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "31d5aa4433afb344b6a045af270afc64bf99cf4692eb64ad0cc0e3811b6e1993",
+      "image": "mobile/admin-help.png"
+    },
+    {
+      "source": "output/sources/routes/admin-kdic.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b39b9fb8a8780026b27dc83af9371572772b55f83c9c1ec2b127a32fef6dd352",
+      "image": "desktop/admin-kdic.png"
+    },
+    {
+      "source": "output/sources/routes/admin-kdic.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1315e4b8a7ce5dde56b06c1725c49ef59338c0d93671ee9960012dfc2d16e564",
+      "image": "mobile/admin-kdic.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-activity.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "beefabdbbf3f66374f23560311d29829245be1a4f063b94001c4a36b6ecb05c1",
+      "image": "desktop/admin-logs-activity.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-activity.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "77abfa0c055b92f70c815991b07d0f41ee93b13236aa1b6b8df49967d0e461aa",
+      "image": "mobile/admin-logs-activity.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-delivery.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c870e50fbce3f5c0e6f2aeb931c785b4266eee67a7931d3606d0c1bf6ca60966",
+      "image": "desktop/admin-logs-delivery.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-delivery.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ca83ae8b23008bd59b4c8fefde0a47a8f3f404465f932e073a557391c4ae755b",
+      "image": "mobile/admin-logs-delivery.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-errors.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "28ec484a22eb21d6f45c1046d89398ad085946e1bda4a7d0ea5e4e0780886e49",
+      "image": "desktop/admin-logs-errors.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-errors.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c013399b68c7cbd3aee38322abba9389c6f324cbccbe65fb9cc67dfb4ce1d969",
+      "image": "mobile/admin-logs-errors.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-integrity.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e607ad54b67c6da9900c63ca01650589c36b34616597026e5de7a7fdf2face6e",
+      "image": "desktop/admin-logs-integrity.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-integrity.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cb3bf6371aac5ffa51effe7f0db80832a78d755bfc946c05559379f652350a9e",
+      "image": "mobile/admin-logs-integrity.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-system.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dfc7b645e527fb9131bfa11b4274b0db65f4d615114318ce0bbce35d2ff7b819",
+      "image": "desktop/admin-logs-system.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs-system.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "20f4b5a42d1c03e406c0e9e9ca2736b2cf687d717a83203ad381bf521a1ddcf9",
+      "image": "mobile/admin-logs-system.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b1f6c037077d0a2fa89dd969a7a25e06f5646db67d0edf9995f0b6ce44aae87c",
+      "image": "desktop/admin-logs.png"
+    },
+    {
+      "source": "output/sources/routes/admin-logs.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "08b9df8b27a69dc04c49eb935d01f3bf718f9935397c4ee8800433c3f4a936c6",
+      "image": "mobile/admin-logs.png"
+    },
+    {
+      "source": "output/sources/routes/admin-market-ai-news.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ee7ca15aae1a2199581043368e6b7c603c620de6805a78ce7d650ca28d2bbea1",
+      "image": "desktop/admin-market-ai-news.png"
+    },
+    {
+      "source": "output/sources/routes/admin-market-ai-news.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "51e342422c0d2ee02850df9edcad5c8610cc77c13ee04cee5e63846cdec6362a",
+      "image": "mobile/admin-market-ai-news.png"
+    },
+    {
+      "source": "output/sources/routes/admin-market.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "36d3daa5e9c383271b79a0e2de5ca109d25d3a249794992e673e13734edd128d",
+      "image": "desktop/admin-market.png"
+    },
+    {
+      "source": "output/sources/routes/admin-market.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3595a8884c655c7b7c47d41859c9db3d07098caf0bd8566811cc45efcbf9b3d1",
+      "image": "mobile/admin-market.png"
+    },
+    {
+      "source": "output/sources/routes/admin-mint.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0aaad2f76819f1cf1a2c7f2f09a5bb90ee107696e5e8f4572941e5b3e52aa30f",
+      "image": "desktop/admin-mint.png"
+    },
+    {
+      "source": "output/sources/routes/admin-mint.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "77fb62963caf9bcc67abffdfa430d19cede293bb686f12a0c29341b42d66db70",
+      "image": "mobile/admin-mint.png"
+    },
+    {
+      "source": "output/sources/routes/admin-money-flow.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ca663cd6f31822020dd6a8698d619de2e5c3289a00073688edd37369ed40d979",
+      "image": "desktop/admin-money-flow.png"
+    },
+    {
+      "source": "output/sources/routes/admin-money-flow.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "e5b65228b3f71811d1b5f2f024c574858763572d027cc3a0b024c2db6cfcbbf9",
+      "image": "mobile/admin-money-flow.png"
+    },
+    {
+      "source": "output/sources/routes/admin-operations-storage.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dbee64570b605184c0ae27f1f42c41759eb0cb4dd3897b55006384aec0a1826b",
+      "image": "desktop/admin-operations-storage.png"
+    },
+    {
+      "source": "output/sources/routes/admin-operations-storage.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "8aaac7675569996f373a9bf1494a5f31fbe6a02497ddf786cf5bb65accd55068",
+      "image": "mobile/admin-operations-storage.png"
+    },
+    {
+      "source": "output/sources/routes/admin-pension.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5866d9867dd502ca04900e0d0f092c26b982143de318428c4be4576fc944c286",
+      "image": "desktop/admin-pension.png"
+    },
+    {
+      "source": "output/sources/routes/admin-pension.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1d1c3f8dc832b21130320efc5f6c854faca7a2c0dc879983bbac10b3db67440b",
+      "image": "mobile/admin-pension.png"
+    },
+    {
+      "source": "output/sources/routes/admin-safety.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8746edd7ba050ac52f1b688e4c977107ba91323e8f9fb2ee8a6ef1d3656994b6",
+      "image": "desktop/admin-safety.png"
+    },
+    {
+      "source": "output/sources/routes/admin-safety.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1101991abfa160746fe61f9003c16381b379f4ffdac02fff96e7ec6eef0a8b2c",
+      "image": "mobile/admin-safety.png"
+    },
+    {
+      "source": "output/sources/routes/admin-security.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e5016ed52a47393aeb8a40b6428ac5c328c1a8cc6ba46d598e99610690cb7b80",
+      "image": "desktop/admin-security.png"
+    },
+    {
+      "source": "output/sources/routes/admin-security.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3235a32e85b7fe354ccc664ac67057f22a0610b1076c67dbdc04bd04ee6d1ea9",
+      "image": "mobile/admin-security.png"
+    },
+    {
+      "source": "output/sources/routes/admin-seo-audit.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "257c2438a0c1b4856710ee257e264c12d78eb2ff2ca13fe36ce05f9124e85e4e",
+      "image": "desktop/admin-seo-audit.png"
+    },
+    {
+      "source": "output/sources/routes/admin-seo-audit.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0d4c2f1769fbee9e27b12d5f7ffa8b471f8f001eb3ef1ac3352215334591086d",
+      "image": "mobile/admin-seo-audit.png"
+    },
+    {
+      "source": "output/sources/routes/admin-seo.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "72874741b13a381fe3e7027853543fee198570f62d95a085501997d53bf30fd2",
+      "image": "desktop/admin-seo.png"
+    },
+    {
+      "source": "output/sources/routes/admin-seo.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f1a2e1c41a18cf3674d63485fe451f22c66476aae691aa8ea855fd396c4594d6",
+      "image": "mobile/admin-seo.png"
+    },
+    {
+      "source": "output/sources/routes/admin-shop.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "27502c73092a85fca6a3fa8522a87dddcfd35223ebaf440e49be427ad1213ae7",
+      "image": "desktop/admin-shop.png"
+    },
+    {
+      "source": "output/sources/routes/admin-shop.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "165bd7f4d82ce55e5d4537919bdf54092260959d7dbfc492d5dcb528b0e1111d",
+      "image": "mobile/admin-shop.png"
+    },
+    {
+      "source": "output/sources/routes/admin-support.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1000363a2f5a7662082fd238e01a055d8a3367e879687a8a1013b9375dda3d51",
+      "image": "desktop/admin-support.png"
+    },
+    {
+      "source": "output/sources/routes/admin-support.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "aaff7627f3b6b4050255ad96d30df0e5e3137dc853934c6306a0af1cc7a2e717",
+      "image": "mobile/admin-support.png"
+    },
+    {
+      "source": "output/sources/routes/admin-treasury-grants.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "887e69f6cd9888449e43fb269eb2cdae2a4df68b9a12c4b1e16ca48d4716361d",
+      "image": "desktop/admin-treasury-grants.png"
+    },
+    {
+      "source": "output/sources/routes/admin-treasury-grants.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "846802bde8bd687eb7233b29b5a0f7ee454cc253d1017ffc5ea2435a33a6591f",
+      "image": "mobile/admin-treasury-grants.png"
+    },
+    {
+      "source": "output/sources/routes/admin-treasury.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "eb7a4be490ca8daf6e7209bf1839bc9a6485aa819fa5c6cda21bca7e23b6c5ac",
+      "image": "desktop/admin-treasury.png"
+    },
+    {
+      "source": "output/sources/routes/admin-treasury.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b340d230b0f3fed77ff4ddae8f74759340ea6672601b192b019fa8d601fa8e7b",
+      "image": "mobile/admin-treasury.png"
+    },
+    {
+      "source": "output/sources/routes/admin-users--id-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "43e2297d4d7dcb7c3abab0f0df5466d28d3519f14d5304ad746f9c8893c529b9",
+      "image": "desktop/admin-users--id-.png"
+    },
+    {
+      "source": "output/sources/routes/admin-users--id-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5c40b33959f304768e9c94618e0e091e69d16c9b44d597bb123c4b3250394646",
+      "image": "mobile/admin-users--id-.png"
+    },
+    {
+      "source": "output/sources/routes/admin-users.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "fea757a08cf9c353f308b10d41f4420b2305ab50b27191725f292ec24fa6a215",
+      "image": "desktop/admin-users.png"
+    },
+    {
+      "source": "output/sources/routes/admin-users.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "06d8675cdad38fc1e5eaab4ee05d37aea795df76a0352190bd2f9cc1328551dc",
+      "image": "mobile/admin-users.png"
+    },
+    {
+      "source": "output/sources/routes/admin-work.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8e05578f568eb5ea8f66f93f2641bddffdf9d082b444e80721844c90cea4f342",
+      "image": "desktop/admin-work.png"
+    },
+    {
+      "source": "output/sources/routes/admin-work.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c9a7c5b9b855e071b595e06ef8e73a2a19b4b880c55503529d9f9d1cbfa3d190",
+      "image": "mobile/admin-work.png"
+    },
+    {
+      "source": "output/sources/routes/admin.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "48d973b0290bbbb7326c563038970df79efa904ca831a623ff7d44f80cf4854a",
+      "image": "desktop/admin.png"
+    },
+    {
+      "source": "output/sources/routes/admin.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a4b4228971a1d396ce2e4ef157430437f9568f8321cb846c65ed070cf0d9342e",
+      "image": "mobile/admin.png"
+    },
+    {
+      "source": "output/sources/routes/advisor.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2afb4070c6f3a1f9c12ccf50936dc42b4c731d210c2c12afe8d611ba0fff7031",
+      "image": "desktop/advisor.png"
+    },
+    {
+      "source": "output/sources/routes/advisor.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "043b95d5a4987b8026a6cb64d26fef43188d1b0f350d850eed7a132bcff22bc9",
+      "image": "mobile/advisor.png"
+    },
+    {
+      "source": "output/sources/routes/announcements--announcementId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e987043500e163a0de69b1dad7c4e7b63e1751263feca113bdcc683d6304dcc5",
+      "image": "desktop/announcements--announcementId-.png"
+    },
+    {
+      "source": "output/sources/routes/announcements--announcementId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "13b5d7bd37c8c2eeb9731ec7cb2fb6b5048af6bc3dc71c3dcebe84119d9c89a2",
+      "image": "mobile/announcements--announcementId-.png"
+    },
+    {
+      "source": "output/sources/routes/announcements.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f65be90dab18fa6ed20168d023a158ec311ac963a2479cad33d778310211cca1",
+      "image": "desktop/announcements.png"
+    },
+    {
+      "source": "output/sources/routes/announcements.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1cd57d95b6a99c389b791e8285f8ac143d53dc7b463e5e5654b823c28125a9ab",
+      "image": "mobile/announcements.png"
+    },
+    {
+      "source": "output/sources/routes/arcade.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dc3a67fb6db098b7f52515addbda5805ac2d8157d00a1eec0525decbbff45b4d",
+      "image": "desktop/arcade.png"
+    },
+    {
+      "source": "output/sources/routes/arcade.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ce57314ce8f429f6f3c2e8c44f2946cb69fbf0e2c910cad51e12e60183303747",
+      "image": "mobile/arcade.png"
+    },
+    {
+      "source": "output/sources/routes/bank-savings-pot.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d7f60228bdb38d498d0bde1804e9d8d27c3871745abf1b2cfd01f4f059850351",
+      "image": "desktop/bank-savings-pot.png"
+    },
+    {
+      "source": "output/sources/routes/bank-savings-pot.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5a6267a14b1c7a0df7da61f5a87952c8909e108f18bcf6a28c22c637282ca292",
+      "image": "mobile/bank-savings-pot.png"
+    },
+    {
+      "source": "output/sources/routes/blog--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dd48cea6ec3972e8b05fa54f5509a4341081f84e9b0d4fd23af2b677c236cfc6",
+      "image": "desktop/blog--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/blog--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "e79c638b226f227ec2fde7dbafe1c1339a535686bcea6ea6a089c281f37918e4",
+      "image": "mobile/blog--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/blog.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c7ff1a2bafd2727eb1725db90417f530bcd38c193da995694ca7b289ab4cc9ff",
+      "image": "desktop/blog.png"
+    },
+    {
+      "source": "output/sources/routes/blog.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1b257b012d365dc0abe50d901dbd42c33bd30e73aebdf630288cb51bc4ac8150",
+      "image": "mobile/blog.png"
+    },
+    {
+      "source": "output/sources/routes/board--postId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1939fcca879d1eac0e13a884f254d34a5933afa0a2c695d077d906c6849aff62",
+      "image": "desktop/board--postId-.png"
+    },
+    {
+      "source": "output/sources/routes/board--postId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f96432a8e0c2ee5ea28cd6b87a5b7acf7bccf9354671cf33e4a335c597c5c0ba",
+      "image": "mobile/board--postId-.png"
+    },
+    {
+      "source": "output/sources/routes/board.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ba845e9f7cd5182d437e898684d03cf84172803848c5d266b606830bbc17ff69",
+      "image": "desktop/board.png"
+    },
+    {
+      "source": "output/sources/routes/board.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "534339fd8653cab20088f742a4b2511bd7c62ec32453d273d1e8b2aa6036dabf",
+      "image": "mobile/board.png"
+    },
+    {
+      "source": "output/sources/routes/bonds.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1847b96e196f4f7652b8474f465a0cb2e952e01a4d49db454cffcc8b6f92e248",
+      "image": "desktop/bonds.png"
+    },
+    {
+      "source": "output/sources/routes/bonds.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f78efc4b49cde20fe690b002e466fe48d342283e0901ba64f91af4628e7b534e",
+      "image": "mobile/bonds.png"
+    },
+    {
+      "source": "output/sources/routes/businesses-ventures.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4ff46ebc8eef209a97d299c23a4bdcb66d16f3009bfbceac092a25871e2c58d1",
+      "image": "desktop/businesses-ventures.png"
+    },
+    {
+      "source": "output/sources/routes/businesses-ventures.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "107a5b749011cdaddcdbc74d55d95ac5fb181fa968322cc3edd0007d04a9390d",
+      "image": "mobile/businesses-ventures.png"
+    },
+    {
+      "source": "output/sources/routes/businesses.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8d90b50590027d8a0c80d2926361bd6ae56eefbcbd6d28ac5d44ccf5ccf95b6d",
+      "image": "desktop/businesses.png"
+    },
+    {
+      "source": "output/sources/routes/businesses.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3b10fbf4b75e0fce2f9f9ba689664bc6cf9927347f8aaba0bf96e38cf80b2b72",
+      "image": "mobile/businesses.png"
+    },
+    {
+      "source": "output/sources/routes/calculators.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "84214bcebf64d28b7fcf88242574a851b200ae0d78d8680f05b1298b1868f901",
+      "image": "desktop/calculators.png"
+    },
+    {
+      "source": "output/sources/routes/calculators.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "2ea6d8541d226480c10d1a5d9eb1200f709b0ba45eeb2d9b8bc2814e2d37d049",
+      "image": "mobile/calculators.png"
+    },
+    {
+      "source": "output/sources/routes/calendar.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "88b3aceace054572f013ea92a28c14dd69ab85e678dced25995b4b037f8da199",
+      "image": "desktop/calendar.png"
+    },
+    {
+      "source": "output/sources/routes/calendar.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a15a0e3883fa1991c43bf3f2156687de4821f2e05ba3ad21c9d0f2f589bd841d",
+      "image": "mobile/calendar.png"
+    },
+    {
+      "source": "output/sources/routes/casino.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "47721d88a004aaf54642d0f2736cf897d592278af1182de3e408a8716dc9be3d",
+      "image": "desktop/casino.png"
+    },
+    {
+      "source": "output/sources/routes/casino.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "103c98dbbe8bedcd11493837e08a8b81a8c6a4f28c37b1afe5989046a1e512a4",
+      "image": "mobile/casino.png"
+    },
+    {
+      "source": "output/sources/routes/central-bank.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "20a0d74f969cac4e48986d794fb20390d6cfd6d86728a9522e6e29d87fdb76a3",
+      "image": "desktop/central-bank.png"
+    },
+    {
+      "source": "output/sources/routes/central-bank.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "870670bd62e0ad232b18ea03ee8ddcfde1b6ba372c896f74a24adc76e2894598",
+      "image": "mobile/central-bank.png"
+    },
+    {
+      "source": "output/sources/routes/chat.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e20742a515613b5896539aaa52aeb3dd76020516acaf192cbb2cb2ac9ab59fa7",
+      "image": "desktop/chat.png"
+    },
+    {
+      "source": "output/sources/routes/chat.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "df05527c77146935f95ab5bbe63fb0fe25fc1d758891017be412c5bc562023d4",
+      "image": "mobile/chat.png"
+    },
+    {
+      "source": "output/sources/routes/clubs--clubId--members.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b95a48a6fd8e6c0451854d798654f9f51574f833b7dc52d01500c0e257995832",
+      "image": "desktop/clubs--clubId--members.png"
+    },
+    {
+      "source": "output/sources/routes/clubs--clubId--members.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "fdbf05f3903994fb43023d0b47189d9e238da1d8ae410c05338382c54ecb98ee",
+      "image": "mobile/clubs--clubId--members.png"
+    },
+    {
+      "source": "output/sources/routes/clubs--clubId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "006ef87608c60817079af0252a96b24abd48d5f86211210158c65f4b38e800c9",
+      "image": "desktop/clubs--clubId-.png"
+    },
+    {
+      "source": "output/sources/routes/clubs--clubId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "28ab3724546706851f5459719dd27a137cd278b5f7aed412476c3f46a48311db",
+      "image": "mobile/clubs--clubId-.png"
+    },
+    {
+      "source": "output/sources/routes/clubs-new.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8ae7f3300a6b315405b3df8f1e2079ec6b0b629952b5edf8115c5096a4d3a1ac",
+      "image": "desktop/clubs-new.png"
+    },
+    {
+      "source": "output/sources/routes/clubs-new.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "84b95dd75666f38f07fcc3c6fa7e1c590ebd800201332b6f000143fba171864c",
+      "image": "mobile/clubs-new.png"
+    },
+    {
+      "source": "output/sources/routes/clubs-warfare.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "df7338b539f1460903441e6058c98d6b248b098664086f59680797d49ffbfe4e",
+      "image": "desktop/clubs-warfare.png"
+    },
+    {
+      "source": "output/sources/routes/clubs-warfare.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "596bc204c7b08eb658e875186eb707adfa7a7e351b1e8245a4a7ecbc5c70bf9a",
+      "image": "mobile/clubs-warfare.png"
+    },
+    {
+      "source": "output/sources/routes/clubs.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e0710f3c5febc454b877a3c5fa3937208cb5f9e922a046419a76567bd7d3439a",
+      "image": "desktop/clubs.png"
+    },
+    {
+      "source": "output/sources/routes/clubs.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6d6609adf209ae320bd7788517311931324e171ba5a2f51b4afd35b5c68a9260",
+      "image": "mobile/clubs.png"
+    },
+    {
+      "source": "output/sources/routes/collections.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "de270fded5efd66ece382af9b64ed085a67be592b019841e6d48fcce8ceb4ed3",
+      "image": "desktop/collections.png"
+    },
+    {
+      "source": "output/sources/routes/collections.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3b314ec653377a0a730063af01c442c2744ebcc22a64a900586772970177c1e5",
+      "image": "mobile/collections.png"
+    },
+    {
+      "source": "output/sources/routes/dashboard.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "190e7b2056701ed0bc6794bc4ad9b20fa1100984f9970134f22b593c799f7456",
+      "image": "desktop/dashboard.png"
+    },
+    {
+      "source": "output/sources/routes/dashboard.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f36fdf96ed8596221a57fd9d3bde30c51de0513004e741d0661a55bfeab098c6",
+      "image": "mobile/dashboard.png"
+    },
+    {
+      "source": "output/sources/routes/data-deletion.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a5a1c0f498c562895dc1a053949707c6ad25deb257c84e1faa26b8e811b80879",
+      "image": "desktop/data-deletion.png"
+    },
+    {
+      "source": "output/sources/routes/data-deletion.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5bda4c115c0685842ef4e0fb90ebb13af65390bd7bf3a3dfec9d753e3bed1079",
+      "image": "mobile/data-deletion.png"
+    },
+    {
+      "source": "output/sources/routes/design-preview.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a68996fbcc2ed8470ba7907ad27814655676807143dfe1564e967dbafd962046",
+      "image": "desktop/design-preview.png"
+    },
+    {
+      "source": "output/sources/routes/design-preview.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "80dfb4944434bb6253403bff772d211b40c9b2cbd2b7fe7522b9258511fcd823",
+      "image": "mobile/design-preview.png"
+    },
+    {
+      "source": "output/sources/routes/developer.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "80b016076419b138a8f951673f59d864fd2bf5920d07fb7f80eddbb8aaacd672",
+      "image": "desktop/developer.png"
+    },
+    {
+      "source": "output/sources/routes/developer.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7e07ad201dee480a6a58b148df4b5fa87553c05bf5b8ce8e121e881040cb8a29",
+      "image": "mobile/developer.png"
+    },
+    {
+      "source": "output/sources/routes/enterprises.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5438742d1447ec82bcdeb8bf0278a780423dff0e529ecabe0c19a9ceb6e4350c",
+      "image": "desktop/enterprises.png"
+    },
+    {
+      "source": "output/sources/routes/enterprises.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7e07a296a20bba2aedc8711439f87d9c45b865a04a800bb6974ae03bb2a59fab",
+      "image": "mobile/enterprises.png"
+    },
+    {
+      "source": "output/sources/routes/features.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "067d6da4cebb54a7bb96d5ae04aa857f9b7cc0586ec36e1655f7aba5a531259f",
+      "image": "desktop/features.png"
+    },
+    {
+      "source": "output/sources/routes/features.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "82eacf223788b9e19b59410625637c977fc5f3f6d7a0ff6c4adfc53c9842a420",
+      "image": "mobile/features.png"
+    },
+    {
+      "source": "output/sources/routes/forgot-password.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f5f6d50dc5f0fe83dd8dd95d81d016e86e9aa822981d2d2558021b2e11949e8a",
+      "image": "desktop/forgot-password.png"
+    },
+    {
+      "source": "output/sources/routes/forgot-password.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "aab9bf2fcb1d7fd872e0453c95172439e38ca8f672a472fc2854a980eb8652cd",
+      "image": "mobile/forgot-password.png"
+    },
+    {
+      "source": "output/sources/routes/fx.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5511111fbba48051fd31a442503ec533cc88e46618f9be19868d069d96b6af98",
+      "image": "desktop/fx.png"
+    },
+    {
+      "source": "output/sources/routes/fx.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "517afa877dccec6e93abcfd5cb3a9bf5a7b35dac6f2d4930e5f8e44bde7ff56f",
+      "image": "mobile/fx.png"
+    },
+    {
+      "source": "output/sources/routes/gallery--photoId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4ccc4d866be13f5aabf7aae4aa1b3ec99bd7ec19e074764cd7e3a462ceb21ab1",
+      "image": "desktop/gallery--photoId-.png"
+    },
+    {
+      "source": "output/sources/routes/gallery--photoId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7dc965ee192eeeb880da775d5655c2f27b412ade2f9e052bedbe7b6d873ae3bc",
+      "image": "mobile/gallery--photoId-.png"
+    },
+    {
+      "source": "output/sources/routes/gallery-submit.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1490e41243b962264eb455d802a390e70ae0f5ab69004ff243b1c89525167bd3",
+      "image": "desktop/gallery-submit.png"
+    },
+    {
+      "source": "output/sources/routes/gallery-submit.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "44fabbf8225d440fd14e70461e60e1c4288cf633dc2afad2fda3c9089c545d99",
+      "image": "mobile/gallery-submit.png"
+    },
+    {
+      "source": "output/sources/routes/gallery.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "40ed5ba82761aa6686399ec2f8298e3ce69e5ffda7803ed2df010939fe6caa52",
+      "image": "desktop/gallery.png"
+    },
+    {
+      "source": "output/sources/routes/gallery.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1a689aff7d8c08cf552baa915eb920ab5cc83d11d0d799a6f617bd6b7d609ff8",
+      "image": "mobile/gallery.png"
+    },
+    {
+      "source": "output/sources/routes/guide-career-mastery.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "311f12f0560401df2b3e2535fd6692dd339cab81acd31412195c30b2186107d8",
+      "image": "desktop/guide-career-mastery.png"
+    },
+    {
+      "source": "output/sources/routes/guide-career-mastery.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7202733894ae65ad6523fbd5bef78c32d2ac195d57557b0d398a1978f31fab13",
+      "image": "mobile/guide-career-mastery.png"
+    },
+    {
+      "source": "output/sources/routes/guide-dopamine-system.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1dd9a34e3eb15c0787fae9e4cdc8628fb0a9c1fa18bed2c41f76de309230ae2a",
+      "image": "desktop/guide-dopamine-system.png"
+    },
+    {
+      "source": "output/sources/routes/guide-dopamine-system.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5e23b126b7e4392d52dd65978e9cd46dbf12e3514721038609d7176224459ec6",
+      "image": "mobile/guide-dopamine-system.png"
+    },
+    {
+      "source": "output/sources/routes/guide-glossary--term-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f7f9bf28fe1f97a960f1cb05e4bf18552d3558b97ba81d5c210a2b7be1ecc973",
+      "image": "desktop/guide-glossary--term-.png"
+    },
+    {
+      "source": "output/sources/routes/guide-glossary--term-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "bd3c8d726ecd871d4f344a7efde8311ccedca65dfe6b226779e5f6720dce5fec",
+      "image": "mobile/guide-glossary--term-.png"
+    },
+    {
+      "source": "output/sources/routes/guide-glossary.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "62f02a172f82f3f23a221d3e9fc757a9cdaf8693ee9542fe1605c33391b9305b",
+      "image": "desktop/guide-glossary.png"
+    },
+    {
+      "source": "output/sources/routes/guide-glossary.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "afe7df2173fc5ab1d21348ad0fdffaf7ace2acfb18d93dc52b8338f1f79f7ac7",
+      "image": "mobile/guide-glossary.png"
+    },
+    {
+      "source": "output/sources/routes/guide-stock-trading.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cb360689e58cfd306537b703ac11201ebfa581d1098e6c5a3780bd1941f9cf80",
+      "image": "desktop/guide-stock-trading.png"
+    },
+    {
+      "source": "output/sources/routes/guide-stock-trading.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b177471ff4b3640ea40ee0d9b03bfd175bc81dc02301c62b5e07e7f432c59019",
+      "image": "mobile/guide-stock-trading.png"
+    },
+    {
+      "source": "output/sources/routes/guide-virtual-banking.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "538662bbcdefa27324a6cab5fe8db9f7ff5a68691bb12f06459d1596aacc4a14",
+      "image": "desktop/guide-virtual-banking.png"
+    },
+    {
+      "source": "output/sources/routes/guide-virtual-banking.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "74da0cdb6fdbcde0043ffaae654249455e2477e9debc5d0f12a8a225f5f48bcf",
+      "image": "mobile/guide-virtual-banking.png"
+    },
+    {
+      "source": "output/sources/routes/guide.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "15df0e754b3e39ac78b973c32909eed25cd8aaf7da4cfa065f7bc893a27469f6",
+      "image": "desktop/guide.png"
+    },
+    {
+      "source": "output/sources/routes/guide.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5355e75645b1e089f198288c31c5d3c92b3c579ce824f3518c5823c63540ff80",
+      "image": "mobile/guide.png"
+    },
+    {
+      "source": "output/sources/routes/help--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "03289898851d5d46aab8c21a26d03bc69e1bb98f861ec04245ff3d3dcfcb4dfe",
+      "image": "desktop/help--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/help--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6bc376dae0746662607c04016864e5fb19e7e93e537a0fdd2a1784101119878a",
+      "image": "mobile/help--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/help.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0b270057f7153aabfd674d7c9ed2890e53387d65ff1b4cacc181081a73277a13",
+      "image": "desktop/help.png"
+    },
+    {
+      "source": "output/sources/routes/help.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6e560f03b16718a73fda383dd14429f5c5481c2794502763329538ded1e3a1d5",
+      "image": "mobile/help.png"
+    },
+    {
+      "source": "output/sources/routes/inventory.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "025114cee6e87c3d53e04d80991c3f634b26043557d9045ac54865aa4335fcae",
+      "image": "desktop/inventory.png"
+    },
+    {
+      "source": "output/sources/routes/inventory.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6404766d06a50ec82313014f30fd390ac6678ca21a8b08ec731e7e9aa20220b3",
+      "image": "mobile/inventory.png"
+    },
+    {
+      "source": "output/sources/routes/invite--code-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "caaaed00c142050d49087cbf62115622e537d1b753b5b910cb21e57c06a89e9c",
+      "image": "desktop/invite--code-.png"
+    },
+    {
+      "source": "output/sources/routes/invite--code-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "21b67c109ca78571b04c6d7e5bab3a6046c776199166230db1bcffc7460ecf12",
+      "image": "mobile/invite--code-.png"
+    },
+    {
+      "source": "output/sources/routes/kdic.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0b22b1858b28ea895753260d0e5c04df4417d74b8151933900239f5d6141b279",
+      "image": "desktop/kdic.png"
+    },
+    {
+      "source": "output/sources/routes/kdic.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "48de588f692bf491ed7b21605f436c646c6f975297343f4e575a83a9f487b04c",
+      "image": "mobile/kdic.png"
+    },
+    {
+      "source": "output/sources/routes/lobby.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d9e4d740bd874737b143f0e19aae7d86bdc6c6545b1871aa4f52f356af418fb0",
+      "image": "desktop/lobby.png"
+    },
+    {
+      "source": "output/sources/routes/lobby.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a9f5c1facec4d91ec175dca4e51e3e430cb1f1cfd9218c47e0b35a22713baea7",
+      "image": "mobile/lobby.png"
+    },
+    {
+      "source": "output/sources/routes/login-providers.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4da9e961d021ed5d8fa36065358e07d5ea69489e6dd2093978f8457920e22afd",
+      "image": "desktop/login-providers.png"
+    },
+    {
+      "source": "output/sources/routes/login-providers.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9121c0ca8b9b69203d34337fa6f52da33795982de61c65463fd5d3b806dee603",
+      "image": "mobile/login-providers.png"
+    },
+    {
+      "source": "output/sources/routes/login.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "79777ab56fff88eadba782d9e69b18a0c675454dbe89b99820e5a961a7c736cb",
+      "image": "desktop/login.png"
+    },
+    {
+      "source": "output/sources/routes/login.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "44c45416b7f3de19ecbf39002d2b770ae90fb25fc02af4dd93d04c5c4b25b7b1",
+      "image": "mobile/login.png"
+    },
+    {
+      "source": "output/sources/routes/marketplace-auction.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8aaab305777c4ef55119c5d02379eabae75cf1b6b6b0459f6a02096c3f8c835d",
+      "image": "desktop/marketplace-auction.png"
+    },
+    {
+      "source": "output/sources/routes/marketplace-auction.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "be890b638b6bb2cfbd958f790c81ff43bc024d1bde63b43820aa8a19d3a1d263",
+      "image": "mobile/marketplace-auction.png"
+    },
+    {
+      "source": "output/sources/routes/marketplace.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1edac6e0d85cf66a6c4879b92a30853c7cbca97e13b27081bddd25ebd6f3eed2",
+      "image": "desktop/marketplace.png"
+    },
+    {
+      "source": "output/sources/routes/marketplace.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1d2659f0fbba17f1a6e7e815b618b9e0c25544ce4ed48b529bfbebe26328d33f",
+      "image": "mobile/marketplace.png"
+    },
+    {
+      "source": "output/sources/routes/mint.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "210a68a74544c733cd3992d81ed902f1900de7477923fb3ae9a1a28dffc41883",
+      "image": "desktop/mint.png"
+    },
+    {
+      "source": "output/sources/routes/mint.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0e14dc1f492fce64563bf9019a8996c761365cf6efa2604ccd67e9f14fecb92c",
+      "image": "mobile/mint.png"
+    },
+    {
+      "source": "output/sources/routes/newspaper.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a37fec09b584b23a764d9572c4f7b660ced9d043b90c2fe91ac0c031cf20fc1b",
+      "image": "desktop/newspaper.png"
+    },
+    {
+      "source": "output/sources/routes/newspaper.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "bfbc740ef80c65125f2efe9828ff0b1e3b96233f950c32892caf56d063fd764d",
+      "image": "mobile/newspaper.png"
+    },
+    {
+      "source": "output/sources/routes/pension.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6d8a0e1e807fe8874b6e638720394fd51566569991e5b337339c44c28d696f00",
+      "image": "desktop/pension.png"
+    },
+    {
+      "source": "output/sources/routes/pension.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "06cd68e09b116ab627267a2f20b3f634419693e7862f16ee1d7184519e0e2c30",
+      "image": "mobile/pension.png"
+    },
+    {
+      "source": "output/sources/routes/prediction.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d0aed084d1ba1019d94e4db6519b03ea03a32335a7a1a6cf8a54fc0417bdf8e1",
+      "image": "desktop/prediction.png"
+    },
+    {
+      "source": "output/sources/routes/prediction.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "04336c8c5cd3dbd99fd4da2b575f1cef0348e174b9596050f92b3fc22cae9c9f",
+      "image": "mobile/prediction.png"
+    },
+    {
+      "source": "output/sources/routes/privacy.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "253ea29783d4d5df4f6524edc8815767130830ef9ceaa7ab0704ab959d3d1c83",
+      "image": "desktop/privacy.png"
+    },
+    {
+      "source": "output/sources/routes/privacy.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5f1097fe646a328be5b101d8263ae2b1c65021a07110807323efda376f1e6322",
+      "image": "mobile/privacy.png"
+    },
+    {
+      "source": "output/sources/routes/profile--userId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dd6c3142ba68101a71ad9ecdff497e4b2715955b14badbb7ac43495aa8a7ce87",
+      "image": "desktop/profile--userId-.png"
+    },
+    {
+      "source": "output/sources/routes/profile--userId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "436b72f7433a64cc4d9a97aedb868429bbd7c443d6b1eac8558a5ff0cf668e99",
+      "image": "mobile/profile--userId-.png"
+    },
+    {
+      "source": "output/sources/routes/profile-settings.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9882cb51a5a88aa16392ccb55b8ee21c357a5114d8e313525f3f04a7d1da16b4",
+      "image": "desktop/profile-settings.png"
+    },
+    {
+      "source": "output/sources/routes/profile-settings.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ba67499d9cf66c1579acd174f9b234d1bf174c4dcf57fc68356460dc18374a40",
+      "image": "mobile/profile-settings.png"
+    },
+    {
+      "source": "output/sources/routes/profile.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f6250401f652c63e73f04a2d33e88d8077cc02e514fa7ce3a6add02e0f6a2869",
+      "image": "desktop/profile.png"
+    },
+    {
+      "source": "output/sources/routes/profile.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3d6a05ba7e56945f605a5662abd5483aa642fa129a55a199b6045e288cc9b8f7",
+      "image": "mobile/profile.png"
+    },
+    {
+      "source": "output/sources/routes/progression-prestige.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d551c685aa0ed38213bc6b6d13a6bbe6b9d940a34d2d029456e14cf9e3032c33",
+      "image": "desktop/progression-prestige.png"
+    },
+    {
+      "source": "output/sources/routes/progression-prestige.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f8cb5070403bb4b62bce1a0a604ba55c67cec5639f129a105932d0c129a4a861",
+      "image": "mobile/progression-prestige.png"
+    },
+    {
+      "source": "output/sources/routes/progression.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "21669d9cb4b55079fb554af011db38e4c37e1c6c1dc9b4700e68d2a447122208",
+      "image": "desktop/progression.png"
+    },
+    {
+      "source": "output/sources/routes/progression.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ebf1cdc91fb818dd8bd8bf3f48d6b6b27620d3d57fc893a6c44c1c92cb12fbfc",
+      "image": "mobile/progression.png"
+    },
+    {
+      "source": "output/sources/routes/quests.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e0d462df065e7bb836bf0e6d8ba92403f65bc4774f9eb703d2cb6a9eb7bfe074",
+      "image": "desktop/quests.png"
+    },
+    {
+      "source": "output/sources/routes/quests.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "24d801ce22abab419bd0267cd2353889b1e6a5aa61a849572e31f2e882b569eb",
+      "image": "mobile/quests.png"
+    },
+    {
+      "source": "output/sources/routes/register.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "928d60554aca508a343b7a6d89016b0abc420274347ca339545ef2118dad6acb",
+      "image": "desktop/register.png"
+    },
+    {
+      "source": "output/sources/routes/register.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "bcc3963f371a56d20ebe365b6b70da7d360d976d59fd57f6d5324320c7d9f061",
+      "image": "mobile/register.png"
+    },
+    {
+      "source": "output/sources/routes/reset-password.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "082603897505e548bbf4b4299d905629e4885dfa937b88df4a283974d94b2f52",
+      "image": "desktop/reset-password.png"
+    },
+    {
+      "source": "output/sources/routes/reset-password.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cadf4f548e9507d7eef0946e026730e93938c0868f5edb0c1142bdc4faf2b20b",
+      "image": "mobile/reset-password.png"
+    },
+    {
+      "source": "output/sources/routes/roadmap.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "abadc8a56a3733a15fdd0338d96d783e1eb938cb6d0e4ee9510f6aecfb9436ee",
+      "image": "desktop/roadmap.png"
+    },
+    {
+      "source": "output/sources/routes/roadmap.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1359d83d689164a5f32a23061943175b44b6314acf32f083cf633ddd5ea0c9f9",
+      "image": "mobile/roadmap.png"
+    },
+    {
+      "source": "output/sources/routes/safety-takedown.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c79b001dd3b6695167552c15ce8385d56ee45ec8de9331a57799720495fb1cc6",
+      "image": "desktop/safety-takedown.png"
+    },
+    {
+      "source": "output/sources/routes/safety-takedown.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "116cd73b3ec8018e5acbed82d7ac3b1621ac550c72891eed4f807702edebd85e",
+      "image": "mobile/safety-takedown.png"
+    },
+    {
+      "source": "output/sources/routes/safety.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c00d70e8d857ada7eb2199d285abc7573c73e7038985712dd0da1380ae0a9650",
+      "image": "desktop/safety.png"
+    },
+    {
+      "source": "output/sources/routes/safety.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "117148a09f7394ab64e35f5c50610a4251e4a7b407b71ef7c88e453b96fbedbe",
+      "image": "mobile/safety.png"
+    },
+    {
+      "source": "output/sources/routes/search.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "7ef661ed0272c62000ebb72ced5deed8bc550a93669adb5abaa5fe89c268f0c8",
+      "image": "desktop/search.png"
+    },
+    {
+      "source": "output/sources/routes/search.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9f1fbe58a5271aef40203a8366590a6ee925f5dac5ed568df454290dca4f1525",
+      "image": "mobile/search.png"
+    },
+    {
+      "source": "output/sources/routes/seasons.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b164b2bfa1da3f6790a011c412036f63219f4f63c83ff451f99011d1c58126e0",
+      "image": "desktop/seasons.png"
+    },
+    {
+      "source": "output/sources/routes/seasons.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ad081fb486816cc95fa23b16e69d97e92ff7cd346f4143f525920b500acecc6e",
+      "image": "mobile/seasons.png"
+    },
+    {
+      "source": "output/sources/routes/shop-catalog.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5013788eadc72a54eb926e2080e822b8fae1fd652f1d00e61e1a1951a2f5727a",
+      "image": "desktop/shop-catalog.png"
+    },
+    {
+      "source": "output/sources/routes/shop-catalog.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "351674ed7399d8e8aace9eb447f8cb9981be35c227ffe501463d6312ee74941a",
+      "image": "mobile/shop-catalog.png"
+    },
+    {
+      "source": "output/sources/routes/shop.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b4976c19a9c418de493ef9ce7a0d16756d1e8126ea58e86d54b85e1ac011333c",
+      "image": "desktop/shop.png"
+    },
+    {
+      "source": "output/sources/routes/shop.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "71d25528fa0b32a8af20888be78456d3a647a7b91ed0b92071f5fdf2fccbfc4c",
+      "image": "mobile/shop.png"
+    },
+    {
+      "source": "output/sources/routes/spaces-real-estate.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "eed78e94245989a424eec2983688d09d749f138ff815eef941e53ee363bd6829",
+      "image": "desktop/spaces-real-estate.png"
+    },
+    {
+      "source": "output/sources/routes/spaces-real-estate.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "151c5e2b2e7a16868e8ae6aeea0249ce2b18332aae97976e41d622f1f867edd1",
+      "image": "mobile/spaces-real-estate.png"
+    },
+    {
+      "source": "output/sources/routes/spaces.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "43be6d3341a07452adf6ae37d45b766f5ae4f1c167143138ff0cab35aa8c0160",
+      "image": "desktop/spaces.png"
+    },
+    {
+      "source": "output/sources/routes/spaces.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "35337609333db5af99a96cec2748e4fd2e52dc6bd814de7d8054ff7a4f7fe8bb",
+      "image": "mobile/spaces.png"
+    },
+    {
+      "source": "output/sources/routes/status.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9d825b8d90c3e427cffe26a0a1ce46afc5b7c4ec675c5bb8bd34f80548b21503",
+      "image": "desktop/status.png"
+    },
+    {
+      "source": "output/sources/routes/status.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "56e8f7fb91935630d8222bfca76cee4318b6e17a3a650b3cf4a1141a47f82e60",
+      "image": "mobile/status.png"
+    },
+    {
+      "source": "output/sources/routes/stocks--symbol-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "97bcc4f6c5ca6b0304779ad36395049f754dd5e4a1715548550507f6225da8d8",
+      "image": "desktop/stocks--symbol-.png"
+    },
+    {
+      "source": "output/sources/routes/stocks--symbol-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "8de26f204a030deab1f7447c0a05b63d693bfb6e54389570e0fc0ccd5153e568",
+      "image": "mobile/stocks--symbol-.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-alerts.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "686efa987ee6f3e6dc1fae7e6d54d7dbdd354962ea8f0c2f38aac112dcc8ef62",
+      "image": "desktop/stocks-alerts.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-alerts.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5ff5c49ecf38bdedcd827eef1744b012cc5aff484c0515064258ee2839bf118c",
+      "image": "mobile/stocks-alerts.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-community.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "bb417643b87e4176b830dbb2ab1163627864c943fe5f6c2d092b768d740febf8",
+      "image": "desktop/stocks-community.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-community.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1556bee3c579f15960b954ce7079ff4ba143fd0db483261e987ed14abe5af70f",
+      "image": "mobile/stocks-community.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-compare.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c089eb685812743a11dac8c371df0764b65f44fed88dccd56c36092d9900d116",
+      "image": "desktop/stocks-compare.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-compare.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "2e72359a3371e3bdcc0fb5e0259a7d3b70161fdf76d1e8cdacdad65593f9eacb",
+      "image": "mobile/stocks-compare.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-derivatives.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9c5766610fcaa4f55ae47b5c0c9ded6274d1bd3284e35c93a024497b94cec275",
+      "image": "desktop/stocks-derivatives.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-derivatives.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "47857d4babea47b7c1ab53a41e0c1aa957704ba91b07c29e65e2bc89fa3d9f3a",
+      "image": "mobile/stocks-derivatives.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-history.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d9efabe4dc128e547afd607cc66dd3a72e69b91c23c31ad4d663b31ace7a2335",
+      "image": "desktop/stocks-history.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-history.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "02717d430ee1c4083918d6efedc79908b6dff21a52ae8a67127142d44ab3c805",
+      "image": "mobile/stocks-history.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-league.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4ea7a9ed7234f02355225177748661557dc5786765f2ba2e99fad43dd2c697ec",
+      "image": "desktop/stocks-league.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-league.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "513b1054801da9a4f6d4fa269b1c95ff88962942e5215249d22704e43d557c27",
+      "image": "mobile/stocks-league.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-portfolio.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "34161f802c594dfc467cf0edce641888ef8dd26752982465ef2ecdb9b297c5c4",
+      "image": "desktop/stocks-portfolio.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-portfolio.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "60b6652ed09c4c088bd331d04708fc24f1e9d44ebfe2a5335b30869aa0cf884b",
+      "image": "mobile/stocks-portfolio.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-watchlist.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b83873ae1fb6d4dd848d39fab3f538e2511b94e659a55cc6621b82894ff18da3",
+      "image": "desktop/stocks-watchlist.png"
+    },
+    {
+      "source": "output/sources/routes/stocks-watchlist.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cec29523dedc5f5cf274801a605305f79605f9c047512a267c8533beeef12dba",
+      "image": "mobile/stocks-watchlist.png"
+    },
+    {
+      "source": "output/sources/routes/support.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "90ce386b186918206569be88ebd8260ca441958b493c938c91bf04ef54395d36",
+      "image": "desktop/support.png"
+    },
+    {
+      "source": "output/sources/routes/support.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "139a0ce39d4d53e8496a856ca2058b0dc21daa21d4c0c190344cb03e338f0f2a",
+      "image": "mobile/support.png"
+    },
+    {
+      "source": "output/sources/routes/terms.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8264a82f558e827c7ea01f5247ee9689d756dee4da69a514f2abe5d9a78b52b2",
+      "image": "desktop/terms.png"
+    },
+    {
+      "source": "output/sources/routes/terms.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "da52724f90e767dc8707306fddf479a287de76efc1672d146a041dfc3af431ba",
+      "image": "mobile/terms.png"
+    },
+    {
+      "source": "output/sources/routes/tools-capital-gains-tax-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ac4888942377fe77b299b013e2fb85f46c3e032824de736d113fa7cf114b3ecf",
+      "image": "desktop/tools-capital-gains-tax-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-capital-gains-tax-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cdb506525e724c002859786efa9a76a6ab671e05930112fc00c6653bd435e119",
+      "image": "mobile/tools-capital-gains-tax-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-capital-gains-tax-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a02e54014a735df1a38f2de9f2996ba534df58628af1422b45eeff4e62996f6a",
+      "image": "desktop/tools-capital-gains-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-capital-gains-tax-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ec02cf45c6de667e51515064f06fdfdbd998cd984c496ffcd9d663d56e62181c",
+      "image": "mobile/tools-capital-gains-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-compound-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6727f969b52a7b02e766981fd45a5f0ce798c70737dc09e8242a9fe0203cad47",
+      "image": "desktop/tools-compound-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-compound-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "cf9559869a22d3d811f7b3b65751fc39029a496cd25a2f0bacd51cb12cb9c4fa",
+      "image": "mobile/tools-compound-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-compound-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a4f7c6159fdc3ead29d99fbbd346caa2ec35874f3668229a5c85e46a1b791de7",
+      "image": "desktop/tools-compound-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-compound-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "0b22ba13b68232de30f390c9f66e758bc0f3af2d1ea3e863c6130233ea8f7060",
+      "image": "mobile/tools-compound-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-crypto-apy-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "bfb04ce31a6339e1889da477572eb6247795e6cd79c23e93d120e43c72572060",
+      "image": "desktop/tools-crypto-apy-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-crypto-apy-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "4f44db227412fb8cacd1f8f49cc4582d10d4dd1ebb762fd59936929825e3027e",
+      "image": "mobile/tools-crypto-apy-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-dividend-tax-calculator--ticker-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d5d8712188ab74e4b29ce7b7807f4e0a86ee8a636fa159f67e42144a0b80c9b1",
+      "image": "desktop/tools-dividend-tax-calculator--ticker-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-dividend-tax-calculator--ticker-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "d69f575b7578bdb32c8d1fb49940bb7bd92f428c5e874bb9b3b370ea42622ba5",
+      "image": "mobile/tools-dividend-tax-calculator--ticker-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-dividend-tax-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "aefced67378019f3caccef19e84c806cbb320cf9f72a0441b28842095cbbec6c",
+      "image": "desktop/tools-dividend-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-dividend-tax-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "1a753ffa756557cde016056810ff7abeae5d1607754a6a718cce5faee7f8133b",
+      "image": "mobile/tools-dividend-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-farming-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "dcbeab850cdf670953f093083fd4158107e06f42ecc6228144ba0734a1fbd749",
+      "image": "desktop/tools-farming-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-farming-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c41868526066100f9cb93eaa5238d55b7c36655dec5702f0fb59b9e4bbd528af",
+      "image": "mobile/tools-farming-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-farming-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2abf830d99be005cbcedc5d8556de7cc5705319ea00d49da8b882133cfaa3392",
+      "image": "desktop/tools-farming-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-farming-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "ded33a040c3558fa9a3ffd74bd9c8648f7012a0d79f54841a0b9571183300017",
+      "image": "mobile/tools-farming-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-fire-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "267b72cddc48d71bbe102862d514ba347d2a1659ae1624001bf95167a6a298ab",
+      "image": "desktop/tools-fire-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-fire-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "039cde4de47faa93f03979a2df1cef9ceb00b7bd76992db4bcd4caa8e241b73a",
+      "image": "mobile/tools-fire-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-gift-tax-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c364825550dc2ca759b1f2760657e113d3910a1210d966841b69d2939912aafa",
+      "image": "desktop/tools-gift-tax-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-gift-tax-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7cd7327250c41226885ef896c5cf4d08809f5682e0e658cdf49d5e7f8878a53e",
+      "image": "mobile/tools-gift-tax-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-gift-tax-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "6f0c7dcfb890440d366b883627e98b9a4a103de52ceeff9e5632f87a0027ecd9",
+      "image": "desktop/tools-gift-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-gift-tax-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "3e408b37e59cb94ffc08f96cf151f171d81935713815a80e9f59baf0345c770d",
+      "image": "mobile/tools-gift-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-goal-wealth-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "70bac77e3ce3c358f3130b0ab9063bb668e8dfbf88190b7ddac6e613dccf0820",
+      "image": "desktop/tools-goal-wealth-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-goal-wealth-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "86c1113c9429b80ebd2d8cfab211c50285a342aa0f60082e271ccab5fcf95b68",
+      "image": "mobile/tools-goal-wealth-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-isa-calculator--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "79668bafa87c84ff830354bb7dbe79bf7798557fa843af32a7062d84825ac34e",
+      "image": "desktop/tools-isa-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-isa-calculator--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c67957fb46205ae4f1f16b116fecfcd3c1cfbd97113d37bde4b74af1a97d1a92",
+      "image": "mobile/tools-isa-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-isa-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "70ac949a0358521dd279159696a860abaa66c67f2106ecbc3bad2afb6279736c",
+      "image": "desktop/tools-isa-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-isa-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6d7a94ff9031645be1631a2072bb0705abdf3ce20720558872d4c055bc810116",
+      "image": "mobile/tools-isa-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-kimchi-premium-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "952381f17113e8560f9a3d3e345739e89eea1aa1df8cc29f2e0f03c70a64c59e",
+      "image": "desktop/tools-kimchi-premium-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-kimchi-premium-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "490c8677cb66dcca290861e3586886167f7026ad8e5c9839cd2f79498825fb0a",
+      "image": "mobile/tools-kimchi-premium-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-kimchi-premium-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3671df32b024db823a31c09675bea1b9629cd15af55c58116eba578d5e137dc0",
+      "image": "desktop/tools-kimchi-premium-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-kimchi-premium-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "fa5a45e4d47a509d0851513f7844f19f3d91eab2e340fe100d9af87aa2793880",
+      "image": "mobile/tools-kimchi-premium-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-loan-interest-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ad5b4895b05c290785ff82645f9c598394059337c0dbaddb8126ac1edace2d64",
+      "image": "desktop/tools-loan-interest-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-loan-interest-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c51aa9ed88573d163d97e66e647f40ab7d9e56e582f2c2a56ba76f443f2dc2e3",
+      "image": "mobile/tools-loan-interest-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-loan-interest-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a58fcbef2dbd8a91d79b473cbde3495c784fdfb86d6272758ab9fa28b38e702b",
+      "image": "desktop/tools-loan-interest-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-loan-interest-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "e141998f465fba4389b63afc26614126834751cbf22944afa7c07cce06fb5061",
+      "image": "mobile/tools-loan-interest-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-pension-tax-calculator--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5813bff186790c1587b4caaf40086ce1eb276c2a3ddec9d26bb0a3120583d51f",
+      "image": "desktop/tools-pension-tax-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-pension-tax-calculator--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "d867e6baec2ee71dbfeb8f1a910736eeccd591cea12b93ba4c90743f4fae7e53",
+      "image": "mobile/tools-pension-tax-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-pension-tax-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3f81a481175faa60dd775f7c4a5c0f0dec339efa1dd67477f8e2c1dd22b94939",
+      "image": "desktop/tools-pension-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-pension-tax-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9fb3f89deee39e3e416745605d8db467ed5d0a5d05e45b781a627421d00edc83",
+      "image": "mobile/tools-pension-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-quant-studio.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ee316a7390da5f31e0c9fe5d37bb384c15856c62b4cf63cea08e659ca0cb4d7f",
+      "image": "desktop/tools-quant-studio.png"
+    },
+    {
+      "source": "output/sources/routes/tools-quant-studio.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "6c8dbb0262ffd71482c49cdecc86f216197e48c759e3de3d5a09317eefb02dd2",
+      "image": "mobile/tools-quant-studio.png"
+    },
+    {
+      "source": "output/sources/routes/tools-real-estate-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "2241e7d2172516afe5dfee3beebb9a279b1e3b65ef5a16dc39569d040cb93628",
+      "image": "desktop/tools-real-estate-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-real-estate-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9bc3d347ba9e25e5354613b338829ae8ecfefeaac1e07d8a9fb176e9574645a5",
+      "image": "mobile/tools-real-estate-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-real-estate-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "047b270c6b97a76a7ce0f3d33ecf55bd6b1100e483b019097cef76a56aa34a06",
+      "image": "desktop/tools-real-estate-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-real-estate-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "80dfd69da34ad6cf0d08206960f9728ce3557187de34ae7c329a80a13eae625c",
+      "image": "mobile/tools-real-estate-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-retirement-calculator--slug-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e2e457dbe357d52fa5e96c5de0564528bcd70de8e9264d99935aeea94996d487",
+      "image": "desktop/tools-retirement-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-retirement-calculator--slug-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "32804950c861174646f4a31b307febcb05a09de112bdefff7c2a29dd22a90e75",
+      "image": "mobile/tools-retirement-calculator--slug-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-retirement-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "26980b36f8afde6a558f71dc65114135d34e04e3bd9ff44aee20814d0b686c19",
+      "image": "desktop/tools-retirement-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-retirement-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9742018c23d23f9c3861e3fc5bca8d3e25d55f4537288dd0468309504173a19f",
+      "image": "mobile/tools-retirement-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-salary-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e55281ad4be4c7d5a9fdc38851cd4beb5c50d306a9074b9ee1a0e9cbf36f8b25",
+      "image": "desktop/tools-salary-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-salary-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b520bf18d2f0dedf19360c5584a7961f2e7383c7616a667e4b1819126573f81b",
+      "image": "mobile/tools-salary-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-salary-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "771cf4c6d2f93a340d2c707d29de6cb1ce3c9adbaef8bf7d3888c196886e4f80",
+      "image": "desktop/tools-salary-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-salary-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "5a585f26b5da577eb0eed633838195f1247e8bfbd293e3432af0ee591535b371",
+      "image": "mobile/tools-salary-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-stock-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e70d0e9215014363fdb5d0ec0028f863b2134ca269cb2baf32ca1cd2accb20be",
+      "image": "desktop/tools-stock-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-stock-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "c37050f9457b4d0a49667183d0176f44f0b5425f1a13264bcdf8e34e89a465ba",
+      "image": "mobile/tools-stock-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-stock-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e19d3524e03ef7bda990d2b88f28f6c6fe41cd7013f323ebc7704341ebaeeaaa",
+      "image": "desktop/tools-stock-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-stock-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "e01f2f46cf7dc94f0f342ba353088aa2d846416a37096d211aee13210d6d93f9",
+      "image": "mobile/tools-stock-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-tax-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "df4d77d584ea6bc40e88b7d60f4b0ce307f933288d0bfc65dd14dcce429a0cd5",
+      "image": "desktop/tools-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-tax-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "676a99cac80a44d3b77950a70d90a9d05a9e8a76e808feea09674501a28cb9d7",
+      "image": "mobile/tools-tax-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-youth-leap-calculator--preset-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e7fbdc09f0ee2e50c9706383ebac8b2df384f08ec3022c4ee1a13c94e066f6ad",
+      "image": "desktop/tools-youth-leap-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-youth-leap-calculator--preset-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "a8abf0638c71e84adb6c3ce5d3160246ea8118e8849d04275b1f5a5322d2538b",
+      "image": "mobile/tools-youth-leap-calculator--preset-.png"
+    },
+    {
+      "source": "output/sources/routes/tools-youth-leap-calculator.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "742cae2cc5cd531399b53f5227c83e2e29cc0a63635edf3665b6ce894d5b0e12",
+      "image": "desktop/tools-youth-leap-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools-youth-leap-calculator.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "37b712743ba31beeae1e8ba50e0cd29bb725c31b39195b212da481e6ba82aa1f",
+      "image": "mobile/tools-youth-leap-calculator.png"
+    },
+    {
+      "source": "output/sources/routes/tools.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c9789803b05fb49a0b6cf411c011240af931227918dc6fff90c895461e175956",
+      "image": "desktop/tools.png"
+    },
+    {
+      "source": "output/sources/routes/tools.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "7cb693d4e221f5e74c093a9d7526a0b926c4288137fee2fd05c4487c1f187367",
+      "image": "mobile/tools.png"
+    },
+    {
+      "source": "output/sources/routes/treasury.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "9e7a02b1aa5a5832c15ec7af6145b061b0848bf2542b81c2da7ec8d44b99ae54",
+      "image": "desktop/treasury.png"
+    },
+    {
+      "source": "output/sources/routes/treasury.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "dd389870cc37b8232ef48635f4cfa2ba16b5f34ee6fbbded450be19a7ab177f1",
+      "image": "mobile/treasury.png"
+    },
+    {
+      "source": "output/sources/routes/verify-email-change.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "202a7e4f7b0efc92d49439548b4c0a7bd417e5c3182f28ec14812e97bf7def64",
+      "image": "desktop/verify-email-change.png"
+    },
+    {
+      "source": "output/sources/routes/verify-email-change.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "2fa8c9ee5d0947c365eba3f78f98609a6d9ab06c1279f9c6ae4258c4321549b1",
+      "image": "mobile/verify-email-change.png"
+    },
+    {
+      "source": "output/sources/routes/verify-email.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "32cd7c34943e2d4cee9947ecf0228d1ffa088949dd71d264d1a6c0f529af8aa5",
+      "image": "desktop/verify-email.png"
+    },
+    {
+      "source": "output/sources/routes/verify-email.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b16adf29982349df751ea9da5bf2dc876c31801e08541923e01f02e91d465bf3",
+      "image": "mobile/verify-email.png"
+    },
+    {
+      "source": "output/sources/routes/wallet-activity-transactions--transactionId-.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "a37e424c1082a0f4ffbd6fb664b9e74869b497c662fcbf047eb49da281fec198",
+      "image": "desktop/wallet-activity-transactions--transactionId-.png"
+    },
+    {
+      "source": "output/sources/routes/wallet-activity-transactions--transactionId-.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "9ae2bdb7981d46a25246dc03a373b838396b4c07c24bb7500b7471ab7e5298aa",
+      "image": "mobile/wallet-activity-transactions--transactionId-.png"
+    },
+    {
+      "source": "output/sources/routes/wallet-activity.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d474be1f46da564b68d776980924428ba247b8f20ecfdde25fc2f1effdf2fcae",
+      "image": "desktop/wallet-activity.png"
+    },
+    {
+      "source": "output/sources/routes/wallet-activity.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "f9a5686653d406d6f9df8c6c1c7eeebf0a1512376335e2018ff790d08ce006c7",
+      "image": "mobile/wallet-activity.png"
+    },
+    {
+      "source": "output/sources/routes/work.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3bb66f4f4d0805475bee2a0bed3b985ecfcb16a45ad87c38c9bda8b8f518d562",
+      "image": "desktop/work.png"
+    },
+    {
+      "source": "output/sources/routes/work.html",
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "sha256": "b08bddb32db1c7b18dd66d14cf8facaed31330366c42471acf24e16bf1b35032",
+      "image": "mobile/work.png"
+    }
+  ]
+}
