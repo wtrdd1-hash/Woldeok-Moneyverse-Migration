@@ -1,3 +1,7 @@
+> **IV-20261202-0855-01 (OPEN):** 자동화 지시 미이행 7건. 변경 문서 반박 대기열/재시도 교착 시정, 로컬 상호 반박 실행. 전체 독립 수용 미검증. [시정 기록](../updates/v2026.12.02.0855.1-AUTOMATION_DEADLOCK_AND_RECIPROCAL_REVIEW.ko.md).
+
+> **IV-20261202-0840-01 (OPEN) — 반복 자동화 시정:** 기존 및 신규 지시 미이행 총 6건 유지. 실제 로컬 두 모델 독립 검토, 격리 금융 SQL/백업 복원 및 게스트 HTTP 제한 재수정 연결 추가, 전체 무인 수용 미완료. [시정 기록](../updates/v2026.12.02.0840.1-REPEATED_AUTOMATION_CORRECTION.ko.md).
+
 ## v2026.11.24.0818 — Stitch Skills 공식 디자인 계약 시범 (배포 없음)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
@@ -5,6 +9,34 @@
 Google의 소스 전용 추출 스킬을 프로젝트 내부에 설치하고 11월 18일 승인 디자인을 한영 `.stitch/DESIGN.md` 규격으로 작성. CSS 11개 토큰 정적 검사 PASS. Spring/Thymeleaf·실데이터·독립 Test 원칙 불변; Stitch MCP·클라우드 화면 생성·운영 배포 없음. [상세](../development/GOOGLE_STITCH_SKILLS_PILOT_v2026.11.24.0818.ko.md).
 
 # 월덕 머니버스 — 통합 기획 마스터
+
+> **반복 설정 지시 미이행 IV-20261202-0727-01 (미해결):** 완전 자동 진행 설정 재지시. 실제 인계기 경로 및 중단 복구 오류 수정, 보류 원문 5,409개 로컬 구조 검사 완료(의미 검토 수용 아님). 독립 전 과정 시정 근거 전까지 위반 4건 OPEN 유지. [시정 기록](../updates/v2026.12.02.0727.1-REPEATED_SETUP_NONCOMPLIANCE.ko.md).
+
+> **적응형 검토 복구 v2026.12.02.0654.1 / 미해결 IV-20261202-0654-01:** 기록만이 아닌 실제 장애 해결 지시. 반복 불완전 응답은 정확 작업 이연·제한 원문/상대 구간 조정·제공자별 대기 적용. 기존 정체 Antigravity 첫 재반박 조각 07:01:33 실제 검증(1/16), 전 과정 시정 근거 전까지 이전 및 현재 위반 OPEN 유지. [복구 기록](../updates/v2026.12.02.0654.1-ADAPTIVE_REVIEW_RECOVERY.ko.md).
+
+> **야간 지시 미이행 IV-20261202-0648-01 (미해결):** 12월 2일 아침 반복 불완전 검토, 전체 통합 충족 0/8,834구간, 후속 개발 미진입 확인. 사용자 명시 추가 위반 기록. 기존 IV-20261201-2130-01 유지, 증거 보존 및 실제 회복/전 과정 독립 검증 필요. [야간 기록](../updates/v2026.12.02.0648.1-OVERNIGHT_AUTOMATION_NONCOMPLIANCE.ko.md).
+
+> **사용자 지속 자동화 v2026.12.01.2140.1:** 이미 승인된 Test 범위에서 기획·백엔드·프론트·Test 배포·QA·오류 재수정을 정확 근거 조건에 따라 자동 반복. 운영/main 금지. 종합·소스 작업·재시도·Test 배포·브라우저 실행 경로 설치, 전체 실제 수용 및 미연결 근거 생성은 IV-20261201-2130-01 미해결로 유지. [실행 및 미해결 기록](../updates/v2026.12.01.2140.1-CONTINUOUS_AUTOMATION_EXECUTION.ko.md).
+
+> **지시 미이행 IV-20261201-2130-01 (미해결):** 기획부터 Test까지 완전 무인 자동개발 설정 미완료. 원문별 다중 결과 통합과 백엔드 고정 인계는 연결했으나 실제 증거 필요. 문서 간 마스터 수용·프론트 인계·Test 배포기·최종 브라우저 실행 미해결. [보정 기록](../updates/v2026.12.01.2130.1-UNATTENDED_AUTOMATION_CORRECTION.ko.md).
+
+> **사용자 전체 다중 검토 v2026.12.01.2120.1:** 캡처된 모든 원문과 이후 변경분 추적. Claude/Antigravity 독립 검토·상호 반박/재반박 및 Codex 독립 검토 필수, 세 모델 발견 및 미해결 쟁점 통합 후 백엔드. 범위·증거·보안 완화 없는 제한 일괄 검토 허용. [다중 검토](../updates/v2026.12.01.2120.1-MULTI_AGENT_REVIEW_THROUGHPUT.ko.md).
+
+> **사용자 복구 순서 v2026.12.01.2115.1:** 운영 QA·Test QA·블로그 자동발행(QA-2108-01/02, BLOG-2108-01)은 BE-1925-01..07과 함께 통합 기획서 수정 이후 백엔드 오류 수정 단계의 필수 항목이며 프론트 구현 전 검증한다. Test 우선, 점검 차단·블로그 접근 유지, 별도 승인 전 운영 변경 금지. [복구 순서](../updates/v2026.12.01.2115.1-BACKEND_RECOVERY_ORDER.ko.md).
+
+> **실행 장애 증거 v2026.12.01.2108.1:** QA-2108-01/02 및 BLOG-2108-01 미해결 복구 요구사항 보존. 점검 문서 및 공개 블로그 접근은 전체 QA/자동발행 정상 증거 아님. 통합 기획 수정 전 백엔드 수리 금지, 운영 변경 금지. [장애 기록](../updates/v2026.12.01.2108.1-RUNTIME_INCIDENT_TRIAGE.ko.md).
+
+> **사용자 범위 v2026.12.01.2101.1 — 통합 자동개발:** 기획부터 자동개발이며 Claude/Antigravity 독립 검토·상호 반박/재반박·자료 검색·EN/KO 통합 수정 포함. 수정된 통합 기획 후 백엔드 Test 검증, 디자인 승인, 프론트, 단계별 Test 및 최종 독립 QA 순서. 정상 휴지기와 후속 단계 근거 대기를 전체 차단으로 표시하지 않는다. 구형 프론트 전용 실행은 퇴역, 현재 자동화 및 실제 장애 분리 보고. 운영/main 금지. [통합 자동개발](../updates/v2026.12.01.2101.1-UNIFIED_AUTOMATIC_DEVELOPMENT.ko.md).
+
+> **최신 사용자 순서 v2026.12.01.1925.1:** 전체 기획 재검토·요구사항 보강·문서 정리/통합 및 통합 기획서 수정 완료 후 백엔드 구현·오류 수정·재빌드·Test 실행환경 변경을 진행한다. 현재 발견 오류는 기록만 하고 이후 백엔드 단계로 이연한다. 읽기 전용 상태 확인 가능, 운영 금지. [백엔드 오류 이연 대장](../updates/v2026.12.01.1925.1-DEFERRED_BACKEND_INCIDENTS.ko.md).
+
+> **최종 QA v2026.12.01.1920.1:** 프론트엔드 완료 및 실제 Test 반영 후 독립 실제 브라우저 인수 검증 필수. 실제/디자인 경로 대조, 최소 5회 전수, Claude/Gemini/제3 독립 에이전트, 브라우저/언어/권한 및 실제 API·보안·금융·회귀 증거 필요. 운영 금지. [최종 QA 기준](../updates/v2026.12.01.1920.1-FINAL_MULTI_AGENT_BROWSER_QA.ko.md).
+
+> **사용자 승인 범위 v2026.12.01.1910.1:** 기존 모든 Test 전용 개발 단계 및 디자인·실제 Test Spring API 연결 프론트엔드 구현 사전 승인. 실제 제공자 한도 초기화에 맞춰 천천히 지속하고 보안·증거·백엔드 우선·단계별 Test 배포 검증 유지. 운영 및 main 통합 금지. [지속 작업 기록](../updates/v2026.12.01.1910.1-OVERNIGHT_TEST_CONTINUITY.ko.md).
+
+> **최신 사용자 배포 범위 — v2026.12.01.1903.1:** 승인 절차에 따라 디자인, 백엔드 우선 구현, 프론트 구축까지 허용. 전체 프론트 완료를 기다리지 않고 독립 검증된 각 구현 체크포인트를 격리 Test에만 반영하며 정확한 SHA·롤백·보안 근거를 보존한다. **별도 신규 명시 지시 전까지 이 자동화의 운영 준비/승격/배포 및 main 통합 금지.** [Test 전용 범위](../updates/v2026.12.01.1903.1-INCREMENTAL_TEST_ONLY.ko.md).
+
+> **최신 사용자 지정 순서 — v2026.12.01.1818.1 (기획 후보, 운영 승인 아님):** Claude와 Gemini가 동일 전체 원문을 각각 독립 검토하며 공개 자료 지속 검색 및 관련 스킬을 적용한다. 백엔드 기획·DB·금융·보안/개인정보 우선, 원문 근거 구현 가능한 요구사항과 양성/음성 테스트를 보강한 뒤 EN/KO 통합 및 구문서/중복 처리 검증을 수행한다. 승인된 제한 백엔드 구현 및 실제 격리 Test DB/API/보안/금융 검증 후 프론트 구현. 디자인 근거는 별도 준비 가능하되 디자인 승인은 프론트의 조건이며 백엔드 기획/개발의 조건 아님. 기존 프론트 우선 지시는 역사적 충돌. 운영은 별도 승인 필수. [최신 상세 지시](../updates/v2026.12.01.1818.1-BACKEND_FIRST_CONTINUOUS_RESEARCH.ko.md).
 
 > **v2026.11.24.1 현행 UI 이미지 최상위 기준:** 11월23일 **v10만** 180개 경로 구현의 시각 자료: [단일 기준](../design/CURRENT_UI_DESIGN.ko.md), [매니페스트](../design/CURRENT_UI_DESIGN_MANIFEST.json), [최신 갤러리](../design/game-ui-v2026.11.23.10/README.ko.md). v8·11월18일 이미지는 보관본이며 새 구현 참조 금지. 시각 승인·Test/E2E는 미완료.
 

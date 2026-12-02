@@ -1,0 +1,4 @@
+# v2026.12.01.1730.1 — Full-document review kickoff
+- Start: owner requested full independent Claude/Gemini review, mutual challenges, one bilingual master and verified obsolete/duplicate cleanup.
+- Checkpoint: web main 1df1150e979106ec03d682a10f1f1348bff0a44c; app main b6e9dda322ab7440567c0306295f3baf45067aeb. Existing inventory: 11,798 entries, 5,982 unique blobs, 5,816 alias entries. Prior triage identified 3,538 old main paths, not deletion evidence. Existing Claude 28/113 batch checkpoints; Gemini latest partial segment SEC1659-03; no dual full coverage.
+- End of kickoff: local full register and prompt handoff created; no active document deleted or application/runtime changed. Completion of review, expanded corpus execution, debate, master replacement and cleanup remain open. See [mandate](../updates/v2026.12.01.1730.1-FULL_DOCUMENT_REVIEW.md).
