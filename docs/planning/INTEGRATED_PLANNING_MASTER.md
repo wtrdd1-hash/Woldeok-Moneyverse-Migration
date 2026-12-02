@@ -1,3 +1,5 @@
+> **IV-20261202-0855-01 (OPEN):** Seven open automation noncompliance records. Revision reciprocal queue and retry deadlocks corrected; private reciprocal review running. Full independent acceptance remains unverified. [Correction](../updates/v2026.12.02.0855.1-AUTOMATION_DEADLOCK_AND_RECIPROCAL_REVIEW.md).
+
 > **IV-20261202-0840-01 (OPEN) — Repeated automation correction:** Six prior/current noncompliance records remain open. Actual two-model private review, isolated project financial SQL/backup restore and bounded guest HTTP repair links added; no full unattended acceptance. [Correction record](../updates/v2026.12.02.0840.1-REPEATED_AUTOMATION_CORRECTION.md).
 
 ## v2026.11.24.0818 — Stitch Skills design-contract pilot (not deployed)
