@@ -1,0 +1,2 @@
+# v2026.12.05.1827.1 — Website maintenance notice
+Updated the existing static bilingual HTTP 503 notice to Website maintenance / 웹사이트 점검 중입니다. Retained the owner-authorized December 2 planning-only outage, including blog and Test, and Discord exception. Nginx syntax passed and graceful reload completed. Initial immediate post-reload message check saw old worker content; fresh origin and public HTTPS checks passed after settling. No app or database restarted, no deployment, no automatic reopening. Existing infrastructure and planning review remain active.
