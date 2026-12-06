@@ -9,4 +9,7 @@ Owner authorized project read/write development on the Debian host with existing
 - Task branch and separate Git workspace preserve concurrent contributions. No application changes, database changes, permission changes or deployment were made.
 
 ## Remaining work
-Complete semantic review across both repositories, resolve duplicate and conflicting requirements, obtain independent reviews, then implement backend, design and frontend in that order. Test and release gates remain mandatory. The queue is an initial restart trial, not complete unattended development. Record only sanitized evidence; keep credentials and member data out of shared logs.
+Complete semantic review across the web server repository only, resolve duplicate and conflicting requirements, obtain independent reviews, then implement backend, design and frontend in that order. Test and release gates remain mandatory. The queue is an initial restart trial, not complete unattended development. Record only sanitized evidence; keep credentials and member data out of shared logs.
+
+## Owner scope correction — v2026.12.06.1657.2
+Web repository only; the app is excluded. Earlier combined inventory of 10,292 review units includes a full-original manifest with 7,078 server units and 78 app units; the remaining categories need web-only reconciliation. Current main inventory is not historical full-scope acceptance. Eight-worker maximum host review with resource gating and topic-specific skills was queued after the current batch, with no conflicting writes. Actual parallel execution and independent acceptance remain unverified.
