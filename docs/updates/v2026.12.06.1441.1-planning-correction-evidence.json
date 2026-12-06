@@ -1,0 +1,63 @@
+{
+  "version": "v2026.12.06.1441.1",
+  "main": "1df1150e979106ec03d682a10f1f1348bff0a44c",
+  "records": [
+    {
+      "correction": "PC-1441-01",
+      "candidate": "14c47ea2606f2d4e11f24a588f5f7cc445b21bb78fa61764350daa736619239f",
+      "disposition": "ff7eb5ed9ca015af736ce810377255449cb4b17fe0763fe7e97e7be544b2de23",
+      "source_sha256": "0cae398a317935bb2b247a653025330bc0673ee5c97e7d23e1b823e5fea0958c",
+      "quote_sha256": "37903dbe4d715c7507a11d5a5ed3d905c32c91a493dd5db71f051145edd6b8d6",
+      "source_line": 1901,
+      "severity": "HIGH",
+      "source_evidence_verified": true,
+      "verified_resolved": false
+    },
+    {
+      "correction": "PC-1441-02",
+      "candidate": "916c99ba8b6ac082b1a0283e4f134f66f08d67fd3569ca1f566a5bece9845840",
+      "disposition": "45b75691239ac952aa025047f6d54aa57f07eee00b63f15233a3d3977189d18a",
+      "source_sha256": "0cae398a317935bb2b247a653025330bc0673ee5c97e7d23e1b823e5fea0958c",
+      "quote_sha256": "321d24f08201003aee11982b7872ea83633e9a09b59aaf86fff12507c376d921",
+      "source_line": 1857,
+      "severity": "HIGH",
+      "source_evidence_verified": true,
+      "verified_resolved": false
+    },
+    {
+      "correction": "PC-1441-02",
+      "candidate": "248cb21a0457a2f349d932a1afc3ebbd17db006f0a78cbb9e8490568c406b0de",
+      "disposition": "add6fc7733c709f16403205ca805a9fb326cbe2eea8a8c0bd4350cb0d76384ef",
+      "source_sha256": "0cae398a317935bb2b247a653025330bc0673ee5c97e7d23e1b823e5fea0958c",
+      "quote_sha256": "d9bda4d0f1e852ebdfc1688b4cd461a0acab897fa192e0b252c6c5f3202a894e",
+      "source_line": 1857,
+      "severity": "HIGH",
+      "source_evidence_verified": true,
+      "verified_resolved": false
+    },
+    {
+      "correction": "PC-1441-03",
+      "candidate": "19cdf551150c7daef9cc1953eaa800b97c95d0b39142418f059bebc7d29d690f",
+      "disposition": "95a788debe8a7043d12eee942e06cf58d5167290259bf1925a22f4be2019dc32",
+      "source_sha256": "0cae398a317935bb2b247a653025330bc0673ee5c97e7d23e1b823e5fea0958c",
+      "quote_sha256": "2e97878eda1f1da76c9529ebc338925bdc85aaeab7c97c8b1fb34c0cc030ce73",
+      "source_line": 1872,
+      "severity": "CRITICAL",
+      "source_evidence_verified": true,
+      "verified_resolved": false
+    },
+    {
+      "correction": "PC-1441-03",
+      "candidate": "a5dd5a48be010080f6e2d1e0448bcc1062d6dee23ae970e7fd0b9434eedf243e",
+      "disposition": "4656933d9f62ca0b6a2558859bf1e981bf2e1812bd789db6144bd493670b6333",
+      "source_sha256": "0cae398a317935bb2b247a653025330bc0673ee5c97e7d23e1b823e5fea0958c",
+      "quote_sha256": "70991b473523d0630e7d731743a5e14573df1357fc03694e334229de6ceb82e8",
+      "source_line": 1861,
+      "severity": "CRITICAL",
+      "source_evidence_verified": true,
+      "verified_resolved": false
+    }
+  ],
+  "verified_resolution": false,
+  "approval": false
+}

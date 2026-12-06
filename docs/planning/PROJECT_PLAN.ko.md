@@ -6,6 +6,9 @@
 
 # 월덕 머니버스 — Living Project Plan
 
+> 기획 수정 후보 v2026.12.06.1441.1: [릴리스·산출물·금융 증빙 통합 요구사항](INTEGRATED_PLANNING_MASTER.ko.md). 권한 및 운영 승인 변경 없음.
+
+
 > **v2026.11.23.10 UI visual/feature audit** [180 revised PNGs](../design/game-ui-v2026.11.23.10/README.ko.md) · [audit](../qa/2026-11-23-game-ui-180-image-feature-audit.ko.md). Image file QA only; full runtime acceptance unverified.
 
 > v2026.11.23.8 신규 이미지: [실제 신규 180개 시안](../design/game-ui-v2026.11.23.8/README.ko.md) — 생성 완료/시안 검수 필요, 실제 서비스 적용 아님.
