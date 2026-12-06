@@ -16,3 +16,6 @@ Web repository only; the app is excluded. Earlier combined inventory of 10,292 r
 
 ## Continuous review and downstream audit — v2026.12.06.1702.4
 User-level recurring review timer enabled and active; host parallel wave dispatched. Existing stage dispatch, materialization and trusted handoff timers are active; the trusted master is not accepted. Nine downstream design, Test, final QA and repair timer start requests returned Access denied. No maintenance conditions, permissions or trusted receipts were altered. Browser runner negative fixture self-test passed, not actual candidate QA. A read-only downstream status checkpoint is attached to the recurring review service. End-to-end dispatch remains blocked; no production authorization.
+
+## Downstream activation — v2026.12.06.1704.5
+Existing sudo authorization used without changing privileges. Design pin, targeted design QA, final-stage status and final repair timers activated. Five remaining timers were skipped by existing planning maintenance conditions. A recurring conditional start check was attached to the web review service; it requires a fresh accepted trusted plan, existing pause/maintenance markers absent, and production prohibited. It does not remove markers or manufacture acceptance. Actual QA and end-to-end development remain unverified.
