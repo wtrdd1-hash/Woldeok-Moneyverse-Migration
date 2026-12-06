@@ -1,3 +1,7 @@
+## v2026.12.06.2101.9 — 웹 통합 기획 정합성 검토 (미승인 후보)
+
+[수정 후보 WEB-R01~R04](WEB_MASTER_RECONCILIATION_CANDIDATE_v2026.12.06.2101.9.ko.md)는 디자인 권위 충돌, 정확한 독립 Test 조건, 날짜별 승인 및 경로/요구사항 추적을 정리한다. 미승인 브랜치 후보이며 디자인 충돌은 정확한 출처·사용자 권위 확인 전까지 미해결이다. 승인된 요구사항을 대체하거나 런타임 배포를 승인하지 않는다.
+
 ## v2026.11.24.0818 — Stitch Skills 공식 디자인 계약 시범 (배포 없음)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.

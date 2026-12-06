@@ -1,3 +1,7 @@
+## v2026.12.06.2101.9 — Web planning reconciliation (candidate only)
+
+[Proposed amendments WEB-R01–R04](WEB_MASTER_RECONCILIATION_CANDIDATE_v2026.12.06.2101.9.md) address design authority conflicts, exact independent Test gates, dated authorization and route/requirement traceability. This is an unapproved branch candidate; the design conflict remains open pending exact source and owner-authority adjudication. It does not replace approved requirements or authorize runtime release.
+
 ## v2026.11.24.0818 — Stitch Skills design-contract pilot (not deployed)
 
 > **Current rules — v2026.11.24.DOCSYNC.1:** [EN authority](../DOCUMENT_AUTHORITY.md) / [한국어](../DOCUMENT_AUTHORITY.ko.md). Owner-approved target: Next.js/React frontend + same-origin BFF + authoritative Spring API; Nov23 v10 design and actual favicon. Automatic image preparation is allowed; actual Production cutover needs separate approval after independent Test. Dated technology/runtime claims below are historical snapshots; business/security requirements retain their adopted scope. No whole-site implementation or runtime acceptance is implied.
