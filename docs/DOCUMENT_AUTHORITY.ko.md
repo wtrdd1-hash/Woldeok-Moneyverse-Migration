@@ -1,3 +1,7 @@
+## v2026.12.10.0852 — Google Drive 외부 백업 (사용자 지시·구현 대기)
+
+복구에 필요한 머니버스 프로젝트 전체 정보를 Google Drive 전용 Moneyverse-Backup 폴더에 추가 백업하고 기존 로컬 암호화 백업도 유지한다. 이후 통합 기획 수정 및 Claude/Gemini/Codex 검토마다 백업 범위·보안·보존·복구를 함께 검토한다. docs/operations/backup-and-recovery.ko.md 참조. 마운트 및 합성 파일 원격 쓰기/읽기 검증 완료. 실제 프로젝트 데이터 복제·자동화·독립 복원은 미완료이며 운영 승격 승인 아님.
+
 # 현재 문서 적용 기준
 
 **버전:** v2026.11.24.DOCSYNC.1 · **사용자 확인 규칙 / 통합 후보 / 운영 정상 인증 아님**. [English](DOCUMENT_AUTHORITY.md).
