@@ -1,3 +1,7 @@
+## v2026.12.10.0852 — Google Drive off-host backup (owner direction; implementation pending)
+
+Owner requires all recoverable Moneyverse project information to be backed up to the dedicated Google Drive folder Moneyverse-Backup, in addition to existing local encrypted backups. All subsequent integrated planning revisions and Claude/Gemini/Codex reviews must include coverage, security, retention and recovery checks. See docs/operations/backup-and-recovery.md. Mount and synthetic cloud write/read were verified; actual project payload replication, automation and independent restore remain pending. No Production deployment approval.
+
 # Current Document Authority
 
 **Version:** v2026.11.24.DOCSYNC.1 · **Owner-confirmed rules; integration candidate, not runtime acceptance.** [한국어](DOCUMENT_AUTHORITY.ko.md).
