@@ -1,6 +1,6 @@
 --- review.py
 +++ review.py
-@@ -398,6 +398,12 @@
+@@ -398,6 +398,15 @@
   # Do not compete for the host reserve or bypass provider cooldowns.
   available=next((int(x.split()[1]) for x in pathlib.Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')),0)
   if available<1400*1024:print('PEER_WAIT_MEMORY',w,flush=True);return
@@ -8,12 +8,15 @@
 + prior=get(P/(w+'-state.json'),{})
 + if w=='codex' and prior.get('state')=='HOLD' and str(prior.get('reason','')).startswith('CODEX_'):
 +  recovery=runpy.run_path('/usr/local/lib/mv-single-screening-v0747/codex_recovery_v1753.py')
++  previous=get(P/'codex-recovery-v1753.json',{})
 +  if recovery['tick'](globals()):return
++  # One provider call per service turn: a fresh probe and real review may each take 600s.
++  if previous.get('failure_epoch')!=prior.get('at',0) or previous.get('status')!='SYNTHETIC_SUCCESS':return
 +  if not PEER_RESUME.is_file() or blocked(w)>time.time():return
   released,_,_,inv=released_snapshot()
   if not inv or not released:print('PEER_WAIT_EXACT_RELEASE',w,flush=True);return
   done,checks=checkpoint_plan(released)
-@@ -408,6 +414,10 @@
+@@ -408,6 +417,10 @@
   first=[('first',k,b,None) for k,b in released if not receipt(w,'first',k,b)]
   audit=[('checkpoint',ck,b,p) for ck,k,b,p,why in checks if not receipt(w,'checkpoint',ck,b,p)]
   queues=(audit,first) if (counts[w]+audits[w])%2==0 else (first,audit)
