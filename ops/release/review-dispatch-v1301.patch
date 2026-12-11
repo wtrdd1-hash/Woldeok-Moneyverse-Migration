@@ -1,0 +1,58 @@
+--- review.py.before
++++ review.py.after
+@@ -63,7 +63,7 @@
+  assert len(updated.encode())==len(old.encode())
+  return updated
+ def dispatch_prompt(phase,b,peer):
+- return compact_quality_prompt(b,peer) if COMPACT['applies'](phase,peer) else prompt(phase,b,peer)
++ return compact_quality_prompt(b,peer) if COMPACT['applies'](phase,peer) else (prompt_version(phase,b,peer,D2) if len(sys.argv)>1 and sys.argv[1] in ('gemini','codex') else prompt(phase,b,peer))
+ def prompt_hashes(phase,b,peer=None):
+  return {sha(prompt_version(phase,b,peer,d).encode()) for d in (D,D2,D3,D4)}
+ def validate(raw,ids):
+@@ -387,10 +387,45 @@
+  # A complete validated primary pass over the currently authorized external queue is
+  # a scheduling barrier only, never the whole-corpus or trusted acceptance condition.
+  return 'CORRECTION_AND_INDEPENDENT_REVIEW' if released and len(done)==len(released) else 'CLAUDE_PRIMARY_FIRST'
++# Owner resumed independent review v2026.12.11.1301.1. Only existing exact external releases.
++PEER_RESUME=pathlib.Path('/etc/mv-owner-independent-review-resume-v1301')
++def peer_review_tick(w):
++ if w not in ('gemini','codex') or not PEER_RESUME.is_file():return
++ ready=get(P/'provider-readiness-v0906.json',{}).get('providers',{}).get(w,{})
++ if not ready.get('ready') or not 0<=time.time()-ready.get('at',0)<=420:
++  print('PEER_WAIT_AUTH',w,flush=True);return
++ if blocked(w)>time.time():print('PEER_WAIT_PROVIDER',w,flush=True);return
++ # Do not compete for the host reserve or bypass provider cooldowns.
++ available=next((int(x.split()[1]) for x in pathlib.Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')),0)
++ if available<1400*1024:print('PEER_WAIT_MEMORY',w,flush=True);return
++ released,_,_,inv=released_snapshot()
++ if not inv or not released:print('PEER_WAIT_EXACT_RELEASE',w,flush=True);return
++ done,checks=checkpoint_plan(released)
++ counts={q:sum(bool(receipt(q,'first',k,b)) for k,b in released) for q in ('claude','gemini','codex')}
++ audits={q:sum(bool(receipt(q,'checkpoint',ck,b,p)) for ck,k,b,p,why in checks) for q in ('gemini','codex')}
++ write(P/('stage-'+w+'.json'),{'at':time.time(),'released_packets':len(released),'first_receipts':counts,'checkpoint_total':len(checks),'checkpoint_receipts':audits,'stage':'INDEPENDENT_EXACT_EXTERNAL_REVIEW','external_scope_only':True,'approval':False})
++ # Cover the complete released external set; checkpoint audits alternate with first passes.
++ first=[('first',k,b,None) for k,b in released if not receipt(w,'first',k,b)]
++ audit=[('checkpoint',ck,b,p) for ck,k,b,p,why in checks if not receipt(w,'checkpoint',ck,b,p)]
++ queues=(audit,first) if (counts[w]+audits[w])%2==0 else (first,audit)
++ for queue in queues:
++  for phase,key,b,peer in queue:
++   retry=get(folder(w,phase)/(key+'.retry.json'),{})
++   if retry.get('next_at',0)>time.time():continue
++   text=dispatch_prompt(phase,b,peer)
++   if len(text.encode())>24576 or not X['final_external_input_safe'](text):continue
++   if not PEER_RESUME.is_file() or blocked(w)>time.time():return
++   current,_,_,binding=released_snapshot()
++   if not binding or not any(canon(z)==canon(b) for _,z in current):print('PEER_SCOPE_CHANGED',w,flush=True);return
++   result=task(w,phase,key,b,peer)
++   print('PEER_DISPATCH_RESULT',w,phase,result,flush=True)
++   if result in ('SAVED','HOLD'):return
++ print('PEER_QUEUE_WAIT_OR_COMPLETE',w,counts[w],len(released),audits[w],len(checks),flush=True)
++
+ def main():
+  w=sys.argv[1];assert w in ('claude','gemini','codex')
+  if w!='claude':
+-  print('OWNER_CLAUDE_ONLY_NO_OTHER_PROVIDER',w,flush=True);return
++  return peer_review_tick(w)
+  released,screened,total,inv=released_snapshot()
+  if not inv or not released:return
+  done,checkpoints=checkpoint_plan(released)
